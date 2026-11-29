@@ -14,9 +14,11 @@ import process from 'node:process'
 
 const QNET = { name: '한국산업인력공단 Q-Net', url: 'https://www.q-net.or.kr' }
 const KORCHAM = { name: '대한상공회의소 자격평가사업단', url: 'https://license.korcham.net' }
+const KCA = { name: '한국커피협회', url: 'https://www.kcoffee.or.kr' }
 
 // slug는 사이트 주소(/exams/<slug>)다. 한 번 정하면 바꾸지 않는다.
 // existing: 사이트(Firestore)에 이미 있는 종목(참고용 표시). icon: 9.2 앱의 App Store 아이콘.
+// passRule: 'per_subject'(과목당 40점·평균 60점) 또는 'total'(전체 60점). 없으면 과목이 둘 이상일 때 per_subject로 본다.
 const CERTS = [
   { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/e8/f3/8ee8f32c-e1db-95bd-0653-06369648b17e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
@@ -41,6 +43,15 @@ const CERTS = [
     authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7911' } },
   { cert: 'comp1', slug: 'comactiv1', name: '컴퓨터활용능력 1급', category: '컴퓨터자격증', authority: KORCHAM, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/63/69/b36369da-8292-9762-1805-088edf3081e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'comp2', slug: 'comactiv2', name: '컴퓨터활용능력 2급', category: '컴퓨터자격증', authority: KORCHAM, existing: true, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/d9/53/7cd953e8-41f5-bcfd-8e12-32745520d625/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'elec', slug: 'jeongigineungsa', name: '전기기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/a2/3e/0ca23edb-53f2-bef6-026c-424bad8449ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 사회복지사 1급: 1·2·3교시 통합 앱(1교시 앱을 이어 쓴다). 보기가 5개다.
+  { cert: 'sabok', slug: 'sahoebogjisa1geup', name: '사회복지사 1급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/5b/9b/b55b9bb5-b348-c1d7-4676-2ae6e3416d74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'barista', slug: 'barista2geup', name: '바리스타 2급', category: '기타전문자격증', authority: KCA, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/33/0d/d1330d7d-eb54-dc7c-21c2-5b011d2b6d52/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
 ]
 
 const certAppsDir = process.argv[2]
@@ -154,6 +165,7 @@ for (const entry of CERTS) {
       pass_count: Number(configValue(config, 'pass_count')) || 0,
     },
     // 단원 비중의 합이 문항 수와 같을 때만 "단원별 출제 문항 수"로 보여 준다.
+    pass_rule: entry.passRule || (topUnits.some((unit) => unit.subject) && new Set(topUnits.map((unit) => unit.subject)).size > 1 ? 'per_subject' : 'total'),
     weights_are_question_counts: questionCount > 0 && weightSum === questionCount,
     ios_url: appStoreId ? `https://apps.apple.com/kr/app/id${appStoreId}` : '',
     subjects: [...new Set(topUnits.map((unit) => unit.subject).filter(Boolean))],

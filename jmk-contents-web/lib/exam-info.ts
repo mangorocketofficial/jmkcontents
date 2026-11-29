@@ -74,12 +74,12 @@ export function formatRange(start: string, end: string): string {
 }
 
 // 같은 회차가 접수 기간만 다르게 여러 줄로 오므로 회차별로 합친다.
-// 회차 100 이상은 정기·상시 검정이 아닌 별도 시행분이라 뺀다.
+// 회차 100 이상은 정기·상시 검정이 아닌 별도 시행분이라 빼고, 날짜가 비어 오는 0회도 뺀다.
 export function groupRounds(schedules: ExamScheduleRow[]): ExamRound[] {
   const rounds = new Map<string, ExamRound>()
 
   for (const row of schedules) {
-    if (row.round >= 100) continue
+    if (row.round >= 100 || row.round <= 0) continue
     const key = `${row.year}:${row.round}`
     if (!rounds.has(key)) {
       rounds.set(key, {

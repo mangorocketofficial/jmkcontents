@@ -9,11 +9,11 @@
   },
   "app": {
     "bundle_id": "comactiv2",
-    "app_name": "컴활 2급",
-    "app_name_full": "컴퓨터활용능력 2급",
-    "description": "컴퓨터활용능력 2급 필기 핵심개념을 과목별로 빠르게 복습할 수 있도록 정리했습니다.",
-    "description_full": "컴퓨터활용능력 2급 필기 시험의 핵심개념을 DB 원본 기준으로 정리한 학습 자료입니다. 과목별 개념을 빠르게 훑고 시험 직전에 복습할 수 있도록 구성했습니다.",
-    "app_store_url": "https://apps.apple.com/app/%EC%9B%90%ED%8E%80-%EC%BB%B4%ED%93%A8%ED%84%B0%ED%99%9C%EC%9A%A9%EB%8A%A5%EB%A0%A5-2%EA%B8%89-%ED%95%84%EA%B8%B0-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C/id6761152232",
+    "app_name": "컴퓨터활용능력 2급",
+    "app_name_full": "컴퓨터활용능력 2급 필기",
+    "description": "컴퓨터활용능력 2급 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
+    "description_full": "컴퓨터활용능력 2급 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "app_store_url": "https://apps.apple.com/kr/app/id6741091882",
     "app_category": "컴퓨터자격증",
     "status": "published",
     "is_featured": true,
@@ -26,7 +26,8 @@
     ],
     "marketing_url": "https://jmkcontents.com/exams/comactiv2",
     "created_at": "2026-03-24T02:12:03Z",
-    "updated_at": "2026-03-24T02:48:00Z"
+    "updated_at": "2026-11-25T00:00:00.000Z",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/d9/53/7cd953e8-41f5-bcfd-8e12-32745520d625/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   "concepts": [
     {

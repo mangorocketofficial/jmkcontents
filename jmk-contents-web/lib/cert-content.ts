@@ -32,6 +32,7 @@ export interface CertContent {
   category: string
   authority: { name: string; url: string }
   exam: { question_count: number; time_limit_min: number; pass_count: number }
+  pass_rule?: 'per_subject' | 'total' // 없으면 과목이 둘 이상일 때 per_subject
   weights_are_question_counts: boolean
   ios_url: string
   subjects: string[]

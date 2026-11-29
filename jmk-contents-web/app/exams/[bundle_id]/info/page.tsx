@@ -109,7 +109,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
           <dd>{exam.time_limit_min}분</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
-            {cert.subjects.length > 1
+            {(cert.pass_rule || (cert.subjects.length > 1 ? 'per_subject' : 'total')) === 'per_subject'
               ? '과목당 40점 이상, 전 과목 평균 60점 이상 (100점 만점)'
               : `100점 만점에 60점 이상 (${exam.pass_count}문항 이상 정답)`}
           </dd>
