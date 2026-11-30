@@ -21,9 +21,14 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="text-base font-bold mb-4">1. 적용 범위</h2>
-          <p className="text-muted-foreground">
-            본 개인정보 처리방침은 JMK Contents 웹사이트에서 제공하는 콘텐츠 열람,
-            문의 접수, 광고 노출 과정에 적용됩니다.
+          <p className="mb-2 text-muted-foreground">
+            본 개인정보 처리방침의 2조부터 8조까지는 JMK Contents 웹사이트에서 콘텐츠를 열람하고, 문의를 접수하고, 광고를 표시하는 과정에 적용됩니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            한국사능력검정시험 iOS 앱(App Store ID 6764552513, 2.0.0 이상)에는 10조가 적용됩니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            방침 변경 안내(8조)와 문의처(9조)는 웹사이트와 이 앱에 함께 적용됩니다.
           </p>
         </section>
 
@@ -176,8 +181,201 @@ export default function PrivacyPage() {
           </div>
         </section>
 
+        <section>
+          <h2 className="text-base font-bold mb-4">10. 한국사능력검정시험 앱</h2>
+          <h3 className="mt-6 mb-2 font-bold">10-1. 기기에 저장되는 정보</h3>
+          <p className="mb-2 text-muted-foreground">
+            이 앱은 회원가입이나 로그인을 요구하지 않습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            풀이 기록, 오답노트, 즐겨찾기, 시험 결과, 앱 설정은 기기에 저장됩니다. 합격 패스 보유 여부도 기기에 저장됩니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱을 삭제하면 기기의 앱 데이터도 삭제됩니다. 기기 백업을 사용하면 백업에 남아 있을 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            아래의 선택 통계, 문제 오류 신고, 이용 분석에 해당하는 정보는 외부로 전송됩니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-2. 선택 통계</h3>
+          <p className="mb-2 text-muted-foreground">
+            다른 수험생이 고른 보기의 비율을 보여 주기 위해, 기기에서 문항을 처음 풀 때 고른 보기를 Google Firebase(Cloud Firestore)로 보냅니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            문항 번호와 보기 번호별 횟수를 합산해 저장하며, 이 기록에 이름, 연락처, 계정이나 기기 식별자를 저장하지 않습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            개인별로 나누어 저장하지 않으므로 특정 사용자의 선택만 찾아 삭제할 수 없습니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-3. 문제 오류 신고</h3>
+          <p className="mb-2 text-muted-foreground">
+            오류를 신고하면 문항 번호, 신고 종류, 직접 입력한 내용(선택), 신고 시각, 운영체제 종류, 앱 버전을 Cloud Firestore로 보냅니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            문제를 확인하고 고치는 데 사용합니다. 입력란에 이름이나 연락처 같은 개인정보를 적지 말아 주세요.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            오류 신고 내용은 접수한 날부터 1년 안에 삭제합니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-4. 이용 분석과 앱 설정</h3>
+          <p className="mb-2 text-muted-foreground">
+            앱을 개선하고 광고와 구매 화면이 잘 작동하는지 확인하기 위해 Google Analytics for Firebase를 사용합니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱이 기록하는 정보는 문제 풀이를 마쳤을 때의 풀이 종류와 푼 문항 수·정답 수, 광고의 종류와 요청·수신·실패·표시·클릭·보상 여부, 배너의 종류·위치·상품과 이동한 사이트, 합격 패스 화면 방문, 구매·복원한 상품, 리뷰 안내 표시와 리뷰 링크 선택입니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱은 이용 분석을 끈 상태로 시작하며, 동의가 필요하지 않은 지역으로 확인된 경우에만 켭니다. 유럽경제지역(EEA), 영국, 스위스처럼 동의가 필요한 지역으로 확인되거나 지역을 확인하지 못하면 사용하지 않습니다. 광고에 동의해도 마찬가지입니다. 다만 다른 지역에서 사용하던 기기를 이런 지역에서 켜면, 지역을 확인하기 전 이전 설정 때문에 아주 잠깐 켜질 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            이용 분석을 켜면 Google Analytics는 앱 실행 정보, 앱과 기기의 정보, 대략적인 지역, 앱 인스턴스 식별자도 자동으로 처리할 수 있습니다. 추적을 허용하면 광고 식별자(IDFA)도 처리될 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            광고 표시 설정 등을 받기 위해 Firebase 원격 구성(Remote Config)을 사용하며, 이 과정에서 Firebase 설치 식별자와 앱·기기 정보가 처리될 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            Google Analytics의 사용자·이벤트 데이터는 설정에 따라 2개월 또는 14개월 동안 보관됩니다. 집계 보고서와 일부 데이터에는 이 설정이 적용되지 않으며 Google의 정책에 따라 보관됩니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-5. 광고와 추적 선택</h3>
+          <p className="mb-2 text-muted-foreground">
+            광고를 표시하고 성과를 측정하며 부정 이용을 막기 위해 Google AdMob을 사용합니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            Google은 IP 주소와 이를 바탕으로 추정한 대략적인 위치, 기기 식별자, 앱과 광고의 이용 정보, 진단·성능 정보를 처리할 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            iOS의 추적 허용 창에서 추적을 허용하거나 거부할 수 있고, iOS 설정의 &apos;개인정보 보호 및 보안 &gt; 추적&apos;에서 선택을 바꿀 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            추적을 거부해도 앱의 기능을 사용할 수 있지만 광고는 계속 표시될 수 있습니다. 거부하면 앱은 광고 식별자(IDFA)를 사용할 수 없습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            유럽경제지역(EEA), 영국, 스위스에서는 관련 규정에 따라 광고 동의 메시지가 표시될 수 있습니다. 다시 선택할 수 있는 지역에서는 앱의 &apos;설정 &gt; 광고 개인정보 선택&apos;에서 바꿀 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱에는 AppLovin, ironSource, Unity Ads의 광고 소프트웨어가 포함되어 있습니다. 현재 이 회사들의 광고를 받도록 설정하지 않았지만, 앱에서 이 소프트웨어가 실행되어 기기와 앱 정보를 처리할 수 있습니다. 이 회사들의 광고를 사용하게 되면 먼저 이 방침을 고칩니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-6. 구매</h3>
+          <p className="mb-2 text-muted-foreground">
+            합격 패스 결제와 구매 복원은 Apple이 처리하며, 회사는 카드 번호 등의 결제 수단 정보를 받지 않습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱은 Apple에서 받은 상품 정보와 구매 내역으로 합격 패스를 제공합니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            1.0에서 구독했고 구독이 유효하다면 구매 복원으로 합격 패스를 받을 수 있습니다. 구독은 자동으로 해지되지 않으며, &apos;Apple 계정 &gt; 구독&apos;에서 직접 해지할 수 있습니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-7. 문제 자료와 배너</h3>
+          <p className="mb-2 text-muted-foreground">
+            문제 자료를 받을 때는 Cloudflare, 배너 정보를 받을 때는 GitHub에 연결합니다. 연결 과정에서 IP 주소와 요청 정보 등이 각 회사에서 처리될 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            앱에 쿠팡 파트너스 상품 배너가 표시될 수 있으며, 배너를 통해 구매가 이루어지면 회사가 수수료를 받을 수 있습니다. 배너를 눌러 이동한 앱이나 사이트에는 해당 서비스의 개인정보 처리방침이 적용됩니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-8. 외부 서비스와 국외 처리</h3>
+          <p className="mb-2 text-muted-foreground">
+            앱 이용 정보는 다음 회사가 처리할 수 있으며, 처리 장소에는 대한민국 밖의 국가가 포함될 수 있습니다.
+          </p>
+          <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+            <li>
+              Google: 광고, 이용 분석, 앱 설정, 선택 통계, 오류 신고 —{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://policies.google.com/privacy
+              </a>
+            </li>
+            <li>
+              AppLovin: 광고 소프트웨어 —{' '}
+              <a
+                href="https://legal.applovin.com/privacy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://legal.applovin.com/privacy/
+              </a>
+            </li>
+            <li>
+              Unity(ironSource 포함): 광고 소프트웨어 —{' '}
+              <a
+                href="https://unity.com/legal/privacy-policy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://unity.com/legal/privacy-policy
+              </a>
+            </li>
+            <li>
+              Apple: 구매와 복원 —{' '}
+              <a
+                href="https://www.apple.com/legal/privacy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://www.apple.com/legal/privacy/
+              </a>
+            </li>
+            <li>
+              Cloudflare: 문제 자료 제공 —{' '}
+              <a
+                href="https://www.cloudflare.com/privacypolicy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://www.cloudflare.com/privacypolicy/
+              </a>
+            </li>
+            <li>
+              GitHub: 배너 정보 제공 —{' '}
+              <a
+                href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-all underline underline-offset-4"
+              >
+                https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+              </a>
+            </li>
+          </ul>
+          <p className="mb-2 text-muted-foreground">
+            선택 통계와 오류 신고를 저장하는 Cloud Firestore의 위치는 대한민국 서울입니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            10-2부터 10-7까지 설명한 정보는 각 기능을 이용하거나 앱에 광고가 표시될 때 인터넷을 통해 해당 회사로 전송되며, 미국 등 각 회사가 서버를 운영하는 국가에서 처리될 수 있습니다. 처리 목적은 각 항목의 설명과 같습니다. 보관 기간은 이 방침에 적힌 기간을 따르고, 적히지 않은 정보는 각 회사의 방침을 따릅니다. 각 회사의 처리 국가와 연락처는 위 링크에서 확인할 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            오류 신고와 구매는 이용하지 않을 수 있고, 추적은 10-5의 방법으로 거부할 수 있습니다. 문제를 풀면 10-2의 정보가 전송되며, 이 전송만 따로 끄는 기능은 없습니다. 전송을 원하지 않으면 인터넷을 끈 상태에서 앱을 사용할 수 있지만 예전 회차 내려받기 등은 이용할 수 없고, 이후 인터넷에 연결되면 저장된 정보가 전송될 수 있습니다.
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-9. 이용자의 권리</h3>
+          <p className="mb-2 text-muted-foreground">
+            9조의 문의처로 개인정보의 열람, 정정, 삭제, 처리 정지나 동의 철회를 요청할 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            개인을 식별할 수 없게 저장한 정보는 본인의 것인지 확인할 수 없어 개별 처리가 어려울 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            유럽경제지역(EEA), 영국, 스위스의 이용자는 해당 지역의 법에 따라 추가 권리를 행사하거나 감독기관에 문의할 수 있습니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            개인정보 처리 담당: JMK Contents 운영자 (연락처: 9조의 이메일)
+          </p>
+          <h3 className="mt-6 mb-2 font-bold">10-10. 아동</h3>
+          <p className="mb-2 text-muted-foreground">
+            이 앱은 만 14세 미만 아동을 대상으로 하지 않습니다. 만 14세 미만 아동의 개인정보가 수집된 사실을 알게 되면 삭제하는 등 필요한 조치를 합니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            시행일: 2026년 11월 30일
+          </p>
+        </section>
+
         <div className="text-sm text-muted-foreground border-t pt-6 mt-8">
-          <p>최종 업데이트: 2026년 11월 28일</p>
+          <p>최종 업데이트: 2026년 11월 30일</p>
         </div>
       </div>
     </div>
