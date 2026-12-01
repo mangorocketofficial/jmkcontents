@@ -6,7 +6,7 @@
 // slug를 주면 그 종목만 다시 받는다.
 //
 // 일정이 바뀌거나 새해 일정이 등록되면 다시 돌려서 커밋한다.
-// 컴퓨터활용능력은 대한상공회의소 시험이라 이 API에 없다.
+// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
@@ -20,6 +20,10 @@ const CERTS = [
   { slug: 'miyongsa-pibu', name: '미용사(피부)', jmCd: '7947', grdCd: '40' },
   { slug: 'miyongsa-makeup', name: '미용사(메이크업)', jmCd: '7967', grdCd: '40' },
   { slug: 'hansigjorigineungsa', name: '한식조리기능사', jmCd: '7910', grdCd: '40' },
+  { slug: 'yangsigjorigineungsa', name: '양식조리기능사', jmCd: '7911', grdCd: '40' },
+  { slug: 'jegwagineungsa', name: '제과기능사', jmCd: '7892', grdCd: '40' },
+  { slug: 'jeppanggineungsa', name: '제빵기능사', jmCd: '7893', grdCd: '40' },
+  { slug: 'jeongigisa', name: '전기기사', jmCd: '1150', grdCd: '30' },
   { slug: 'jeongigineungsa', name: '전기기능사', jmCd: '7780', grdCd: '40' },
   { slug: 'saneobanjeongisa', name: '산업안전기사', jmCd: '1431', grdCd: '30' },
   { slug: 'saneobanjeonsaneobgisa', name: '산업안전산업기사', jmCd: '2381', grdCd: '31' },

@@ -12,6 +12,7 @@
   "time_limit_min": 60,
   "pass_count": 36
  },
+ "pass_rule": "total",
  "weights_are_question_counts": true,
  "ios_url": "https://apps.apple.com/kr/app/id6578423826",
  "subjects": [

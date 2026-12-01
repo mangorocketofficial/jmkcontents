@@ -12,8 +12,9 @@
   "time_limit_min": 60,
   "pass_count": 36
  },
+ "pass_rule": "total",
  "weights_are_question_counts": false,
- "ios_url": "",
+ "ios_url": "https://apps.apple.com/kr/app/id6839889900",
  "subjects": [
   "양식 재료관리, 음식조리 및 위생관리"
  ],

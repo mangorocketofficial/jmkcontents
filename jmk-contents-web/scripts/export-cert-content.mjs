@@ -38,8 +38,9 @@ const CERTS = [
   { cert: 'safety_ind', slug: 'saneobanjeonsaneobgisa', name: '산업안전산업기사', category: '산업기사', authority: QNET, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/2c/ff/392cff1b-4cd8-e973-1223-984a39476a9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'hansik', slug: 'hansigjorigineungsa', name: '한식조리기능사', category: '기능사', authority: QNET, existing: true,
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/16/a5/0f16a5a2-46d3-7c06-32e4-cd8e81f9dc8d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
-  { cert: 'yangsik', slug: 'yangsigjorigineungsa', name: '양식조리기능사', category: '기능사', storePending: true, includeReviewMaterials: true,
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/14/d9/a314d917-c23a-9377-6e06-436af28e809f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'yangsik', slug: 'yangsigjorigineungsa', name: '양식조리기능사', category: '기능사', includeReviewMaterials: true,
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/00/8f/d8008f3d-7b2b-5d3a-dcf3-b26ddc5de5ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg',
     authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7911' } },
   { cert: 'comp1', slug: 'comactiv1', name: '컴퓨터활용능력 1급', category: '컴퓨터자격증', authority: KORCHAM, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/63/69/b36369da-8292-9762-1805-088edf3081e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
@@ -52,6 +53,14 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/5b/9b/b55b9bb5-b348-c1d7-4676-2ae6e3416d74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'barista', slug: 'barista2geup', name: '바리스타 2급', category: '기타전문자격증', authority: KCA, passRule: 'total',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/33/0d/d1330d7d-eb54-dc7c-21c2-5b011d2b6d52/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'bakery', slug: 'jegwagineungsa', name: '제과기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/8a/77/a78a77a7-1363-31d2-b6b9-05a81ceea3c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'bread', slug: 'jeppanggineungsa', name: '제빵기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/4f/1c/a64f1c63-2901-bcd7-31cf-8455af7f7021/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'elec_eng', slug: 'jeongigisa', name: '전기기사', category: '기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/b5/ba/1cb5ba7a-1125-d2b2-f5d8-48fc6a0ccb89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'word', slug: 'wodeupeuroseseo', name: '워드프로세서', category: '컴퓨터자격증', authority: KORCHAM, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/56/59/d1565971-0c40-23d7-95fb-1cb1dd68d65b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
 ]
 
 const certAppsDir = process.argv[2]
