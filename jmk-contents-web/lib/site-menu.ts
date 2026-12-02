@@ -1,5 +1,5 @@
 import { cache } from 'react'
-import { getAppsWithContentCounts } from '@/lib/content'
+import { getAppsWithConceptCounts } from '@/lib/content'
 import { countQuestions, getCertContent, getCertSlugs } from '@/lib/cert-content'
 import type { SidebarGroup } from '@/components/SiteSidebar'
 
@@ -17,7 +17,7 @@ const CATEGORY_ORDER = ['기능사', '산업기사', '기사', '컴퓨터자격�
 // 사이트에 올라온 종목 전체: 종목 정보(Firestore·data/exams)에 콘텐츠 DB 문항 수를 붙인다.
 export const getSiteExams = cache(async (): Promise<SiteExam[]> => {
   const [apps, slugs] = await Promise.all([
-    getAppsWithContentCounts().catch(() => []),
+    getAppsWithConceptCounts().catch(() => []),
     getCertSlugs(),
   ])
   const certs = new Map(

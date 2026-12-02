@@ -1,6 +1,7 @@
 'use server'
 
-import { revalidatePath } from 'next/cache'
+import { revalidatePath, updateTag } from 'next/cache'
+import { PUBLIC_APPS_TAG, PUBLIC_CONCEPTS_TAG } from '@/lib/content-cache-tags'
 import { getFirestoreDb } from '@/lib/firebase/admin'
 import { COLLECTIONS, AppCategory } from '@/lib/firebase/types'
 
@@ -64,6 +65,7 @@ export async function createApp(data: AppFormData): Promise<AppActionResult> {
 
     await db.collection(COLLECTIONS.APPS).doc(data.bundle_id).set(appData)
 
+    updateTag(PUBLIC_APPS_TAG)
     revalidatePath('/exams')
     revalidatePath('/')
     revalidatePath('/concepts')
@@ -119,6 +121,7 @@ export async function updateApp(
 
     await docRef.update(updateData)
 
+    updateTag(PUBLIC_APPS_TAG)
     revalidatePath('/exams')
     revalidatePath(`/exams/${bundleId}`)
     revalidatePath('/')
@@ -184,6 +187,8 @@ export async function deleteApp(bundleId: string): Promise<AppActionResult> {
 
     const deletedCount = conceptsSnapshot.size + lecturesSnapshot.size
 
+    updateTag(PUBLIC_APPS_TAG)
+    updateTag(PUBLIC_CONCEPTS_TAG)
     revalidatePath('/exams')
     revalidatePath('/')
     revalidatePath('/concepts')

@@ -61,12 +61,11 @@ export async function generateMetadata({ params }: ExamPageProps) {
 
 export default async function ExamPage({ params }: ExamPageProps) {
   const { bundle_id } = await params
-  const [storedApp, concepts, cert] = await Promise.all([
+  const [storedApp, cert] = await Promise.all([
     getAppByBundleId(bundle_id),
-    getConceptsByAppId(bundle_id),
     getCertContent(bundle_id),
   ])
-
+  const concepts = !cert && storedApp ? await getConceptsByAppId(bundle_id) : []
   const app = storedApp || certAsApp(cert)
 
   if (!app) {

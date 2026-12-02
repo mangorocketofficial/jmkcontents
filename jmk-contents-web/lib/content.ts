@@ -1,11 +1,13 @@
 import { cache } from 'react'
+import { unstable_cache } from 'next/cache'
+import { PUBLIC_APPS_TAG, PUBLIC_CONCEPTS_TAG } from './content-cache-tags'
 import type { App, Concept, Lecture } from './firebase/types'
 import * as firebaseContent from './firebase/apps'
 import * as localContent from './local-content'
 
 type ConceptWithAppName = Concept & { app_name: string }
 type LectureWithAppName = Lecture & { app_name: string }
-type AppWithContentCounts = App & { conceptCount: number; lectureCount: number }
+type AppWithConceptCount = App & { conceptCount: number }
 
 interface ContentSnapshotInput {
   firebaseApps: App[]
@@ -179,37 +181,48 @@ export function buildContentSnapshot(input: ContentSnapshotInput): ContentSnapsh
   }
 }
 
-const loadContentSnapshot = cache(async (): Promise<ContentSnapshot> => {
-  const [
-    firebaseApps,
-    localApps,
-    firebaseConcepts,
-    localConcepts,
-    firebaseLectures,
-    localLectures,
-  ] = await Promise.all([
-    firebaseContent.getApps(),
-    localContent.getApps(),
-    firebaseContent.getAllConcepts(),
-    localContent.getAllConcepts(),
-    firebaseContent.getAllLectures(),
-    localContent.getAllLectures(),
-  ])
+const CACHE_SECONDS = 3600
 
-  return buildContentSnapshot({
-    firebaseApps,
-    localApps,
-    firebaseConcepts,
-    localConcepts,
-    firebaseLectures,
-    localLectures,
-  })
+// Next's Data Cache is shared across requests. Do not cache fallback data on errors.
+// Dates are restored explicitly because cache hits return JSON, not Date instances.
+const cachedApps = unstable_cache(firebaseContent.readPublishedApps, ['public-apps-v1'], {
+  revalidate: CACHE_SECONDS,
+  tags: [PUBLIC_APPS_TAG],
 })
+const cachedConceptRefs = unstable_cache(firebaseContent.readConceptRefs, ['public-concept-refs-v1'], {
+  revalidate: CACHE_SECONDS,
+  tags: [PUBLIC_CONCEPTS_TAG],
+})
+const cachedConceptsForApp = unstable_cache(
+  firebaseContent.readConceptsForApp,
+  ['public-app-concepts-v1'],
+  { revalidate: CACHE_SECONDS, tags: [PUBLIC_CONCEPTS_TAG] },
+)
 
-export async function getApps(): Promise<App[]> {
-  const snapshot = await loadContentSnapshot()
-  return snapshot.apps
+function restoreDates<T extends { created_at: Date; updated_at: Date }>(row: T): T {
+  return {
+    ...row,
+    created_at: new Date(row.created_at),
+    updated_at: new Date(row.updated_at),
+  }
 }
+
+async function readPublic<T>(read: () => Promise<T[]>, label: string): Promise<T[]> {
+  try {
+    return await read()
+  } catch (error) {
+    console.error(`Error fetching public ${label}:`, error)
+    return []
+  }
+}
+
+export const getApps = cache(async (): Promise<App[]> => {
+  const [remote, local] = await Promise.all([
+    readPublic(cachedApps, 'apps'),
+    localContent.getApps(),
+  ])
+  return mergeApps([...remote.map(restoreDates), ...local])
+})
 
 export async function getFeaturedApps(): Promise<App[]> {
   const apps = await getApps()
@@ -221,9 +234,25 @@ export async function getAppByBundleId(bundleId: string): Promise<App | null> {
   return apps.find((app) => app.bundle_id === bundleId) || null
 }
 
+const loadConceptsForApp = cache(async (appId: string): Promise<ConceptWithAppName[]> => {
+  const app = await getAppByBundleId(appId)
+  if (!app) return []
+
+  const [remote, local] = await Promise.all([
+    readPublic(() => cachedConceptsForApp(appId), 'app concepts'),
+    localContent.getConceptsByAppId(appId),
+  ])
+  return mergeConcepts(
+    [...remote.map(restoreDates), ...local].map((concept) => ({
+      ...concept,
+      app_name: app.app_name,
+    })),
+    new Map([[appId, app.app_name]])
+  )
+})
+
 export async function getConceptsByAppId(appId: string): Promise<Concept[]> {
-  const snapshot = await loadContentSnapshot()
-  return sortAppConcepts(snapshot.concepts.filter((concept) => concept.app_id === appId))
+  return sortAppConcepts(await loadConceptsForApp(appId))
 }
 
 export async function getConceptsByCategory(appId: string, category: string): Promise<Concept[]> {
@@ -232,8 +261,16 @@ export async function getConceptsByCategory(appId: string, category: string): Pr
 }
 
 export async function getLecturesByAppId(appId: string): Promise<Lecture[]> {
-  const snapshot = await loadContentSnapshot()
-  return sortLectures(snapshot.lectures.filter((lecture) => lecture.app_id === appId))
+  const app = await getAppByBundleId(appId)
+  if (!app) return []
+  const [remote, local] = await Promise.all([
+    firebaseContent.getLecturesByAppId(appId),
+    localContent.getLecturesByAppId(appId),
+  ])
+  return mergeLectures(
+    [...remote, ...local].map((lecture) => ({ ...lecture, app_name: app.app_name })),
+    new Map([[appId, app.app_name]])
+  )
 }
 
 export async function getLecturesByCategory(appId: string, category: string): Promise<Lecture[]> {
@@ -242,31 +279,38 @@ export async function getLecturesByCategory(appId: string, category: string): Pr
 }
 
 export async function getAllConcepts(): Promise<ConceptWithAppName[]> {
-  const snapshot = await loadContentSnapshot()
-  return snapshot.concepts
+  const apps = await getApps()
+  // Reuse the same bounded per-app cache as the individual concept pages.
+  // Never store all full-text concepts in one oversized cache entry.
+  return sortAllConcepts(
+    (await Promise.all(apps.map((app) => loadConceptsForApp(app.bundle_id)))).flat()
+  )
 }
 
 export async function getAllLectures(): Promise<LectureWithAppName[]> {
-  const snapshot = await loadContentSnapshot()
-  return snapshot.lectures
+  const [apps, remote, local] = await Promise.all([
+    getApps(),
+    firebaseContent.getAllLectures(),
+    localContent.getAllLectures(),
+  ])
+  const names = new Map(apps.map((app) => [app.bundle_id, app.app_name]))
+  return mergeLectures([...remote, ...local].filter((row) => names.has(row.app_id)), names)
 }
 
-export async function getAppsWithContentCounts(): Promise<AppWithContentCounts[]> {
-  const snapshot = await loadContentSnapshot()
-  const conceptCounts = new Map<string, number>()
-  const lectureCounts = new Map<string, number>()
-
-  snapshot.concepts.forEach((concept) => {
-    conceptCounts.set(concept.app_id, (conceptCounts.get(concept.app_id) || 0) + 1)
-  })
-
-  snapshot.lectures.forEach((lecture) => {
-    lectureCounts.set(lecture.app_id, (lectureCounts.get(lecture.app_id) || 0) + 1)
-  })
-
-  return snapshot.apps.map((app) => ({
+export const getAppsWithConceptCounts = cache(async (): Promise<AppWithConceptCount[]> => {
+  const [apps, remote, local] = await Promise.all([
+    getApps(),
+    readPublic(cachedConceptRefs, 'concept counts'),
+    localContent.getConceptRefs(),
+  ])
+  const counts = new Map<string, Set<string>>()
+  for (const { id, app_id } of [...remote, ...local]) {
+    let ids = counts.get(app_id)
+    if (!ids) counts.set(app_id, (ids = new Set()))
+    ids.add(id)
+  }
+  return apps.map((app) => ({
     ...app,
-    conceptCount: conceptCounts.get(app.bundle_id) || 0,
-    lectureCount: lectureCounts.get(app.bundle_id) || 0,
+    conceptCount: counts.get(app.bundle_id)?.size ?? 0,
   }))
-}
+})

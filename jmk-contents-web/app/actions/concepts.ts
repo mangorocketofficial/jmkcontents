@@ -1,6 +1,7 @@
 'use server'
 
-import { revalidatePath } from 'next/cache'
+import { revalidatePath, updateTag } from 'next/cache'
+import { PUBLIC_CONCEPTS_TAG } from '@/lib/content-cache-tags'
 import { getFirestoreDb } from '@/lib/firebase/admin'
 import { COLLECTIONS } from '@/lib/firebase/types'
 
@@ -41,6 +42,7 @@ export async function createConcept(data: ConceptFormData): Promise<ConceptActio
 
     await db.collection(COLLECTIONS.CONCEPTS).doc(conceptId).set(conceptData)
 
+    updateTag(PUBLIC_CONCEPTS_TAG)
     revalidatePath('/admin/concepts')
     revalidatePath(`/exams/${data.app_id}/concepts`)
     revalidatePath('/concepts')
@@ -85,6 +87,7 @@ export async function updateConcept(
     await docRef.update(updateData)
 
     const appId = data.app_id || doc.data()?.app_id
+    updateTag(PUBLIC_CONCEPTS_TAG)
     revalidatePath('/admin/concepts')
     revalidatePath('/concepts')
     if (appId) {
@@ -121,6 +124,7 @@ export async function deleteConcept(conceptId: string): Promise<ConceptActionRes
     const appId = doc.data()?.app_id
     await docRef.delete()
 
+    updateTag(PUBLIC_CONCEPTS_TAG)
     revalidatePath('/admin/concepts')
     revalidatePath('/concepts')
     if (appId) {

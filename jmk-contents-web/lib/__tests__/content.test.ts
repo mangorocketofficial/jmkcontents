@@ -1,3 +1,5 @@
+/** @jest-environment node */
+
 import { buildContentSnapshot, getHomepageExamPreview } from '../content'
 import type { App, Concept, Lecture } from '../firebase/types'
 

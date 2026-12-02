@@ -82,25 +82,64 @@ function getEmbeddedLecturesFromApp(app: App): Lecture[] {
 /**
  * 모든 published 앱 목록 가져오기
  */
+export async function readPublishedApps(): Promise<App[]> {
+  const snapshot = await getFirestoreDb()
+    .collection(COLLECTIONS.APPS)
+    .where('status', '==', 'published')
+    .orderBy('created_at', 'desc')
+    .get()
+
+  return snapshot.docs.map(doc => {
+    const data = doc.data()
+    return {
+      ...data,
+      bundle_id: doc.id,
+      created_at: toDate(data.created_at),
+      updated_at: toDate(data.updated_at),
+    }
+  }) as App[]
+}
+
 export async function getApps(): Promise<App[]> {
   try {
-    const db = getFirestoreDb()
-    const snapshot = await db
-      .collection(COLLECTIONS.APPS)
-      .where('status', '==', 'published')
-      .orderBy('created_at', 'desc')
-      .get()
-
-    return snapshot.docs.map(doc => ({
-      ...doc.data(),
-      bundle_id: doc.id,
-      created_at: toDate(doc.data().created_at),
-      updated_at: toDate(doc.data().updated_at),
-    })) as App[]
+    return await readPublishedApps()
   } catch (error) {
     console.error('Error fetching apps from Firestore:', error)
     return []
   }
+}
+
+/** Only the fields the site menu needs for exact, deduplicated counts. */
+export async function readConceptRefs(): Promise<Pick<Concept, 'id' | 'app_id'>[]> {
+  const snapshot = await getFirestoreDb()
+    .collection(COLLECTIONS.CONCEPTS)
+    .select('app_id', 'created_at')
+    .get()
+  return snapshot.docs.flatMap(doc => {
+    const { app_id, created_at } = doc.data()
+    // The former global orderBy excluded documents without created_at.
+    return typeof app_id === 'string' && created_at !== undefined
+      ? [{ id: doc.id, app_id }]
+      : []
+  })
+}
+
+/** Restrict the query on the server; sort the merged records in the content layer. */
+export async function readConceptsForApp(appId: string): Promise<Concept[]> {
+  const snapshot = await getFirestoreDb()
+    .collection(COLLECTIONS.CONCEPTS)
+    .where('app_id', '==', appId)
+    .get()
+  return snapshot.docs.flatMap(doc => {
+    const data = doc.data()
+    if (data.created_at === undefined) return []
+    return [{
+      ...data,
+      id: doc.id,
+      created_at: toDate(data.created_at),
+      updated_at: toDate(data.updated_at),
+    } as Concept]
+  })
 }
 
 /**
