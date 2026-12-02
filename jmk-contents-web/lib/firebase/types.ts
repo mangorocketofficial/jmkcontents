@@ -30,6 +30,8 @@ export interface App {
   status: 'draft' | 'published' | 'archived'
   icon_url?: string
   app_store_url?: string
+  google_play_url?: string
+  toss_miniapp_url?: string
   marketing_url?: string
   rating?: number
   review_count?: number
