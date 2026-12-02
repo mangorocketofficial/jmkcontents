@@ -144,6 +144,11 @@ export async function getLecturesByCategory(_appId: string, _category: string): 
   return []
 }
 
+export async function getConceptRefs(): Promise<Pick<Concept, 'id' | 'app_id'>[]> {
+  const exams = await loadExamContent()
+  return exams.flatMap(({ concepts }) => concepts.map(({ id, app_id }) => ({ id, app_id })))
+}
+
 export async function getAllConcepts(): Promise<(Concept & { app_name: string })[]> {
   const exams = await loadExamContent()
   return exams
