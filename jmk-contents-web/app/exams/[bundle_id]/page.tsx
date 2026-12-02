@@ -2,7 +2,9 @@ import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { extractAppLegalInfo, getStoreLinkMetadata } from '@/lib/utils'
+import { extractAppLegalInfo } from '@/lib/utils'
+import { getExamStoreLinks } from '@/lib/exam-store-links'
+import { Apple, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
 import { countQuestions, getCertContent, type CertContent } from '@/lib/cert-content'
@@ -71,9 +73,14 @@ export default async function ExamPage({ params }: ExamPageProps) {
     notFound()
   }
 
-  const appStoreUrl = app.app_store_url
-    || `https://apps.apple.com/search?term=${encodeURIComponent(app.app_name_full || app.app_name)}`
-  const storeLinkMetadata = getStoreLinkMetadata(app.app_store_url || appStoreUrl)
+  const storeLinks = getExamStoreLinks(bundle_id, {
+    catalog: app.app_store_url,
+    ios: cert?.ios_url,
+    android: app.google_play_url,
+    toss: app.toss_miniapp_url,
+  })
+  const tossSearchOnly = bundle_id === 'jigechaunjeongineungsa'
+    && !storeLinks.some((link) => link.platform === 'toss')
   const descriptionInfo = extractAppLegalInfo(app.description)
   const fullDescriptionInfo = extractAppLegalInfo(app.description_full)
   const termsOfUseUrl = descriptionInfo.termsOfUseUrl || fullDescriptionInfo.termsOfUseUrl
@@ -111,12 +118,12 @@ export default async function ExamPage({ params }: ExamPageProps) {
               </tr>
             </thead>
             <tbody>
-              {cert.ios_url && (
+              {storeLinks.length > 0 && (
                 <tr className="border-b bg-muted/30">
                   <td className="px-2 py-2 text-center text-xs font-bold text-emerald-700">공지</td>
                   <td colSpan={multiSubject ? 3 : 2} className="px-2 py-2">
-                    <a href={cert.ios_url} target="_blank" rel="noopener noreferrer" className="hover:underline">
-                      기출 회차별 풀이와 모의고사는 {cert.name} 앱에서 볼 수 있습니다 (App Store)
+                    <a href="#app-download" className="underline-offset-4 hover:underline">
+                      {cert.name} 앱 다운로드{(tossSearchOnly || storeLinks.some((link) => link.platform === 'toss')) && ' 및 토스 이용 안내'}
                     </a>
                   </td>
                 </tr>
@@ -162,10 +169,10 @@ export default async function ExamPage({ params }: ExamPageProps) {
       )}
 
       {/* App Download - Secondary CTA */}
-      {(!cert || app.app_store_url) && <section className="mt-10">
+      {(storeLinks.length > 0 || tossSearchOnly || termsOfUseUrl || privacyPolicyUrl) && <section id="app-download" className="mt-10 scroll-mt-6">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle>📱 기출문제 앱 다운받기</CardTitle>
+            <CardTitle>{storeLinks.length > 0 || tossSearchOnly ? "기출문제 앱 이용하기" : "앱 정보"}</CardTitle>
             <CardDescription>
               {app.app_name} 기출문제를 앱에서 풀어보세요
             </CardDescription>
@@ -175,12 +182,17 @@ export default async function ExamPage({ params }: ExamPageProps) {
               {app.icon_url && (
                 <img src={app.icon_url} alt="" className="w-12 h-12 rounded-lg" />
               )}
-              <a href={appStoreUrl} target="_blank" rel="noopener noreferrer">
-                <Button variant="outline" className="gap-2">
-                  <span>{storeLinkMetadata.icon}</span>
-                  {storeLinkMetadata.label}
-                </Button>
-              </a>
+              {storeLinks.map(({ platform, href, label }) => {
+                const Icon = platform === 'ios' ? Apple : platform === 'android' ? Play : Smartphone
+                return (
+                  <Button key={platform} asChild variant="outline" className="min-h-11">
+                    <a href={href} target="_blank" rel="noopener noreferrer" data-store={platform}>
+                      <Icon aria-hidden="true" />
+                      {label}
+                    </a>
+                  </Button>
+                )
+              })}
               {app.rating !== undefined && app.rating > 0 && (
                 <span className="text-sm text-muted-foreground">
                   ⭐ {app.rating.toFixed(1)}
@@ -190,6 +202,15 @@ export default async function ExamPage({ params }: ExamPageProps) {
                 </span>
               )}
             </div>
+
+            {tossSearchOnly && (
+              <details className="rounded-md border bg-background px-4 py-3 text-sm">
+                <summary className="cursor-pointer font-medium">토스에서 찾는 방법</summary>
+                <p className="mt-2 text-muted-foreground">
+                  토스 앱 검색창에 <strong>지게차운전기능사</strong>를 입력해 열어보세요.
+                </p>
+              </details>
+            )}
 
             {(termsOfUseUrl || privacyPolicyUrl) && (
               <div className="border-t pt-4 text-sm text-muted-foreground flex flex-wrap items-center gap-4">
