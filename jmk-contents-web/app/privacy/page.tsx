@@ -382,9 +382,9 @@ export default function PrivacyPage() {
           <p className="mb-2 text-muted-foreground">
             이 안내는 JMK Contents가 제공하는 JLPT 모의고사, N3, N4, N5 학습 iOS 앱(App Store ID 6763704119)의 9.2.0부터 적용됩니다.
           </p>
-          <h4 className="mb-2 mt-5 font-bold">학습 기록과 동기화</h4>
+          <h4 className="mb-2 mt-5 font-bold">기기 학습 기록과 선택 통계</h4>
           <p className="mb-2 text-muted-foreground">
-            문제 풀이 기록, 정답과 오답, 즐겨찾기, 학습 설정은 기기에 저장됩니다. 사용자가 앱에서 익명 로그인을 선택하고 동기화를 사용하면 Supabase가 발급한 계정 식별자와 학습 설정 및 동기화한 학습 기록을 백업과 복원을 위해 서버에 저장합니다. 익명 로그인에 이름이나 이메일 주소는 필요하지 않습니다. 다른 학습자의 선택 통계를 제공하는 기능은 서버에 시험 종류, 문항 번호, 선택한 답을 전송합니다.
+            문제 풀이 기록, 정답과 오답, 즐겨찾기, 학습 설정은 기기에 저장됩니다. 선택 통계를 위해 문항 식별자와 사용자가 고른 보기의 집계값을 Google Firebase Cloud Firestore에 전송합니다. 이 기능에는 회원 계정이 필요하지 않으며 개인의 학습 기록과 즐겨찾기는 통계 서버로 전송하지 않습니다.
           </p>
           <h4 className="mb-2 mt-5 font-bold">광고와 개인정보 선택</h4>
           <p className="mb-2 text-muted-foreground">
@@ -392,16 +392,16 @@ export default function PrivacyPage() {
           </p>
           <h4 className="mb-2 mt-5 font-bold">구매 및 삭제 요청</h4>
           <p className="mb-2 text-muted-foreground">
-            영구 광고 제거 결제와 구매 복원은 Apple이 처리합니다. 앱에는 광고 제거 구매 여부가 저장되며 앱은 카드 번호를 받지 않습니다. 저장된 기기 기록을 삭제하려면 iOS에서 앱을 삭제할 수 있습니다. 서버에 동기화한 기록의 열람 또는 삭제는 앱 설정의 문의하기를 통해 요청할 수 있습니다. 동기화 정보는 서비스 제공에 필요한 기간 동안 보관하며, 삭제 요청은 적용되는 보관 의무를 고려해 처리합니다.
+            영구 광고 제거 결제와 구매 복원은 Apple이 처리합니다. 앱에는 광고 제거 구매 여부가 저장되며 앱은 카드 번호를 받지 않습니다. 저장된 기기 기록을 삭제하려면 iOS에서 앱을 삭제할 수 있습니다. 이전 버전에서 동기화한 기록이나 개인정보에 관한 요청은 앱 설정의 문의하기를 이용해 주세요.
           </p>
           <div lang="en" className="mt-8">
           <h3 className="mb-3 font-bold">JLPT Study iOS Privacy Policy</h3>
             <p className="mb-2 text-muted-foreground">
               This section applies to version 9.2.0 and later of the JLPT N3, N4 and N5 study app offered by JMK Contents (App Store ID 6763704119).
             </p>
-            <h4 className="mb-2 mt-5 font-bold">Study records and sync</h4>
+            <h4 className="mb-2 mt-5 font-bold">Local study records and answer statistics</h4>
             <p className="mb-2 text-muted-foreground">
-              Your device stores practice history, answers, bookmarks and study settings. If you choose anonymous sign-in and use sync, Supabase stores a generated account identifier, your study settings and the study records you sync for backup and restoration. Anonymous sign-in does not require a name or email address. The answer distribution feature sends the exam track, question number and selected answer to the server.
+              Your device stores practice history, answers, bookmarks, and study settings. The answer distribution feature sends a question identifier and the selected option as an aggregate count increment to Google Firebase Cloud Firestore. This feature works without an account and does not send your personal study history or bookmarks to the statistics database.
             </p>
             <h4 className="mb-2 mt-5 font-bold">Advertising and privacy choices</h4>
             <p className="mb-2 text-muted-foreground">
@@ -409,7 +409,7 @@ export default function PrivacyPage() {
             </p>
             <h4 className="mb-2 mt-5 font-bold">Purchases and deletion</h4>
             <p className="mb-2 text-muted-foreground">
-              Apple processes permanent ad removal purchases and restores. The app stores the ad removal entitlement and does not receive your payment card number. Deleting the app in iOS removes local records. To request access to or deletion of synchronized records, use the contact option in the app’s settings. Synced information is kept for the period needed to provide the service. Deletion requests are handled subject to applicable retention obligations.
+              Apple processes permanent ad removal purchases and restores. The app stores the ad removal entitlement and does not receive your payment card number. Deleting the app in iOS removes local records. For privacy requests, including questions about records synced by an earlier app version, use the contact option in the app’s settings.
             </p>
           </div>
         </section>
