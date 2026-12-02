@@ -28,7 +28,10 @@ export default function PrivacyPage() {
             한국사능력검정시험 iOS 앱(App Store ID 6764552513, 2.0.0 이상)에는 10조가 적용됩니다.
           </p>
           <p className="mb-2 text-muted-foreground">
-            방침 변경 안내(8조)와 문의처(9조)는 웹사이트와 이 앱에 함께 적용됩니다.
+            JLPT 모의고사, N3, N4, N5 학습 iOS 앱(App Store ID 6763704119, 9.2.0 이상)에는 <a href="#jlpt" className="underline underline-offset-4">11조</a>가 적용됩니다.
+          </p>
+          <p className="mb-2 text-muted-foreground">
+            방침 변경 안내(8조)와 문의처(9조)는 웹사이트와 위 두 앱에 함께 적용됩니다.
           </p>
         </section>
 
@@ -374,8 +377,45 @@ export default function PrivacyPage() {
           </p>
         </section>
 
+        <section id="jlpt" className="scroll-mt-8">
+          <h2 className="mb-4 text-base font-bold">11. JLPT 모의고사, N3, N4, N5 학습</h2>
+          <p className="mb-2 text-muted-foreground">
+            이 안내는 JMK Contents가 제공하는 JLPT 모의고사, N3, N4, N5 학습 iOS 앱(App Store ID 6763704119)의 9.2.0부터 적용됩니다.
+          </p>
+          <h4 className="mb-2 mt-5 font-bold">학습 기록과 동기화</h4>
+          <p className="mb-2 text-muted-foreground">
+            문제 풀이 기록, 정답과 오답, 즐겨찾기, 학습 설정은 기기에 저장됩니다. 사용자가 앱에서 익명 로그인을 선택하고 동기화를 사용하면 Supabase가 발급한 계정 식별자와 학습 설정 및 동기화한 학습 기록을 백업과 복원을 위해 서버에 저장합니다. 익명 로그인에 이름이나 이메일 주소는 필요하지 않습니다. 다른 학습자의 선택 통계를 제공하는 기능은 서버에 시험 종류, 문항 번호, 선택한 답을 전송합니다.
+          </p>
+          <h4 className="mb-2 mt-5 font-bold">광고와 개인정보 선택</h4>
+          <p className="mb-2 text-muted-foreground">
+            무료 이용 중에는 Google AdMob을 통해 광고가 제공될 수 있습니다. Google의 광고 SDK는 광고 표시, 성과 측정, 부정 사용 방지를 위해 기기 식별자, IP 주소, 광고 및 앱 사용 정보와 진단 정보를 처리할 수 있습니다. 앱은 광고를 요청하기 전에 Google UMP로 광고 요청이 가능한지 확인합니다. 해당 지역에서는 최초 동의 화면에서 동의하지 않음을 선택할 수 있으며, 앱의 설정에서 광고 개인정보 선택을 다시 열 수 있습니다. iOS의 앱 추적 투명성 선택은 별도로 적용하며, 시스템 설정에서 바꿀 수 있습니다. 외부 사이트를 여는 자사 서비스 링크에는 방문한 사이트의 개인정보처리방침이 적용됩니다.
+          </p>
+          <h4 className="mb-2 mt-5 font-bold">구매 및 삭제 요청</h4>
+          <p className="mb-2 text-muted-foreground">
+            영구 광고 제거 결제와 구매 복원은 Apple이 처리합니다. 앱에는 광고 제거 구매 여부가 저장되며 앱은 카드 번호를 받지 않습니다. 저장된 기기 기록을 삭제하려면 iOS에서 앱을 삭제할 수 있습니다. 서버에 동기화한 기록의 열람 또는 삭제는 앱 설정의 문의하기를 통해 요청할 수 있습니다. 동기화 정보는 서비스 제공에 필요한 기간 동안 보관하며, 삭제 요청은 적용되는 보관 의무를 고려해 처리합니다.
+          </p>
+          <div lang="en" className="mt-8">
+          <h3 className="mb-3 font-bold">JLPT Study iOS Privacy Policy</h3>
+            <p className="mb-2 text-muted-foreground">
+              This section applies to version 9.2.0 and later of the JLPT N3, N4 and N5 study app offered by JMK Contents (App Store ID 6763704119).
+            </p>
+            <h4 className="mb-2 mt-5 font-bold">Study records and sync</h4>
+            <p className="mb-2 text-muted-foreground">
+              Your device stores practice history, answers, bookmarks and study settings. If you choose anonymous sign-in and use sync, Supabase stores a generated account identifier, your study settings and the study records you sync for backup and restoration. Anonymous sign-in does not require a name or email address. The answer distribution feature sends the exam track, question number and selected answer to the server.
+            </p>
+            <h4 className="mb-2 mt-5 font-bold">Advertising and privacy choices</h4>
+            <p className="mb-2 text-muted-foreground">
+              The free app may display advertising through Google AdMob. Google’s advertising SDK may process device identifiers, IP addresses, ad and app interactions, and diagnostics to serve ads, measure performance and prevent fraud. The app checks through Google UMP whether it can request ads before doing so. Where the consent form applies, you can decline on the form and reopen the advertising privacy choices in the app’s settings. Apple’s App Tracking Transparency choice is separate and can be changed in iOS Settings. External pages opened from an in-app service link are subject to their own privacy policies.
+            </p>
+            <h4 className="mb-2 mt-5 font-bold">Purchases and deletion</h4>
+            <p className="mb-2 text-muted-foreground">
+              Apple processes permanent ad removal purchases and restores. The app stores the ad removal entitlement and does not receive your payment card number. Deleting the app in iOS removes local records. To request access to or deletion of synchronized records, use the contact option in the app’s settings. Synced information is kept for the period needed to provide the service. Deletion requests are handled subject to applicable retention obligations.
+            </p>
+          </div>
+        </section>
+
         <div className="text-sm text-muted-foreground border-t pt-6 mt-8">
-          <p>최종 업데이트: 2026년 11월 30일</p>
+          <p>최종 업데이트: 2026년 12월 2일</p>
         </div>
       </div>
     </div>
