@@ -76,6 +76,13 @@ const CERTS = [
   // 임상심리사 2급: 예상문제 검수 상태를 'verified'로 적는다(독립 교차 풀이 통과).
   { cert: 'clinical_psychology', slug: 'imsangsimrisa2geup', name: '임상심리사 2급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject', okStatuses: ['ok', 'verified'],
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/ea/da/e8eada10-19f8-7b6e-6c06-bbcbd7110ddc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'fire_elec_ind', slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기)', category: '산업기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/37/ea/da37eaf8-f914-c7ed-9c17-7d01a2f6be74/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg' },
+  { cert: 'hwahe', slug: 'hwahwejangsikgineungsa', name: '화훼장식기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/38/98/fd389859-1b17-4a04-b240-dead4b4b1664/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg' },
+  // ADsP: 새 앱이 심사 중이라 스토어 링크와 종목 기록(data/exams)은 출시 뒤에 storePending을 지우고 다시 만든다.
+  { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
+    authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
 ]
 
 const certAppsDir = process.argv[2]

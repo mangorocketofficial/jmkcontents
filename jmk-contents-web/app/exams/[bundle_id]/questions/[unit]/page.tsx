@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
+import { QuestionText } from '@/components/QuestionText'
 import { getCertContent, getCertSlugs } from '@/lib/cert-content'
 import { SITE_URL } from '@/lib/site'
 
@@ -78,9 +79,9 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
             {subunitNames.has(question.unit_id) && (
               <p className="mb-1 text-xs text-muted-foreground">[{subunitNames.get(question.unit_id)}]</p>
             )}
-            <p className="font-medium whitespace-pre-wrap">
-              <span className="text-emerald-700">{questionIndex + 1}.</span> {question.stem}
-            </p>
+            <div className="font-medium whitespace-pre-wrap">
+              <span className="text-emerald-700">{questionIndex + 1}.</span> <QuestionText text={question.stem} />
+            </div>
             <ul className="mt-2 space-y-1 pl-1">
               {question.choices.map((choice, choiceIndex) => (
                 <li key={choiceIndex} className="whitespace-pre-wrap">
@@ -94,7 +95,7 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
                 <p>
                   <strong>정답 {CIRCLED[question.answer - 1] || question.answer}</strong>
                 </p>
-                {question.basis && <p className="whitespace-pre-wrap">{question.basis}</p>}
+                {question.basis && <div className="whitespace-pre-wrap"><QuestionText text={question.basis} /></div>}
                 {Object.keys(question.wrong).length > 0 && (
                   <ul className="space-y-1 text-muted-foreground">
                     {Object.entries(question.wrong).map(([number, reason]) => (
