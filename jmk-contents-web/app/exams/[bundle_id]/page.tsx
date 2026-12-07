@@ -7,7 +7,7 @@ import { getExamStoreLinks } from '@/lib/exam-store-links'
 import { Apple, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
-import { countQuestions, getCertContent, type CertContent } from '@/lib/cert-content'
+import { countQuestions, getCertContent, type CertContent, certTitle } from '@/lib/cert-content'
 import type { App } from '@/lib/firebase/types'
 
 interface ExamPageProps {
@@ -44,10 +44,10 @@ export async function generateMetadata({ params }: ExamPageProps) {
 
   return {
     title: cert
-      ? `${cert.name} 필기 예상문제·핵심요약·시험 정보 - JMK Contents`
+      ? `${certTitle(cert)} 예상문제·핵심요약·시험 정보 - JMK Contents`
       : `${app.app_name} - 핵심개념 - JMK Contents`,
     description: cert
-      ? `${cert.name} 필기 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
+      ? `${certTitle(cert)} 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
       : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
     openGraph: {
       title: `${app.app_name} 자격증 시험 학습`,
@@ -96,7 +96,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
       </div>
 
       <div className="mb-4">
-        <h1 className="text-xl font-bold">{cert?.name || app.app_name} 필기 공부방</h1>
+        <h1 className="text-xl font-bold">{cert ? certTitle(cert) : `${app.app_name} 필기`} 공부방</h1>
         {descriptionInfo.cleanedText && (
           <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{descriptionInfo.cleanedText}</p>
         )}

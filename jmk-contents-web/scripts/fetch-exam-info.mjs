@@ -6,7 +6,7 @@
 // slug를 주면 그 종목만 다시 받는다.
 //
 // 일정이 바뀌거나 새해 일정이 등록되면 다시 돌려서 커밋한다.
-// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다.
+// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다. 사회복지사 1급(9738)은 코드는 있지만 일정이 0건이라 넣지 않는다.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
@@ -27,6 +27,15 @@ const CERTS = [
   { slug: 'jeongigineungsa', name: '전기기능사', jmCd: '7780', grdCd: '40' },
   { slug: 'saneobanjeongisa', name: '산업안전기사', jmCd: '1431', grdCd: '30' },
   { slug: 'saneobanjeonsaneobgisa', name: '산업안전산업기사', jmCd: '2381', grdCd: '31' },
+  // 2026-12-07 추가. 종목코드는 공단 국가자격 목록 API(InquiryListNationalQualifcationSVC)에서 찾았다.
+  { slug: 'jogyeonggineungsa', name: '조경기능사', jmCd: '7900', grdCd: '40' },
+  { slug: 'hwahwejangsikgineungsa', name: '화훼장식기능사', jmCd: '7625', grdCd: '40' },
+  { slug: 'jeonsaneungyonggeonchugjedogineungsa', name: '전산응용건축제도기능사', jmCd: '7061', grdCd: '40' },
+  { slug: 'geonchuggisa', name: '건축기사', jmCd: '1630', grdCd: '30' },
+  { slug: 'jeongbocheorigisa', name: '정보처리기사', jmCd: '1320', grdCd: '30' },
+  { slug: 'sobangseolbigisa-jeongi', name: '소방설비기사(전기분야)', jmCd: '1910', grdCd: '30' },
+  { slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기분야)', jmCd: '2910', grdCd: '31' },
+  { slug: 'imsangsimrisa2geup', name: '임상심리사2급', jmCd: '9540', grdCd: '30' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

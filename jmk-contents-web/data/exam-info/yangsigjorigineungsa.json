@@ -2,7 +2,7 @@
  "slug": "yangsigjorigineungsa",
  "name": "양식조리기능사",
  "jm_cd": "7911",
- "fetched_on": "2026-12-01",
+ "fetched_on": "2026-12-07",
  "source": {
   "name": "한국산업인력공단 공개 API (공공데이터포털)",
   "url": "https://www.q-net.or.kr"
@@ -603,7 +603,7 @@
    "description": "국가기술자격 기능사 (2026년도 제32회)",
    "written": {
     "apply_start": "2026-10-13",
-    "apply_end": "2026-10-13",
+    "apply_end": "2026-10-14",
     "exam_start": "2026-10-19",
     "exam_end": "2026-10-23",
     "result": "2026-10-19"
@@ -641,7 +641,7 @@
    "description": "국가기술자격 기능사 (2026년도 제34회)",
    "written": {
     "apply_start": "2026-10-27",
-    "apply_end": "2026-10-27",
+    "apply_end": "2026-10-28",
     "exam_start": "2026-11-02",
     "exam_end": "2026-11-06",
     "result": "2026-11-02"
@@ -660,7 +660,7 @@
    "description": "국가기술자격 기능사 (2026년도 제35회)",
    "written": {
     "apply_start": "2026-11-03",
-    "apply_end": "2026-11-03",
+    "apply_end": "2026-11-04",
     "exam_start": "2026-11-09",
     "exam_end": "2026-11-13",
     "result": "2026-11-09"
@@ -679,7 +679,7 @@
    "description": "국가기술자격 기능사 (2026년도 제36회)",
    "written": {
     "apply_start": "2026-11-10",
-    "apply_end": "2026-11-10",
+    "apply_end": "2026-11-11",
     "exam_start": "2026-11-16",
     "exam_end": "2026-11-20",
     "result": "2026-11-16"
@@ -698,7 +698,7 @@
    "description": "국가기술자격 기능사 (2026년도 제37회)",
    "written": {
     "apply_start": "2026-11-17",
-    "apply_end": "2026-11-17",
+    "apply_end": "2026-11-18",
     "exam_start": "2026-11-23",
     "exam_end": "2026-11-27",
     "result": "2026-11-23"
@@ -717,7 +717,7 @@
    "description": "국가기술자격 기능사 (2026년도 제38회)",
    "written": {
     "apply_start": "2026-11-24",
-    "apply_end": "2026-11-24",
+    "apply_end": "2026-11-25",
     "exam_start": "2026-11-30",
     "exam_end": "2026-12-04",
     "result": "2026-11-30"

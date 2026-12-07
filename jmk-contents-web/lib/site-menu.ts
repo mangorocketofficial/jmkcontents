@@ -12,7 +12,7 @@ export interface SiteExam {
   conceptCount: number
 }
 
-const CATEGORY_ORDER = ['기능사', '산업기사', '기사', '컴퓨터자격증', '기타전문자격증']
+const CATEGORY_ORDER = ['기능사', '산업기사', '기사', '컴퓨터자격증', '기타전문자격증', '어학시험']
 
 // 사이트에 올라온 종목 전체: 종목 정보(Firestore·data/exams)에 콘텐츠 DB 문항 수를 붙인다.
 export const getSiteExams = cache(async (): Promise<SiteExam[]> => {

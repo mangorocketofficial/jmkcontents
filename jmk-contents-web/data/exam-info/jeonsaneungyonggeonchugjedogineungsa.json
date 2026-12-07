@@ -1,0 +1,268 @@
+{
+ "slug": "jeonsaneungyonggeonchugjedogineungsa",
+ "name": "전산응용건축제도기능사",
+ "jm_cd": "7061",
+ "fetched_on": "2026-12-07",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 0,
+   "description": "국가기술자격 기능사 (2026년도 제0회)",
+   "written": {
+    "apply_start": "",
+    "apply_end": "",
+    "exam_start": "",
+    "exam_end": "",
+    "result": ""
+   },
+   "practical": {
+    "apply_start": "2026-05-11",
+    "apply_end": "2026-05-14",
+    "exam_start": "2026-06-13",
+    "exam_end": "2026-06-24",
+    "result": "2026-07-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-14",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-09-10",
+    "apply_end": "2026-09-11",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-08-24",
+    "apply_end": "2026-08-27",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 13438,
+    "passed": 8934,
+    "rate": 66.5,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 7074,
+    "passed": 4519,
+    "rate": 63.9,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 13846,
+    "passed": 9091,
+    "rate": 65.7,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 6531,
+    "passed": 4771,
+    "rate": 73.1,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 14857,
+    "passed": 9500,
+    "rate": 63.9,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 6966,
+    "passed": 5010,
+    "rate": 71.9,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 12641,
+    "passed": 8062,
+    "rate": 63.8,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 6180,
+    "passed": 4186,
+    "rate": 67.7,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 14634,
+    "passed": 9470,
+    "rate": 64.7,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 8011,
+    "passed": 5976,
+    "rate": 74.6,
+    "rounds": 4
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목 - 필기 : 1.건축계획 및 설계도면 작성",
+  "실기 : 전산응용건축제도실무",
+  "검정방법 - 필기 : 객관식 4지 택일형 60문항(60분)",
+  "실기 : 작업형(4시간정도 내외)",
+  "합격기준 - 100점 만점으로 60점 이상 득점자"
+ ]
+}

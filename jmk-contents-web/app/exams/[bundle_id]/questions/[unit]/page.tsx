@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
 import { QuestionText } from '@/components/QuestionText'
-import { getCertContent, getCertSlugs } from '@/lib/cert-content'
+import { getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { SITE_URL } from '@/lib/site'
 
 interface PageProps {
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title: `${cert.name} ${unit.name} 예상문제 ${unit.questions.length}문항 - JMK Contents`,
-    description: `${cert.name} 필기 「${unit.name}」 단원 예상문제 ${unit.questions.length}문항과 해설입니다.`,
+    description: `${certTitle(cert)} 「${unit.name}」 단원 예상문제 ${unit.questions.length}문항과 해설입니다.`,
     alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/questions/${unit.id}` },
   }
 }
@@ -85,7 +85,7 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
             <ul className="mt-2 space-y-1 pl-1">
               {question.choices.map((choice, choiceIndex) => (
                 <li key={choiceIndex} className="whitespace-pre-wrap">
-                  {CIRCLED[choiceIndex] || `${choiceIndex + 1}.`} {choice}
+                  {CIRCLED[choiceIndex] || `${choiceIndex + 1}.`} <QuestionText text={choice} />
                 </li>
               ))}
             </ul>
@@ -100,14 +100,14 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
                   <ul className="space-y-1 text-muted-foreground">
                     {Object.entries(question.wrong).map(([number, reason]) => (
                       <li key={number} className="whitespace-pre-wrap">
-                        {CIRCLED[Number(number) - 1] || number} {reason}
+                        {CIRCLED[Number(number) - 1] || number} <QuestionText text={reason} />
                       </li>
                     ))}
                   </ul>
                 )}
                 {question.point && (
                   <p className="border bg-background px-3 py-2">
-                    <strong className="text-emerald-700">암기 포인트</strong> {question.point}
+                    <strong className="text-emerald-700">암기 포인트</strong> <QuestionText text={question.point} />
                   </p>
                 )}
               </div>

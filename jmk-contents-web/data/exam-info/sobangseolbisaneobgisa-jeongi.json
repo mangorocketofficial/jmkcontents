@@ -1,0 +1,216 @@
+{
+ "slug": "sobangseolbisaneobgisa-jeongi",
+ "name": "소방설비산업기사(전기분야)",
+ "jm_cd": "2910",
+ "fetched_on": "2026-12-07",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-24",
+    "apply_end": "2026-01-25",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-12",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 8219,
+    "passed": 3776,
+    "rate": 45.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 4917,
+    "passed": 1866,
+    "rate": 37.9,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 7970,
+    "passed": 3197,
+    "rate": 40.1,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 5437,
+    "passed": 1641,
+    "rate": 30.2,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 8281,
+    "passed": 3697,
+    "rate": 44.6,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 4828,
+    "passed": 1373,
+    "rate": 28.4,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 7413,
+    "passed": 3451,
+    "rate": 46.6,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 4244,
+    "passed": 1971,
+    "rate": 46.4,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 8050,
+    "passed": 3752,
+    "rate": 46.6,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 4719,
+    "passed": 2115,
+    "rate": 44.8,
+    "rounds": 3
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학의 소방학, 건축설비공학, 기계설비학, 가스냉동학, 공조냉동학 관련학과",
+  "시험과목",
+  "- 필기 1. 소방원론 2. 소방전기일반 3. 소방관계법규 4. 소방전기시설의 구조 및 원리",
+  "- 실기 : 소방전기시설설계 및 시공 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형 과목당 20문항(과목당 30분)",
+  "- 실기 : 필답형(2시간 30분)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상."
+ ]
+}

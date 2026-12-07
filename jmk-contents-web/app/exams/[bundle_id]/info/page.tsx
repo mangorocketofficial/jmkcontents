@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
-import { getCertContent, getCertSlugs } from '@/lib/cert-content'
+import { getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { formatRange, getExamInfo, groupRounds, type ExamRound } from '@/lib/exam-info'
 import { SITE_URL } from '@/lib/site'
 
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title: `${cert.name} 시험 일정·합격률·응시 방법 - JMK Contents`,
-    description: `${cert.name} 필기 시험 일정, 원서 접수 기간, 합격률, 응시 방법, 출제기준 단원을 정리했습니다.`,
+    description: `${certTitle(cert)} 시험 일정, 원서 접수 기간, 합격률, 응시 방법, 출제기준 단원을 정리했습니다.`,
     alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/info` },
   }
 }
@@ -98,20 +98,20 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
       <CertTabs slug={bundle_id} active="info" />
 
-      <h1 className="mb-6 border-b border-foreground pb-3 text-lg font-bold">{cert.name} 필기 시험 정보</h1>
+      <h1 className="mb-6 border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 시험 정보</h1>
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
         <dl className="grid grid-cols-[8rem_1fr] gap-y-2 border p-5">
           <dt className="text-muted-foreground">문항 수</dt>
-          <dd>{exam.question_count}문항 (객관식)</dd>
+          <dd>{cert.question_count_text || `${exam.question_count}문항 (객관식)`}</dd>
           <dt className="text-muted-foreground">시험 시간</dt>
-          <dd>{exam.time_limit_min}분</dd>
+          <dd>{cert.time_text || `${exam.time_limit_min}분`}</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
-            {(cert.pass_rule || (cert.subjects.length > 1 ? 'per_subject' : 'total')) === 'per_subject'
+            {cert.pass_text || ((cert.pass_rule || (cert.subjects.length > 1 ? 'per_subject' : 'total')) === 'per_subject'
               ? '과목당 40점 이상, 전 과목 평균 60점 이상 (100점 만점)'
-              : `100점 만점에 60점 이상 (${exam.pass_count}문항 이상 정답)`}
+              : `100점 만점에 60점 이상 (${exam.pass_count}문항 이상 정답)`)}
           </dd>
           <dt className="text-muted-foreground">시행처</dt>
           <dd>

@@ -2,7 +2,7 @@
  "slug": "jeongigineungsa",
  "name": "전기기능사",
  "jm_cd": "7780",
- "fetched_on": "2026-11-29",
+ "fetched_on": "2026-12-07",
  "source": {
   "name": "한국산업인력공단 공개 API (공공데이터포털)",
   "url": "https://www.q-net.or.kr"
@@ -156,7 +156,7 @@
     "apply_start": "2026-10-12",
     "apply_end": "2026-11-09",
     "exam_start": "2026-11-14",
-    "exam_end": "2026-12-02",
+    "exam_end": "2026-12-05",
     "result": "2026-12-11"
    }
   },
@@ -175,7 +175,7 @@
     "apply_start": "2026-10-12",
     "apply_end": "2026-11-09",
     "exam_start": "2026-11-14",
-    "exam_end": "2026-12-02",
+    "exam_end": "2026-12-05",
     "result": "2026-12-11"
    }
   }

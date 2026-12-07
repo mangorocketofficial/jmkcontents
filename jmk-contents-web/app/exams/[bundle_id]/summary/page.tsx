@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
-import { buildUnitSummary, getCertContent, getCertSlugs } from '@/lib/cert-content'
+import { buildUnitSummary, getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { SITE_URL } from '@/lib/site'
 
 interface PageProps {
@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!cert) return {}
 
   return {
-    title: `${cert.name} 필기 단원별 핵심요약 - JMK Contents`,
-    description: `${cert.name} 필기 단원별 핵심요약으로 예상문제에서 다룬 내용을 복습하세요.`,
+    title: `${certTitle(cert)} 단원별 핵심요약 - JMK Contents`,
+    description: `${certTitle(cert)} 단원별 핵심요약으로 예상문제에서 다룬 내용을 복습하세요.`,
     alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/summary` },
   }
 }
@@ -49,7 +49,7 @@ export default async function SummaryPage({ params }: PageProps) {
 
       <CertTabs slug={bundle_id} active="summary" />
 
-      <h1 className="border-b border-foreground pb-3 text-lg font-bold">{cert.name} 필기 핵심요약</h1>
+      <h1 className="border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 핵심요약</h1>
       <p className="mb-6 mt-2 text-sm text-muted-foreground">
         예상문제에서 다룬 핵심 내용을 단원별로 복습하세요.
       </p>

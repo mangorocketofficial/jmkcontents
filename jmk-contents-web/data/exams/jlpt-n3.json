@@ -1,0 +1,25 @@
+{
+  "app": {
+    "bundle_id": "jlpt-n3",
+    "app_category": "어학시험",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [
+      "언어지식(문자·어휘)",
+      "언어지식(문법)·독해"
+    ],
+    "marketing_url": "https://jmkcontents.com/exams/jlpt-n3",
+    "created_at": "2026-12-07T00:00:00.000Z",
+    "app_name": "JLPT N3",
+    "app_name_full": "JLPT N3",
+    "description": "JLPT N3 모의고사 문자·어휘, 문법, 독해 문항과 한국어 해설을 정리했습니다.",
+    "description_full": "JLPT N3를 모의고사 문항과 한국어 해설로 준비할 수 있습니다. 청해(음성) 문항과 실전 모의고사는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/3e/82/d53e8236-1cf9-ea69-6a80-acd5e33a3392/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6763704119",
+    "updated_at": "2026-12-07T00:00:00.000Z"
+  },
+  "concepts": []
+}

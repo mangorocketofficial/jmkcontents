@@ -40,6 +40,17 @@ export interface CertContent {
   units: CertUnit[]
   ox?: { id: string; statement: string; answer: 0 | 1; explanation: string }[]
   terms?: { term: string; definition: string }[]
+  // 어학시험(JLPT·GEPT)처럼 자격증 필기와 형식이 다른 시험에 쓴다.
+  exam_label?: string // 이름 뒤에 붙는 말. 없으면 '필기', 빈 문자열이면 붙이지 않는다.
+  question_count_text?: string // 시험 정보의 '문항 수' 대신 보여 줄 문장
+  time_text?: string // '시험 시간' 대신 보여 줄 문장
+  pass_text?: string // '합격 기준' 대신 보여 줄 문장
+}
+
+// '정보처리기사 필기', 'JLPT N3'처럼 페이지 제목에 쓰는 이름
+export function certTitle(cert: Pick<CertContent, 'name' | 'exam_label'>): string {
+  const label = cert.exam_label ?? '필기'
+  return label ? `${cert.name} ${label}` : cert.name
 }
 
 const CERT_DIR = path.join(process.cwd(), 'data', 'cert')

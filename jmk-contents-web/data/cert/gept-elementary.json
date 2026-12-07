@@ -1,0 +1,2474 @@
+{
+ "slug": "gept-elementary",
+ "cert": "gept",
+ "name": "GEPT 초급 (全民英檢 初級)",
+ "category": "어학시험",
+ "exam_label": "",
+ "authority": {
+  "name": "財團法人語言訓練測驗中心 (LTTC)",
+  "url": "https://www.gept.org.tw"
+ },
+ "exam": {
+  "question_count": 60,
+  "time_limit_min": 55,
+  "pass_count": 0
+ },
+ "question_count_text": "1차(듣기·읽기) 객관식, 듣기 30문항 · 읽기 30문항. 이 페이지는 앱 모의고사 4회의 읽기 120문항을 올렸습니다(해설은 중국어 번체).",
+ "time_text": "듣기 약 20분, 읽기 35분",
+ "pass_text": "듣기·읽기 각 120점 만점, 합계 160점 이상이면서 영역별 72점 이상",
+ "pass_rule": "total",
+ "weights_are_question_counts": false,
+ "ios_url": "https://apps.apple.com/kr/app/id6761038938",
+ "subjects": [
+  "읽기"
+ ],
+ "outline": [
+  {
+   "id": "u1",
+   "name": "어휘 (詞彙)",
+   "subject": "읽기",
+   "weight": 40
+  },
+  {
+   "id": "u2",
+   "name": "단락 빈칸 채우기 (段落填空)",
+   "subject": "읽기",
+   "weight": 32
+  },
+  {
+   "id": "u3",
+   "name": "독해 (閱讀理解)",
+   "subject": "읽기",
+   "weight": 48
+  }
+ ],
+ "units": [
+  {
+   "id": "u1",
+   "name": "어휘 (詞彙)",
+   "subject": "읽기",
+   "weight": 40,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "EL01-R1-01",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "It's almost noon, and my little brother says he is ______. He wants to eat beef noodles.",
+     "choices": [
+      "hungry",
+      "sick",
+      "sleepy",
+      "busy"
+     ],
+     "answer": 1,
+     "basis": "後半句「He wants to eat beef noodles」表示弟弟想吃東西，所以是 hungry「餓的」。",
+     "wrong": {
+      "2": "sick「生病的」與想吃東西沒有直接關係。",
+      "3": "sleepy「想睡的」，想睡覺不會讓人想吃牛肉麵。",
+      "4": "busy「忙碌的」無法說明他為什麼想吃牛肉麵。"
+     },
+     "point": "hungry adj. 飢餓的 · noon n. 中午 · noodle n. 麵"
+    },
+    {
+     "id": "EL01-R1-02",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Please ______ your shoes before you go into Grandma's house.",
+     "choices": [
+      "wear",
+      "carry",
+      "take off",
+      "close"
+     ],
+     "answer": 3,
+     "basis": "台灣人進屋前習慣脫鞋，「take off your shoes」意為「脫掉鞋子」。",
+     "wrong": {
+      "1": "wear「穿著」，進屋前特別要求穿鞋不合常理。",
+      "2": "carry「攜帶」，拿著鞋子進屋不合理。",
+      "4": "close「關上」不能用在鞋子上。"
+     },
+     "point": "take off phr. 脫下 · shoe n. 鞋子"
+    },
+    {
+     "id": "EL01-R1-03",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "The MRT is the ______ way to get to the zoo. It only takes fifteen minutes.",
+     "choices": [
+      "fastest",
+      "oldest",
+      "slowest",
+      "dirtiest"
+     ],
+     "answer": 1,
+     "basis": "後句「It only takes fifteen minutes」強調只要十五分鐘，所以是 fastest「最快的」。",
+     "wrong": {
+      "2": "oldest「最老的」與花多少時間無關。",
+      "3": "slowest「最慢的」與「只要十五分鐘」意思相反。",
+      "4": "dirtiest「最髒的」與花多少時間無關。"
+     },
+     "point": "MRT n. 捷運 · take v. 花費（時間） · zoo n. 動物園"
+    },
+    {
+     "id": "EL01-R1-04",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Kevin got a high score on the math test because he ______ hard every night.",
+     "choices": [
+      "slept",
+      "played",
+      "cried",
+      "studied"
+     ],
+     "answer": 4,
+     "basis": "因為每晚「努力念書」才會考高分，study hard 是常用搭配。",
+     "wrong": {
+      "1": "slept hard 不是常見說法，也不是考高分的原因。",
+      "2": "played hard「努力玩」不是考高分的原因。",
+      "3": "cried hard「大哭」與考高分沒有因果關係。"
+     },
+     "point": "score n. 分數 · study v. 讀書 · math n. 數學"
+    },
+    {
+     "id": "EL01-R1-05",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "There ______ two convenience stores near my school.",
+     "choices": [
+      "are",
+      "have",
+      "is",
+      "has"
+     ],
+     "answer": 1,
+     "basis": "「There + be 動詞」表示「有」；後面是複數 two convenience stores，所以用 are。",
+     "wrong": {
+      "2": "There have 不是正確的「有」的句型，要用 There are。",
+      "3": "is 用在單數名詞，這裡是 two stores（複數）。",
+      "4": "There has 不是正確的「有」的句型。"
+     },
+     "point": "convenience store n. 便利商店 · near prep. 在…附近"
+    },
+    {
+     "id": "EL01-R1-06",
+     "unit_id": "u1",
+     "difficulty": 2,
+     "stem": "My mom ______ dinner when I got home yesterday.",
+     "choices": [
+      "will cook",
+      "is cooking",
+      "cooks",
+      "was cooking"
+     ],
+     "answer": 4,
+     "basis": "「when I got home yesterday」是過去某個時間點，當時正在做的事用過去進行式 was cooking。",
+     "wrong": {
+      "1": "will cook 是未來式，與 yesterday 不合。",
+      "2": "is cooking 是現在進行式，與 yesterday 不合。",
+      "3": "cooks 是現在簡單式，與 yesterday 不合。"
+     },
+     "point": "dinner n. 晚餐 · yesterday adv. 昨天"
+    },
+    {
+     "id": "EL01-R1-07",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Amy doesn't like coffee, ______ her sister drinks it every morning.",
+     "choices": [
+      "because",
+      "but",
+      "so",
+      "or"
+     ],
+     "answer": 2,
+     "basis": "前句「Amy 不喜歡咖啡」，後句「姐姐每天早上都喝」，兩句意思相反，用 but「但是」。",
+     "wrong": {
+      "1": "because「因為」表示原因，兩句沒有因果關係。",
+      "3": "so「所以」表示結果，姐姐喝咖啡不是 Amy 不喜歡咖啡的結果。",
+      "4": "or「或者」表示選擇，不符合句意。"
+     },
+     "point": "coffee n. 咖啡 · but conj. 但是"
+    },
+    {
+     "id": "EL01-R1-08",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Please speak more ______. The baby is sleeping.",
+     "choices": [
+      "happily",
+      "quickly",
+      "quietly",
+      "loudly"
+     ],
+     "answer": 3,
+     "basis": "後句「The baby is sleeping」寶寶在睡覺，所以要說話「小聲一點」quietly。",
+     "wrong": {
+      "1": "happily「開心地」與寶寶睡覺無關。",
+      "2": "quickly「快速地」與寶寶睡覺無關。",
+      "4": "loudly「大聲地」會吵醒寶寶，意思相反。"
+     },
+     "point": "quietly adv. 安靜地 · loudly adv. 大聲地 · baby n. 嬰兒"
+    },
+    {
+     "id": "EL01-R1-09",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "I left my ______ at home, so I could not pay for my lunch.",
+     "choices": [
+      "homework",
+      "wallet",
+      "umbrella",
+      "jacket"
+     ],
+     "answer": 2,
+     "basis": "「could not pay for my lunch」無法付午餐錢，是因為把 wallet「錢包」留在家裡。",
+     "wrong": {
+      "1": "homework「功課」沒帶會影響上課，但不影響付錢。",
+      "3": "umbrella「雨傘」與付錢無關。",
+      "4": "jacket「外套」與付錢無關。"
+     },
+     "point": "wallet n. 錢包 · pay for phr. 支付…的費用 · leave v. 遺留（過去式 left）"
+    },
+    {
+     "id": "EL01-R1-10",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Ben is good at drawing. He wants to be ______ in the future.",
+     "choices": [
+      "a cook",
+      "a farmer",
+      "a driver",
+      "an artist"
+     ],
+     "answer": 4,
+     "basis": "前句「Ben is good at drawing」擅長畫畫，最適合的未來職業是 artist「畫家；藝術家」。",
+     "wrong": {
+      "1": "cook「廚師」與擅長畫畫無關。",
+      "2": "farmer「農夫」與擅長畫畫無關。",
+      "3": "driver「司機」與擅長畫畫無關。"
+     },
+     "point": "be good at phr. 擅長 · artist n. 藝術家；畫家 · future n. 未來"
+    },
+    {
+     "id": "EL02-R1-01",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "It is very ______ today, so I'm wearing a coat, gloves, and a hat.",
+     "choices": [
+      "warm",
+      "hot",
+      "noisy",
+      "cold"
+     ],
+     "answer": 4,
+     "basis": "穿上「a coat, gloves, and a hat（外套、手套和帽子）」表示天氣很冷，所以選 cold「冷的」。",
+     "wrong": {
+      "1": "warm「溫暖的」，天氣暖和不需要手套和帽子。",
+      "2": "hot「熱的」，天氣熱不會穿外套、戴手套。",
+      "3": "noisy「吵鬧的」與穿外套、戴手套沒有關係。"
+     },
+     "point": "cold adj. 冷的 · coat n. 外套 · glove n. 手套"
+    },
+    {
+     "id": "EL02-R1-02",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "My cat likes to ______ in the sun all afternoon. She doesn't want to move at all.",
+     "choices": [
+      "run",
+      "jump",
+      "fly",
+      "lie"
+     ],
+     "answer": 4,
+     "basis": "後句「She doesn't want to move at all（她一點也不想動）」表示貓整個下午都躺著曬太陽，lie in the sun「躺著曬太陽」。",
+     "wrong": {
+      "1": "run「跑」是在動，與「一點也不想動」矛盾。",
+      "2": "jump「跳」是在動，與「一點也不想動」矛盾。",
+      "3": "fly「飛」，貓不會飛。"
+     },
+     "point": "lie v. 躺 · move v. 移動 · at all phr. （否定句）一點也"
+    },
+    {
+     "id": "EL02-R1-03",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "This soup is too ______. Can you give me some water?",
+     "choices": [
+      "cheap",
+      "cold",
+      "salty",
+      "empty"
+     ],
+     "answer": 3,
+     "basis": "湯「太鹹」才會想要喝水，「Can you give me some water?」是關鍵，所以選 salty「鹹的」。",
+     "wrong": {
+      "1": "cheap「便宜的」與想喝水無關。",
+      "2": "cold「冷的」，湯太冷不會讓人想喝水。",
+      "4": "empty「空的」，湯是空的就不能說 This soup is too empty。"
+     },
+     "point": "salty adj. 鹹的 · soup n. 湯"
+    },
+    {
+     "id": "EL02-R1-04",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "My father ______ stamps. He has more than two thousand of them.",
+     "choices": [
+      "cooks",
+      "breaks",
+      "forgets",
+      "collects"
+     ],
+     "answer": 4,
+     "basis": "後句「He has more than two thousand of them（他有兩千多張）」表示爸爸的嗜好是「收集」郵票，collect stamps。",
+     "wrong": {
+      "1": "cooks「烹煮」，郵票不能煮。",
+      "2": "breaks「打破」不能用在郵票，也不會因此擁有兩千張。",
+      "3": "forgets「忘記」與擁有兩千張郵票無關。"
+     },
+     "point": "collect v. 收集 · stamp n. 郵票 · thousand n. 千"
+    },
+    {
+     "id": "EL02-R1-05",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Look! The children ______ in the park.",
+     "choices": [
+      "play",
+      "played",
+      "plays",
+      "are playing"
+     ],
+     "answer": 4,
+     "basis": "「Look!（你看！）」表示動作此刻正在發生，要用現在進行式 are playing。",
+     "wrong": {
+      "1": "play 是現在簡單式，表示習慣，不配合 Look! 的「正在」。",
+      "2": "played 是過去式，與 Look! 的「此刻」不合。",
+      "3": "plays 用於第三人稱單數，children 是複數，而且也不是進行式。"
+     },
+     "point": "look v. 看 · children n. 孩子們（child 的複數） · park n. 公園"
+    },
+    {
+     "id": "EL02-R1-06",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "My sister is ______ than me, but I am stronger.",
+     "choices": [
+      "taller",
+      "tall",
+      "more tall",
+      "tallest"
+     ],
+     "answer": 1,
+     "basis": "後面有「than me」，要用比較級；tall 的比較級是 taller。",
+     "wrong": {
+      "2": "tall 是原級，後面不能接 than。",
+      "3": "單音節形容詞 tall 的比較級加 -er，不用 more tall。",
+      "4": "tallest 是最高級，不能和 than 一起用。"
+     },
+     "point": "tall adj. 高的 · strong adj. 強壯的 · than conj. 比"
+    },
+    {
+     "id": "EL02-R1-07",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "We can't have our picnic ______ it is raining heavily.",
+     "choices": [
+      "because",
+      "so",
+      "or",
+      "but"
+     ],
+     "answer": 1,
+     "basis": "「雨下得很大」是「不能去野餐」的原因，所以用 because「因為」。",
+     "wrong": {
+      "2": "so「所以」後面要接結果，但下大雨是原因不是結果。",
+      "3": "or「或者」表示選擇，不符合句意。",
+      "4": "but「但是」表示轉折，兩句沒有相反關係。"
+     },
+     "point": "picnic n. 野餐 · heavily adv. （雨）大大地 · because conj. 因為"
+    },
+    {
+     "id": "EL02-R1-08",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Did you ______ your homework last night?",
+     "choices": [
+      "finished",
+      "finishing",
+      "finishes",
+      "finish"
+     ],
+     "answer": 4,
+     "basis": "疑問句用了助動詞「Did」，後面的動詞要用原形 finish。",
+     "wrong": {
+      "1": "Did 已經表示過去，後面動詞不能再用過去式 finished。",
+      "2": "finishing 是 V-ing，不能直接放在 Did you 後面。",
+      "3": "finishes 是第三人稱單數現在式，Did 後面要用原形。"
+     },
+     "point": "finish v. 完成 · homework n. 回家作業"
+    },
+    {
+     "id": "EL02-R1-09",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "My mother's brother is my ______.",
+     "choices": [
+      "aunt",
+      "cousin",
+      "uncle",
+      "grandfather"
+     ],
+     "answer": 3,
+     "basis": "「My mother's brother（媽媽的兄弟）」就是舅舅，英文是 uncle。",
+     "wrong": {
+      "1": "aunt 是阿姨、姑姑等女性長輩，媽媽的兄弟是男性。",
+      "2": "cousin 是堂（表）兄弟姊妹，是舅舅的孩子，不是舅舅本人。",
+      "4": "grandfather 是媽媽的爸爸，不是媽媽的兄弟。"
+     },
+     "point": "uncle n. 叔叔；舅舅；伯伯 · brother n. 兄弟 · cousin n. 堂（表）兄弟姊妹"
+    },
+    {
+     "id": "EL02-R1-10",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Jenny ______ the school band last year. Now she plays the drums with the band every Friday.",
+     "choices": [
+      "lost",
+      "joined",
+      "watched",
+      "left"
+     ],
+     "answer": 2,
+     "basis": "後句「Now she plays the drums with the band every Friday（現在她每週五和樂隊一起打鼓）」表示她去年「加入」了樂隊，join。",
+     "wrong": {
+      "1": "lost「失去；遺失」不能用在加入樂隊。",
+      "3": "watched「觀看」，只是看的話不會成為打鼓的成員。",
+      "4": "left「離開」，離開樂隊就不會每週和樂隊一起打鼓。"
+     },
+     "point": "join v. 加入 · band n. 樂隊 · drum n. 鼓"
+    },
+    {
+     "id": "EL03-R1-01",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "I need to buy some stamps and send a letter to my aunt, so I'm going to the ______ after school.",
+     "choices": [
+      "library",
+      "hospital",
+      "post office",
+      "bank"
+     ],
+     "answer": 3,
+     "basis": "句中「buy some stamps and send a letter」要買郵票、寄信，所以要去 post office「郵局」。",
+     "wrong": {
+      "1": "library「圖書館」是借書的地方，不能寄信。",
+      "2": "hospital「醫院」是看病的地方，與郵票、寄信無關。",
+      "4": "bank「銀行」是存錢、領錢的地方，不是寄信的地方。"
+     },
+     "point": "stamp n. 郵票 · letter n. 信 · post office n. 郵局"
+    },
+    {
+     "id": "EL03-R1-02",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "The bus was very ______ this morning. There were no seats, and I had to stand all the way to school.",
+     "choices": [
+      "quiet",
+      "empty",
+      "clean",
+      "crowded"
+     ],
+     "answer": 4,
+     "basis": "後句「There were no seats, and I had to stand」沒有座位、只能一路站著，表示公車很 crowded「擁擠的」。",
+     "wrong": {
+      "1": "quiet「安靜的」無法說明為什麼沒有座位。",
+      "2": "empty「空的」與「沒有座位」意思相反。",
+      "3": "clean「乾淨的」與有沒有座位無關。"
+     },
+     "point": "crowded adj. 擁擠的 · seat n. 座位 · stand v. 站立"
+    },
+    {
+     "id": "EL03-R1-03",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "This T-shirt is too small for me. Do you have it in a ______ size?",
+     "choices": [
+      "shorter",
+      "younger",
+      "cheaper",
+      "bigger"
+     ],
+     "answer": 4,
+     "basis": "前句「This T-shirt is too small for me」衣服太小，所以要問有沒有 bigger「更大的」尺寸。",
+     "wrong": {
+      "1": "shorter「更短的」不能解決衣服太小的問題。",
+      "2": "younger「更年輕的」用來形容人的年紀，不能形容尺寸。",
+      "3": "cheaper「更便宜的」說的是價錢，不是尺寸。"
+     },
+     "point": "size n. 尺寸 · small adj. 小的"
+    },
+    {
+     "id": "EL03-R1-04",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Mr. Chen always ______ his teeth after meals because he doesn't want to see the dentist.",
+     "choices": [
+      "cuts",
+      "combs",
+      "washes",
+      "brushes"
+     ],
+     "answer": 4,
+     "basis": "「刷牙」的固定說法是 brush one's teeth，所以用 brushes his teeth。",
+     "wrong": {
+      "1": "cuts「剪、切」不能用在牙齒上。",
+      "2": "combs「梳」是梳頭髮，不是刷牙。",
+      "3": "washes「洗」通常搭配手、臉、碗，不說 wash one's teeth。"
+     },
+     "point": "brush v. 刷 · tooth (teeth) n. 牙齒 · dentist n. 牙醫"
+    },
+    {
+     "id": "EL03-R1-05",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "A: How ______ is this backpack? B: It's NT$650.",
+     "choices": [
+      "often",
+      "long",
+      "much",
+      "many"
+     ],
+     "answer": 3,
+     "basis": "對方回答「It's NT$650」是價錢，問價錢要用 How much。",
+     "wrong": {
+      "1": "How often 問頻率（多常），與回答的價錢不合。",
+      "2": "How long 問時間或長度，與回答的價錢不合。",
+      "4": "How many 問可數名詞的數量，不能用來問價錢。"
+     },
+     "point": "backpack n. 背包 · how much phr. 多少錢"
+    },
+    {
+     "id": "EL03-R1-06",
+     "unit_id": "u1",
+     "difficulty": 2,
+     "stem": "Lisa usually ______ to school, but today her father drove her there because it was raining.",
+     "choices": [
+      "walks",
+      "walking",
+      "is walking",
+      "walk"
+     ],
+     "answer": 1,
+     "basis": "「usually」表示平常的習慣，要用現在簡單式；主詞 Lisa 是第三人稱單數，所以用 walks。",
+     "wrong": {
+      "2": "walking 不能單獨當句子的動詞。",
+      "3": "is walking 是現在進行式，表示正在走，不能和表示習慣的 usually 搭配。",
+      "4": "walk 是原形，主詞 Lisa 是第三人稱單數，動詞要加 s。"
+     },
+     "point": "usually adv. 通常 · drive v. 開車載送"
+    },
+    {
+     "id": "EL03-R1-07",
+     "unit_id": "u1",
+     "difficulty": 2,
+     "stem": "The bakery is ______ the bank and the bookstore. You can see it when you walk from one to the other.",
+     "choices": [
+      "between",
+      "among",
+      "under",
+      "into"
+     ],
+     "answer": 1,
+     "basis": "「the bank and the bookstore」是兩個地方，「在兩者之間」用 between A and B。",
+     "wrong": {
+      "2": "among 用在三個以上的東西之間，這裡只有兩個地方。",
+      "3": "under「在…下面」，麵包店不會在銀行和書店的下面。",
+      "4": "into「進入」表示動作方向，不能說明位置，也不能接 A and B 表示兩者之間。"
+     },
+     "point": "bakery n. 麵包店 · between prep. 在…之間 · bookstore n. 書店"
+    },
+    {
+     "id": "EL03-R1-08",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "We need to hurry. It's already 9:50, and the supermarket ______ at 10:00 tonight.",
+     "choices": [
+      "sells",
+      "opens",
+      "buys",
+      "closes"
+     ],
+     "answer": 4,
+     "basis": "「We need to hurry」要趕快，是因為超市晚上十點就要 closes「關門」，現在已經 9:50 了。",
+     "wrong": {
+      "1": "sells「賣」後面要接東西，不能接時間。",
+      "2": "如果超市十點才 opens「開門」，就不需要趕快。",
+      "3": "buys「買」是顧客的動作，超市不會在十點「買」。"
+     },
+     "point": "hurry v. 趕快 · supermarket n. 超市 · close v. 關門；打烊"
+    },
+    {
+     "id": "EL03-R1-09",
+     "unit_id": "u1",
+     "difficulty": 2,
+     "stem": "If it ______ tomorrow morning, we will take the MRT to school instead of riding our bikes.",
+     "choices": [
+      "rains",
+      "will rain",
+      "rain",
+      "rained"
+     ],
+     "answer": 1,
+     "basis": "表示條件的 if 子句雖然說的是 tomorrow，仍用現在簡單式；主詞 it 是第三人稱單數，所以用 rains。",
+     "wrong": {
+      "2": "if 子句表示未來的條件時不用 will，要用現在式。",
+      "3": "rain 是原形，主詞 it 要用 rains。",
+      "4": "rained 是過去式，與 tomorrow 不合。"
+     },
+     "point": "instead of phr. 而不是；代替 · ride v. 騎"
+    },
+    {
+     "id": "EL03-R1-10",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Please ______ the street at the crosswalk. It is safer, and the cars will stop for you.",
+     "choices": [
+      "drop",
+      "cross",
+      "carry",
+      "climb"
+     ],
+     "answer": 2,
+     "basis": "「at the crosswalk」在斑馬線，「the cars will stop for you」車子會停下讓你通過，所以是 cross the street「過馬路」。",
+     "wrong": {
+      "1": "drop「掉落；丟下」不能用在街道上。",
+      "3": "carry「攜帶」，不能攜帶一條街。",
+      "4": "climb「爬」，馬路不能用爬的。"
+     },
+     "point": "cross v. 穿越；過（馬路） · crosswalk n. 斑馬線 · safe adj. 安全的"
+    },
+    {
+     "id": "EL04-R1-01",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Winter is coming. The days are getting ______, and it gets dark before six o'clock.",
+     "choices": [
+      "hotter",
+      "shorter",
+      "longer",
+      "brighter"
+     ],
+     "answer": 2,
+     "basis": "後半句「it gets dark before six o'clock」不到六點天就黑了，表示白天變 shorter「較短的」。",
+     "wrong": {
+      "1": "hotter「較熱的」與冬天來臨、天黑得早都不合。",
+      "3": "longer「較長的」與天黑得早意思相反。",
+      "4": "brighter「較明亮的」與天黑得早意思相反。"
+     },
+     "point": "winter n. 冬天 · dark adj. 黑暗的 · short adj. 短的"
+    },
+    {
+     "id": "EL04-R1-02",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "I have a bad ______. My throat hurts, and I can't stop coughing.",
+     "choices": [
+      "cold",
+      "tooth",
+      "luck",
+      "idea"
+     ],
+     "answer": 1,
+     "basis": "「My throat hurts, and I can't stop coughing」喉嚨痛又一直咳嗽，是感冒的症狀，have a bad cold 意為「得了重感冒」。",
+     "wrong": {
+      "2": "a bad tooth「蛀牙」不會造成喉嚨痛和咳嗽。",
+      "3": "bad luck「運氣不好」，且 luck 前面不加 a，也與喉嚨痛無關。",
+      "4": "a bad idea「壞主意」與身體不舒服無關。"
+     },
+     "point": "cold n. 感冒 · throat n. 喉嚨 · cough v. 咳嗽"
+    },
+    {
+     "id": "EL04-R1-03",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Jack and I have been good ______ since first grade. We often play baseball together after school.",
+     "choices": [
+      "teachers",
+      "strangers",
+      "parents",
+      "friends"
+     ],
+     "answer": 4,
+     "basis": "從一年級就認識，而且「often play baseball together after school」常常一起打棒球，所以是 good friends「好朋友」。",
+     "wrong": {
+      "1": "兩個一年級起就一起放學打球的人，不會是 teachers「老師」。",
+      "2": "strangers「陌生人」與認識多年、常一起打球矛盾。",
+      "3": "從一年級開始就當 parents「父母」不合理。"
+     },
+     "point": "since prep. 自從 · grade n. 年級 · together adv. 一起"
+    },
+    {
+     "id": "EL04-R1-04",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Our baseball team practices ______ Saturday mornings in the park.",
+     "choices": [
+      "on",
+      "in",
+      "for",
+      "at"
+     ],
+     "answer": 1,
+     "basis": "特定某一天（包含某天的早上）前面用 on，所以是「on Saturday mornings」。",
+     "wrong": {
+      "2": "in 用在月份、年份或 in the morning，但指「星期六早上」要用 on。",
+      "3": "for 表示一段時間，例如 for two hours，不能放在星期幾前面。",
+      "4": "at 用在時刻，例如 at seven o'clock。"
+     },
+     "point": "practice v. 練習 · team n. 隊伍"
+    },
+    {
+     "id": "EL04-R1-05",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Mom asked me ______ to bed early because I had a fever.",
+     "choices": [
+      "to go",
+      "went",
+      "go",
+      "going"
+     ],
+     "answer": 1,
+     "basis": "ask + 人 + to + 原形動詞 表示「要求某人做某事」，所以是 asked me to go。",
+     "wrong": {
+      "2": "went 是過去式動詞，不能直接接在 asked me 後面。",
+      "3": "ask 後面接人之後要用 to go，不能只用原形 go。",
+      "4": "ask 後面接人之後不用 V-ing。"
+     },
+     "point": "fever n. 發燒 · early adv. 早"
+    },
+    {
+     "id": "EL04-R1-06",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Our team ______ the game 3 to 1, so we got first place.",
+     "choices": [
+      "won",
+      "missed",
+      "watched",
+      "lost"
+     ],
+     "answer": 1,
+     "basis": "後半句「so we got first place」拿到第一名，表示以 3 比 1 贏了比賽，win 的過去式 won。",
+     "wrong": {
+      "2": "missed the game「錯過比賽」，沒參加就不會得到第一名。",
+      "3": "watched「觀看」，只看比賽不會讓隊伍得到第一名。",
+      "4": "lost「輸了」就不會得到第一名。"
+     },
+     "point": "win v. 贏（過去式 won） · first place n. 第一名"
+    },
+    {
+     "id": "EL04-R1-07",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Swimming is ______ exciting than walking, but walking is easier for my grandpa.",
+     "choices": [
+      "most",
+      "so",
+      "more",
+      "very"
+     ],
+     "answer": 3,
+     "basis": "句中有「than」，要用比較級；exciting 是多音節形容詞，比較級是 more exciting。",
+     "wrong": {
+      "1": "most 是最高級，不能和 than 一起用。",
+      "2": "so 不能和 than 一起用。",
+      "4": "very 不能和 than 一起用。"
+     },
+     "point": "exciting adj. 刺激的；令人興奮的 · than conj. 比"
+    },
+    {
+     "id": "EL04-R1-08",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "The doctor said, \"Drink a lot of water and get enough ______. You will feel better in a few days.\"",
+     "choices": [
+      "noise",
+      "money",
+      "rest",
+      "homework"
+     ],
+     "answer": 3,
+     "basis": "醫生說「You will feel better in a few days」，生病時要多喝水和 get enough rest「充分休息」。",
+     "wrong": {
+      "1": "noise「噪音」對生病的人沒有幫助。",
+      "2": "money「錢」與病情好轉無關。",
+      "4": "homework「功課」不會讓生病的人好起來。"
+     },
+     "point": "rest n. 休息 · enough adj. 足夠的"
+    },
+    {
+     "id": "EL04-R1-09",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "Last weekend, my cousins ______ to our house for the Moon Festival.",
+     "choices": [
+      "comes",
+      "come",
+      "coming",
+      "came"
+     ],
+     "answer": 4,
+     "basis": "句首「Last weekend」表示過去的時間，所以用過去式 came。",
+     "wrong": {
+      "1": "comes 是第三人稱單數現在式，主詞 cousins 是複數，時態也不合。",
+      "2": "come 是現在式（或原形），與 Last weekend 不合。",
+      "3": "coming 前面沒有 be 動詞，不能單獨當動詞用。"
+     },
+     "point": "cousin n. 堂（表）兄弟姊妹 · festival n. 節日"
+    },
+    {
+     "id": "EL04-R1-10",
+     "unit_id": "u1",
+     "difficulty": 1,
+     "stem": "The race starts at eight, so we have to ______ up very early tomorrow.",
+     "choices": [
+      "get",
+      "turn",
+      "give",
+      "put"
+     ],
+     "answer": 1,
+     "basis": "比賽八點開始，所以明天要很早「起床」，get up 意為「起床」。",
+     "wrong": {
+      "2": "turn up 是「調大（音量）」，與早起無關。",
+      "3": "give up 是「放棄」，與比賽前要早起不合。",
+      "4": "put up 是「張貼；搭起」，與早起無關。"
+     },
+     "point": "race n. 賽跑；比賽 · get up phr. 起床"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "name": "단락 빈칸 채우기 (段落填空)",
+   "subject": "읽기",
+   "weight": 32,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "EL01-R2-11",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Joining the Dance Club】\nHi, I'm Hsu Ya-ting, and I'm in the seventh grade. Last September, I joined the dance club at my school. At first, I was (__11__) because I didn't know anyone in the club. But the other members were very friendly. They (__12__) me the easy steps first, and soon I could dance with everyone. We practice after school on Tuesdays and Thursdays. Next month, our club (__13__) in the show on the school's sports day. I want to do my best, so I practice at home every night. (__14__) She can't dance well yet, but we always have a lot of fun.",
+     "choices": [
+      "proud",
+      "sorry",
+      "nervous",
+      "hungry"
+     ],
+     "answer": 3,
+     "basis": "後面說「because I didn't know anyone in the club」一個人都不認識，所以一開始會 nervous「緊張的」；下一句用 But 轉折說大家很友善，也互相呼應。",
+     "wrong": {
+      "1": "proud「驕傲的」，不認識任何人不會讓人感到驕傲。",
+      "2": "sorry「抱歉的」，不認識人並不需要感到抱歉。",
+      "4": "hungry「餓的」與不認識社員沒有關係。"
+     },
+     "point": "nervous adj. 緊張的 · member n. 成員 · friendly adj. 友善的"
+    },
+    {
+     "id": "EL01-R2-12",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Joining the Dance Club】\nHi, I'm Hsu Ya-ting, and I'm in the seventh grade. Last September, I joined the dance club at my school. At first, I was (__11__) because I didn't know anyone in the club. But the other members were very friendly. They (__12__) me the easy steps first, and soon I could dance with everyone. We practice after school on Tuesdays and Thursdays. Next month, our club (__13__) in the show on the school's sports day. I want to do my best, so I practice at home every night. (__14__) She can't dance well yet, but we always have a lot of fun.",
+     "choices": [
+      "taught",
+      "learned",
+      "said",
+      "asked"
+     ],
+     "answer": 1,
+     "basis": "「They ___ me the easy steps」是社員把簡單的舞步「教」給我，teach + 人 + 東西，過去式 taught；後面「soon I could dance with everyone」也呼應。",
+     "wrong": {
+      "2": "learn 是「學習」，主詞應是學的人，不能說 They learned me。",
+      "3": "say 後面不能直接接「人 + 東西」。",
+      "4": "asked me the easy steps 意思是「問我簡單舞步」，與後面「很快就能跟大家一起跳」不合。"
+     },
+     "point": "teach v. 教（過去式 taught） · step n. （舞）步"
+    },
+    {
+     "id": "EL01-R2-13",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Joining the Dance Club】\nHi, I'm Hsu Ya-ting, and I'm in the seventh grade. Last September, I joined the dance club at my school. At first, I was (__11__) because I didn't know anyone in the club. But the other members were very friendly. They (__12__) me the easy steps first, and soon I could dance with everyone. We practice after school on Tuesdays and Thursdays. Next month, our club (__13__) in the show on the school's sports day. I want to do my best, so I practice at home every night. (__14__) She can't dance well yet, but we always have a lot of fun.",
+     "choices": [
+      "will dance",
+      "dances",
+      "has danced",
+      "danced"
+     ],
+     "answer": 1,
+     "basis": "句首「Next month」表示未來，所以用未來式 will dance。",
+     "wrong": {
+      "2": "dances 是現在簡單式，表示習慣，與 Next month 不合。",
+      "3": "has danced 是現在完成式，與 Next month 不合。",
+      "4": "danced 是過去式，與 Next month 不合。"
+     },
+     "point": "next month phr. 下個月 · sports day n. 運動會 · show n. 表演"
+    },
+    {
+     "id": "EL01-R2-14",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Joining the Dance Club】\nHi, I'm Hsu Ya-ting, and I'm in the seventh grade. Last September, I joined the dance club at my school. At first, I was (__11__) because I didn't know anyone in the club. But the other members were very friendly. They (__12__) me the easy steps first, and soon I could dance with everyone. We practice after school on Tuesdays and Thursdays. Next month, our club (__13__) in the show on the school's sports day. I want to do my best, so I practice at home every night. (__14__) She can't dance well yet, but we always have a lot of fun.",
+     "choices": [
+      "My parents don't let me dance at home.",
+      "Sometimes my little sister dances with me, too.",
+      "I want to stop dancing next month.",
+      "I don't have time to practice at all."
+     ],
+     "answer": 2,
+     "basis": "空格後一句「She can't dance well yet」用 She 指前面提到的女生，只有 B 提到 my little sister；「一起跳舞」也和「we always have a lot of fun」相符。",
+     "wrong": {
+      "1": "與前句「I practice at home every night」矛盾，而且後句的 She 沒有對象可指。",
+      "3": "前文說她想全力以赴，突然說下個月不跳了不合邏輯。",
+      "4": "與前句每晚在家練習矛盾。"
+     },
+     "point": "practice v. 練習 · fun n. 樂趣 · yet adv. （否定句）還"
+    },
+    {
+     "id": "EL01-R2-15",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【The Lost Umbrella】\nLast Friday, it rained all day. After work, Mr. Lin took the MRT home. He was very tired, so he (__15__) on the train. When he woke up, the train was already at the last station. He got off quickly, but then he found that he didn't have his umbrella (__16__) him. It was a gift from his daughter, so he was very worried. He went to the information desk and asked a station worker for (__17__). The worker called the other stations. (__18__) The next morning, Mr. Lin went there and got his umbrella back. \"From now on, I won't sleep on the MRT,\" he said with a smile.",
+     "choices": [
+      "fell asleep",
+      "went out",
+      "took off",
+      "got up"
+     ],
+     "answer": 1,
+     "basis": "前面說「He was very tired」很累，下一句又說「When he woke up」醒來時已到終點站，所以他在車上 fell asleep「睡著了」。",
+     "wrong": {
+      "2": "went out「出去」，人還在車上，無法出去。",
+      "3": "took off「脫下；起飛」，不符合句意。",
+      "4": "got up「起床」，人在捷運上不會「起床」，而且後面才說他醒來。"
+     },
+     "point": "fall asleep phr. 睡著 · tired adj. 疲倦的 · wake up phr. 醒來"
+    },
+    {
+     "id": "EL01-R2-16",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【The Lost Umbrella】\nLast Friday, it rained all day. After work, Mr. Lin took the MRT home. He was very tired, so he (__15__) on the train. When he woke up, the train was already at the last station. He got off quickly, but then he found that he didn't have his umbrella (__16__) him. It was a gift from his daughter, so he was very worried. He went to the information desk and asked a station worker for (__17__). The worker called the other stations. (__18__) The next morning, Mr. Lin went there and got his umbrella back. \"From now on, I won't sleep on the MRT,\" he said with a smile.",
+     "choices": [
+      "from",
+      "to",
+      "with",
+      "of"
+     ],
+     "answer": 3,
+     "basis": "「have something with + 人」表示「隨身帶著某物」，didn't have his umbrella with him 就是傘沒有帶在身上。",
+     "wrong": {
+      "1": "have ... from him 意思是「從他那裡得到」，不符合句意。",
+      "2": "have ... to him 不是正確的搭配。",
+      "4": "have ... of him 不是正確的搭配。"
+     },
+     "point": "umbrella n. 雨傘 · get off phr. 下車"
+    },
+    {
+     "id": "EL01-R2-17",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【The Lost Umbrella】\nLast Friday, it rained all day. After work, Mr. Lin took the MRT home. He was very tired, so he (__15__) on the train. When he woke up, the train was already at the last station. He got off quickly, but then he found that he didn't have his umbrella (__16__) him. It was a gift from his daughter, so he was very worried. He went to the information desk and asked a station worker for (__17__). The worker called the other stations. (__18__) The next morning, Mr. Lin went there and got his umbrella back. \"From now on, I won't sleep on the MRT,\" he said with a smile.",
+     "choices": [
+      "food",
+      "money",
+      "a seat",
+      "help"
+     ],
+     "answer": 4,
+     "basis": "他弄丟雨傘去詢問處，後面站務員「called the other stations」幫他打電話詢問，所以是 ask for help「求助」。",
+     "wrong": {
+      "1": "他是為了找雨傘去詢問處，不是要食物。",
+      "2": "弄丟雨傘並不需要跟站務員要錢。",
+      "3": "他已經下車了，要座位不合理。"
+     },
+     "point": "ask for phr. 請求；要求 · information desk n. 詢問處 · worried adj. 擔心的"
+    },
+    {
+     "id": "EL01-R2-18",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【The Lost Umbrella】\nLast Friday, it rained all day. After work, Mr. Lin took the MRT home. He was very tired, so he (__15__) on the train. When he woke up, the train was already at the last station. He got off quickly, but then he found that he didn't have his umbrella (__16__) him. It was a gift from his daughter, so he was very worried. He went to the information desk and asked a station worker for (__17__). The worker called the other stations. (__18__) The next morning, Mr. Lin went there and got his umbrella back. \"From now on, I won't sleep on the MRT,\" he said with a smile.",
+     "choices": [
+      "Then Mr. Lin bought a new umbrella at a store.",
+      "Soon someone found it on a train at Nangang Station.",
+      "But nobody wanted to answer the phone.",
+      "Then Mr. Lin took a taxi home and forgot about it."
+     ],
+     "answer": 2,
+     "basis": "下一句「Mr. Lin went there and got his umbrella back」中的 there 需要一個地點，只有 B 說雨傘在 Nangang Station 被找到。",
+     "wrong": {
+      "1": "買了新傘，後面的 there 就沒有地點可指，也和「拿回雨傘」不連貫。",
+      "3": "沒人接電話就找不到傘，與後面拿回雨傘矛盾。",
+      "4": "「forgot about it」忘了這件事，與隔天去拿回雨傘矛盾。"
+     },
+     "point": "find v. 找到（過去式 found） · get back phr. 拿回 · gift n. 禮物"
+    },
+    {
+     "id": "EL02-R2-11",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Mochi Comes Home】\nLast month, my family went to an animal shelter in our city to find a pet. My little brother wanted a dog, (__11__) our apartment is too small for one. Then we saw a gray cat. She was sitting quietly in a corner and looking at us with her big green eyes. We all loved her at once, so we took her home and named her Mochi. At first, Mochi was afraid of us. She hid (__12__) the sofa all day and came out only at night. My mom told us to be kind and wait. (__13__) After two weeks, she began to sit next to us. Now Mochi follows me everywhere and sleeps on my bed every night. Every morning before school, I (__14__) her bowl with fresh water. Having a pet is a lot of work, but Mochi makes our home a happier place.",
+     "choices": [
+      "or",
+      "but",
+      "so",
+      "because"
+     ],
+     "answer": 2,
+     "basis": "弟弟「想要一隻狗」，但「our apartment is too small for one（公寓太小養不了狗）」，前後意思相反，用 but「但是」。",
+     "wrong": {
+      "1": "or「或者」表示選擇，不符合文意。",
+      "3": "so「所以」表示結果，公寓太小不是弟弟想養狗的結果。",
+      "4": "because「因為」不對，公寓太小不是想養狗的原因。"
+     },
+     "point": "apartment n. 公寓 · shelter n. 收容所"
+    },
+    {
+     "id": "EL02-R2-12",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Mochi Comes Home】\nLast month, my family went to an animal shelter in our city to find a pet. My little brother wanted a dog, (__11__) our apartment is too small for one. Then we saw a gray cat. She was sitting quietly in a corner and looking at us with her big green eyes. We all loved her at once, so we took her home and named her Mochi. At first, Mochi was afraid of us. She hid (__12__) the sofa all day and came out only at night. My mom told us to be kind and wait. (__13__) After two weeks, she began to sit next to us. Now Mochi follows me everywhere and sleeps on my bed every night. Every morning before school, I (__14__) her bowl with fresh water. Having a pet is a lot of work, but Mochi makes our home a happier place.",
+     "choices": [
+      "at",
+      "across",
+      "under",
+      "of"
+     ],
+     "answer": 3,
+     "basis": "貓怕人，整天「躲在沙發底下」，晚上才出來（came out only at night），hide under the sofa。",
+     "wrong": {
+      "1": "hid at the sofa 不是正確說法，at 不能表示「在沙發底下」。",
+      "2": "across「橫越」表示移動穿過，不能表示躲藏的位置。",
+      "4": "of「…的」不能和 hid 搭配表示地點。"
+     },
+     "point": "hide (hid) v. 躲藏 · under prep. 在…下面 · sofa n. 沙發"
+    },
+    {
+     "id": "EL02-R2-13",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Mochi Comes Home】\nLast month, my family went to an animal shelter in our city to find a pet. My little brother wanted a dog, (__11__) our apartment is too small for one. Then we saw a gray cat. She was sitting quietly in a corner and looking at us with her big green eyes. We all loved her at once, so we took her home and named her Mochi. At first, Mochi was afraid of us. She hid (__12__) the sofa all day and came out only at night. My mom told us to be kind and wait. (__13__) After two weeks, she began to sit next to us. Now Mochi follows me everywhere and sleeps on my bed every night. Every morning before school, I (__14__) her bowl with fresh water. Having a pet is a lot of work, but Mochi makes our home a happier place.",
+     "choices": [
+      "So we took her back to the shelter the next day.",
+      "Then my brother got a new dog from his friend.",
+      "But she started to bark at us every night.",
+      "So we gave her food every day and talked to her softly."
+     ],
+     "answer": 4,
+     "basis": "前句媽媽要大家「be kind and wait（溫柔對待、耐心等待）」，後句「After two weeks, she began to sit next to us」，中間應是全家每天餵她、輕聲跟她說話，才慢慢親近。",
+     "wrong": {
+      "1": "隔天就把貓送回收容所，與後文「現在 Mochi 睡在我床上」矛盾。",
+      "2": "文中提到公寓太小不能養狗，後文也只談 Mochi，沒有新的狗。",
+      "3": "貓不會 bark（狗叫），也與後文貓慢慢親近人不合。"
+     },
+     "point": "softly adv. 輕柔地 · bark v. （狗）吠叫"
+    },
+    {
+     "id": "EL02-R2-14",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Mochi Comes Home】\nLast month, my family went to an animal shelter in our city to find a pet. My little brother wanted a dog, (__11__) our apartment is too small for one. Then we saw a gray cat. She was sitting quietly in a corner and looking at us with her big green eyes. We all loved her at once, so we took her home and named her Mochi. At first, Mochi was afraid of us. She hid (__12__) the sofa all day and came out only at night. My mom told us to be kind and wait. (__13__) After two weeks, she began to sit next to us. Now Mochi follows me everywhere and sleeps on my bed every night. Every morning before school, I (__14__) her bowl with fresh water. Having a pet is a lot of work, but Mochi makes our home a happier place.",
+     "choices": [
+      "fills",
+      "filling",
+      "fill",
+      "filled"
+     ],
+     "answer": 3,
+     "basis": "「Now…」和「Every morning before school」表示現在每天的習慣，用現在簡單式；主詞是 I，所以用原形 fill。",
+     "wrong": {
+      "1": "fills 用於第三人稱單數主詞，這裡主詞是 I。",
+      "2": "filling 是 V-ing，前面沒有 be 動詞不能單獨當動詞。",
+      "4": "filled 是過去式，但這段在說「現在」每天做的事。"
+     },
+     "point": "fill v. 裝滿 · bowl n. 碗 · fresh adj. 新鮮的"
+    },
+    {
+     "id": "EL02-R2-15",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Dumplings on a Typhoon Day】\nLast Tuesday, a strong typhoon came to Taiwan, so there was no school or work. The wind was very strong, and it rained (__15__) all day. We couldn't go out, so my grandma had an idea. \"Let's make dumplings together!\" she said. My dad cut the cabbage, and my mom mixed it with the meat. Grandma showed my sister and me (__16__) to fold the dumplings. Mine looked strange at first, but Grandma smiled and said, \"Don't worry. They will look better after you make more.\" (__17__) Then Mom cooked some of them in a big pot. A few of them broke in the hot water, but they still tasted great. We ate about eighty, and Grandma put the rest in the freezer. It was a stormy day outside, but inside it was a (__18__) family day.",
+     "choices": [
+      "heavily",
+      "heavier",
+      "heaviest",
+      "heavy"
+     ],
+     "answer": 1,
+     "basis": "空格修飾動詞 rained，要用副詞 heavily，rain heavily「雨下得很大」。",
+     "wrong": {
+      "2": "heavier 是形容詞比較級，句中沒有比較的對象。",
+      "3": "heaviest 是形容詞最高級，不能修飾動詞。",
+      "4": "heavy 是形容詞，不能修飾動詞 rained。"
+     },
+     "point": "heavily adv. 大量地；猛烈地 · typhoon n. 颱風"
+    },
+    {
+     "id": "EL02-R2-16",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Dumplings on a Typhoon Day】\nLast Tuesday, a strong typhoon came to Taiwan, so there was no school or work. The wind was very strong, and it rained (__15__) all day. We couldn't go out, so my grandma had an idea. \"Let's make dumplings together!\" she said. My dad cut the cabbage, and my mom mixed it with the meat. Grandma showed my sister and me (__16__) to fold the dumplings. Mine looked strange at first, but Grandma smiled and said, \"Don't worry. They will look better after you make more.\" (__17__) Then Mom cooked some of them in a big pot. A few of them broke in the hot water, but they still tasted great. We ate about eighty, and Grandma put the rest in the freezer. It was a stormy day outside, but inside it was a (__18__) family day.",
+     "choices": [
+      "what",
+      "where",
+      "how",
+      "who"
+     ],
+     "answer": 3,
+     "basis": "奶奶教我們「怎麼」包水餃，show someone how to + 動詞「教某人如何做」，所以選 how。",
+     "wrong": {
+      "1": "what to fold 意思是「包什麼」，但要包的已經說了是 dumplings，句子不通。",
+      "2": "where to fold「在哪裡包」不符合奶奶示範包法的文意。",
+      "4": "who to fold「包誰」意思不通。"
+     },
+     "point": "fold v. 摺；包 · dumpling n. 水餃 · show v. 示範；給…看"
+    },
+    {
+     "id": "EL02-R2-17",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Dumplings on a Typhoon Day】\nLast Tuesday, a strong typhoon came to Taiwan, so there was no school or work. The wind was very strong, and it rained (__15__) all day. We couldn't go out, so my grandma had an idea. \"Let's make dumplings together!\" she said. My dad cut the cabbage, and my mom mixed it with the meat. Grandma showed my sister and me (__16__) to fold the dumplings. Mine looked strange at first, but Grandma smiled and said, \"Don't worry. They will look better after you make more.\" (__17__) Then Mom cooked some of them in a big pot. A few of them broke in the hot water, but they still tasted great. We ate about eighty, and Grandma put the rest in the freezer. It was a stormy day outside, but inside it was a (__18__) family day.",
+     "choices": [
+      "After two hours, we had more than a hundred dumplings.",
+      "So we ordered pizza for dinner.",
+      "Then Grandma went out to buy more meat.",
+      "My sister was too busy to help us."
+     ],
+     "answer": 1,
+     "basis": "後句「Then Mom cooked some of them」中的 them 指水餃，前面要先有「包好了一百多個水餃」；後文又說吃了約八十個、其餘冰起來，也符合「more than a hundred」。",
+     "wrong": {
+      "2": "後文說全家吃了約八十個水餃，沒有改叫披薩。",
+      "3": "文中說颱風天「We couldn't go out（不能出門）」，奶奶不會出去買肉。",
+      "4": "前文說奶奶教「my sister and me」包水餃，妹妹有一起包。"
+     },
+     "point": "hundred n. 百 · order v. 訂購；點（餐）"
+    },
+    {
+     "id": "EL02-R2-18",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Dumplings on a Typhoon Day】\nLast Tuesday, a strong typhoon came to Taiwan, so there was no school or work. The wind was very strong, and it rained (__15__) all day. We couldn't go out, so my grandma had an idea. \"Let's make dumplings together!\" she said. My dad cut the cabbage, and my mom mixed it with the meat. Grandma showed my sister and me (__16__) to fold the dumplings. Mine looked strange at first, but Grandma smiled and said, \"Don't worry. They will look better after you make more.\" (__17__) Then Mom cooked some of them in a big pot. A few of them broke in the hot water, but they still tasted great. We ate about eighty, and Grandma put the rest in the freezer. It was a stormy day outside, but inside it was a (__18__) family day.",
+     "choices": [
+      "terrible",
+      "lonely",
+      "boring",
+      "wonderful"
+     ],
+     "answer": 4,
+     "basis": "全家一起包水餃、「they still tasted great」，外面雖有颱風，屋內卻是「美好的」家庭日，用 but 對比 stormy，選 wonderful。",
+     "wrong": {
+      "1": "terrible「糟糕的」與全家開心包水餃、很好吃的內容相反。",
+      "2": "lonely「寂寞的」不對，全家人都在一起。",
+      "3": "boring「無聊的」不對，全家一起包水餃、吃得很開心；but 前面是 stormy（負面），後面應接正面的字。"
+     },
+     "point": "wonderful adj. 極好的 · stormy adj. 暴風雨的 · freezer n. 冷凍庫"
+    },
+    {
+     "id": "EL03-R2-11",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【My New Way to School】\nThis summer, my family moved to a new apartment in Taichung, so now I have a new way to get to school. Every morning, I get up at 6:20 and eat breakfast with my grandma. Then I walk to the bus stop, (__11__) is across from a big park. The bus comes every ten minutes, so I never have to wait (__12__). The ride takes about twenty minutes. On the bus, I usually read my English notes or listen to music. (__13__) Last Monday, I fell asleep and missed my stop! I had to walk back for fifteen minutes, and I was late for my first class. Now I always (__14__) an alarm on my phone before I get on the bus.",
+     "choices": [
+      "which",
+      "who",
+      "where",
+      "what"
+     ],
+     "answer": 1,
+     "basis": "空格後「is across from a big park」缺少主詞，要用關係代名詞代替前面的「the bus stop」（事物），所以用 which。",
+     "wrong": {
+      "2": "who 只能代替人，公車站不是人。",
+      "3": "where 是關係副詞，後面要接完整的句子，但這裡缺主詞。",
+      "4": "what 不能放在名詞後面當關係代名詞。"
+     },
+     "point": "bus stop n. 公車站 · across from phr. 在…對面"
+    },
+    {
+     "id": "EL03-R2-12",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【My New Way to School】\nThis summer, my family moved to a new apartment in Taichung, so now I have a new way to get to school. Every morning, I get up at 6:20 and eat breakfast with my grandma. Then I walk to the bus stop, (__11__) is across from a big park. The bus comes every ten minutes, so I never have to wait (__12__). The ride takes about twenty minutes. On the bus, I usually read my English notes or listen to music. (__13__) Last Monday, I fell asleep and missed my stop! I had to walk back for fifteen minutes, and I was late for my first class. Now I always (__14__) an alarm on my phone before I get on the bus.",
+     "choices": [
+      "often",
+      "short",
+      "fast",
+      "long"
+     ],
+     "answer": 4,
+     "basis": "前面說「The bus comes every ten minutes」公車每十分鐘一班，所以「never have to wait long」從不用等很久。",
+     "wrong": {
+      "1": "never have to wait often 語意不通，而且與班次密集的原因無關。",
+      "2": "wait short 不是正確的英文說法。",
+      "3": "wait fast「等得很快」語意不通。"
+     },
+     "point": "wait v. 等待 · every ten minutes phr. 每十分鐘"
+    },
+    {
+     "id": "EL03-R2-13",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【My New Way to School】\nThis summer, my family moved to a new apartment in Taichung, so now I have a new way to get to school. Every morning, I get up at 6:20 and eat breakfast with my grandma. Then I walk to the bus stop, (__11__) is across from a big park. The bus comes every ten minutes, so I never have to wait (__12__). The ride takes about twenty minutes. On the bus, I usually read my English notes or listen to music. (__13__) Last Monday, I fell asleep and missed my stop! I had to walk back for fifteen minutes, and I was late for my first class. Now I always (__14__) an alarm on my phone before I get on the bus.",
+     "choices": [
+      "I don't like listening to music at all.",
+      "The bus is always late in the morning.",
+      "My grandma drives me to school every day.",
+      "But I have to be careful not to sleep on the bus."
+     ],
+     "answer": 4,
+     "basis": "空格後一句「Last Monday, I fell asleep and missed my stop!」是在車上睡著坐過站的例子，所以前面要接「我得小心不要在公車上睡著」。",
+     "wrong": {
+      "1": "與前句「listen to music」在車上聽音樂矛盾。",
+      "2": "與前文「never have to wait long」從不用等很久矛盾，也接不上後面睡著坐過站的事。",
+      "3": "與全文說作者每天搭公車上學矛盾。"
+     },
+     "point": "careful adj. 小心的 · fall asleep phr. 睡著 · miss v. 錯過"
+    },
+    {
+     "id": "EL03-R2-14",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【My New Way to School】\nThis summer, my family moved to a new apartment in Taichung, so now I have a new way to get to school. Every morning, I get up at 6:20 and eat breakfast with my grandma. Then I walk to the bus stop, (__11__) is across from a big park. The bus comes every ten minutes, so I never have to wait (__12__). The ride takes about twenty minutes. On the bus, I usually read my English notes or listen to music. (__13__) Last Monday, I fell asleep and missed my stop! I had to walk back for fifteen minutes, and I was late for my first class. Now I always (__14__) an alarm on my phone before I get on the bus.",
+     "choices": [
+      "take",
+      "turn",
+      "set",
+      "make"
+     ],
+     "answer": 3,
+     "basis": "「設定鬧鐘」的固定說法是 set an alarm；作者坐過站後，上車前會先設鬧鐘提醒自己。",
+     "wrong": {
+      "1": "take an alarm 不是「設定鬧鐘」的說法。",
+      "2": "turn 要搭配 on / off 才有開、關的意思，turn an alarm 不成說法。",
+      "4": "make an alarm 是「製作鬧鐘」，不合語意。"
+     },
+     "point": "set v. 設定 · alarm n. 鬧鐘；鬧鈴"
+    },
+    {
+     "id": "EL03-R2-15",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【The Sweater from the Night Market】\nLast Saturday evening, I went shopping at the night market with my older sister. I liked the color of a blue sweater very much, so I bought it for NT$390. I didn't try it on at the shop. When I got home, I put it on, (__15__) it was too small. I couldn't even move my arms! The next afternoon, I took the sweater back to the shop. I was a little nervous, but the shop owner smiled at me. (__16__) I told him about the problem, and he gave me a bigger one in the same color. He also said, \"Next time, try it on (__17__) you pay.\" I said thank you and went home happily. Now it is my (__18__) sweater, and I wear it almost every day.",
+     "choices": [
+      "so",
+      "but",
+      "because",
+      "or"
+     ],
+     "answer": 2,
+     "basis": "買了喜歡的毛衣，回家一穿「it was too small」卻太小，前後意思轉折，所以用 but「但是」。",
+     "wrong": {
+      "1": "so「所以」表示結果，穿上毛衣不是毛衣太小的原因。",
+      "3": "because「因為」表示原因，「太小」不是她穿上毛衣的原因。",
+      "4": "or「或者」表示選擇，前後兩件事不是二選一。"
+     },
+     "point": "put on phr. 穿上 · sweater n. 毛衣"
+    },
+    {
+     "id": "EL03-R2-16",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【The Sweater from the Night Market】\nLast Saturday evening, I went shopping at the night market with my older sister. I liked the color of a blue sweater very much, so I bought it for NT$390. I didn't try it on at the shop. When I got home, I put it on, (__15__) it was too small. I couldn't even move my arms! The next afternoon, I took the sweater back to the shop. I was a little nervous, but the shop owner smiled at me. (__16__) I told him about the problem, and he gave me a bigger one in the same color. He also said, \"Next time, try it on (__17__) you pay.\" I said thank you and went home happily. Now it is my (__18__) sweater, and I wear it almost every day.",
+     "choices": [
+      "I bought another sweater for my sister.",
+      "He asked, \"How can I help you?\"",
+      "He said the shop was closed that day.",
+      "He didn't want to talk to me."
+     ],
+     "answer": 2,
+     "basis": "老闆微笑後問「How can I help you?」，作者才接著「I told him about the problem」說明問題，前後自然銜接。",
+     "wrong": {
+      "1": "作者是來換毛衣的，突然幫姊姊買毛衣接不上後面說明問題的內容。",
+      "3": "如果店那天沒開，老闆就不可能接著幫她換毛衣。",
+      "4": "與前句老闆「smiled at me」對她微笑、後面又幫她換貨矛盾。"
+     },
+     "point": "nervous adj. 緊張的 · owner n. 老闆；擁有者 · problem n. 問題"
+    },
+    {
+     "id": "EL03-R2-17",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【The Sweater from the Night Market】\nLast Saturday evening, I went shopping at the night market with my older sister. I liked the color of a blue sweater very much, so I bought it for NT$390. I didn't try it on at the shop. When I got home, I put it on, (__15__) it was too small. I couldn't even move my arms! The next afternoon, I took the sweater back to the shop. I was a little nervous, but the shop owner smiled at me. (__16__) I told him about the problem, and he gave me a bigger one in the same color. He also said, \"Next time, try it on (__17__) you pay.\" I said thank you and went home happily. Now it is my (__18__) sweater, and I wear it almost every day.",
+     "choices": [
+      "before",
+      "since",
+      "until",
+      "after"
+     ],
+     "answer": 1,
+     "basis": "作者這次的問題是「I didn't try it on at the shop」沒試穿就買，所以老闆提醒「付錢之前先試穿」，用 before。",
+     "wrong": {
+      "2": "since「自從」要搭配完成式，放在這裡語意不通。",
+      "3": "until「直到」，「試穿直到付錢」語意不通。",
+      "4": "after「之後」，付完錢才試穿正是這次出問題的原因，不是好建議。"
+     },
+     "point": "try on phr. 試穿 · pay v. 付錢"
+    },
+    {
+     "id": "EL03-R2-18",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【The Sweater from the Night Market】\nLast Saturday evening, I went shopping at the night market with my older sister. I liked the color of a blue sweater very much, so I bought it for NT$390. I didn't try it on at the shop. When I got home, I put it on, (__15__) it was too small. I couldn't even move my arms! The next afternoon, I took the sweater back to the shop. I was a little nervous, but the shop owner smiled at me. (__16__) I told him about the problem, and he gave me a bigger one in the same color. He also said, \"Next time, try it on (__17__) you pay.\" I said thank you and went home happily. Now it is my (__18__) sweater, and I wear it almost every day.",
+     "choices": [
+      "tightest",
+      "favorite",
+      "oldest",
+      "worst"
+     ],
+     "answer": 2,
+     "basis": "後面說「I wear it almost every day」幾乎天天穿，表示這是她 favorite「最喜歡的」毛衣。",
+     "wrong": {
+      "1": "tightest「最緊的」不合，老闆換給她的是比較大的一件。",
+      "3": "oldest「最舊的」不合，這件毛衣是上星期才買的新毛衣。",
+      "4": "worst「最糟的」與幾乎天天穿矛盾。"
+     },
+     "point": "favorite adj. 最喜愛的 · almost adv. 幾乎"
+    },
+    {
+     "id": "EL04-R2-11",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Moon Festival on the Roof】\nEvery year on the Moon Festival, my family has a barbecue on the roof of our building. This year, my aunt and uncle came, too. My father cooked meat and corn, and my mother (__11__) the moon cakes and fruit into small pieces. (__12__) After dinner, we sat together and looked at the big, round moon. My little cousin asked, \"Why is the moon so bright tonight?\" Grandma told us an old story about a woman who lives on the moon. Everyone listened (__13__) because she tells stories very well. It was late when my aunt and uncle went home, but nobody was tired. I think the Moon Festival is (__14__) holiday of the year.",
+     "choices": [
+      "drank",
+      "wore",
+      "sang",
+      "cut"
+     ],
+     "answer": 4,
+     "basis": "空格後面是「the moon cakes and fruit into small pieces」，把月餅和水果「切」成小塊，cut 的過去式也是 cut。",
+     "wrong": {
+      "1": "drank「喝」，月餅和水果不能用喝的，也不能 drink...into pieces。",
+      "2": "wore「穿戴」不能接月餅和水果。",
+      "3": "sang「唱歌」不能接月餅和水果。"
+     },
+     "point": "cut v. 切（過去式 cut） · piece n. 片；塊 · moon cake n. 月餅"
+    },
+    {
+     "id": "EL04-R2-12",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Moon Festival on the Roof】\nEvery year on the Moon Festival, my family has a barbecue on the roof of our building. This year, my aunt and uncle came, too. My father cooked meat and corn, and my mother (__11__) the moon cakes and fruit into small pieces. (__12__) After dinner, we sat together and looked at the big, round moon. My little cousin asked, \"Why is the moon so bright tonight?\" Grandma told us an old story about a woman who lives on the moon. Everyone listened (__13__) because she tells stories very well. It was late when my aunt and uncle went home, but nobody was tired. I think the Moon Festival is (__14__) holiday of the year.",
+     "choices": [
+      "Then we went to bed early.",
+      "My aunt and uncle didn't come this year.",
+      "It rained hard, so we couldn't see the moon.",
+      "The food smelled great, and we ate a lot."
+     ],
+     "answer": 4,
+     "basis": "前面在說爸媽準備食物，後面接「After dinner」，中間放「The food smelled great, and we ate a lot.」說明大家吃了很多，前後最通順。",
+     "wrong": {
+      "1": "說他們早早就去睡，與後面晚餐後一起賞月、聊到很晚矛盾。",
+      "2": "說阿姨和姨丈今年沒來，與前面「my aunt and uncle came, too」矛盾。",
+      "3": "說下大雨看不到月亮，與後面「looked at the big, round moon」矛盾。"
+     },
+     "point": "smell v. 聞起來 · dinner n. 晚餐"
+    },
+    {
+     "id": "EL04-R2-13",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Moon Festival on the Roof】\nEvery year on the Moon Festival, my family has a barbecue on the roof of our building. This year, my aunt and uncle came, too. My father cooked meat and corn, and my mother (__11__) the moon cakes and fruit into small pieces. (__12__) After dinner, we sat together and looked at the big, round moon. My little cousin asked, \"Why is the moon so bright tonight?\" Grandma told us an old story about a woman who lives on the moon. Everyone listened (__13__) because she tells stories very well. It was late when my aunt and uncle went home, but nobody was tired. I think the Moon Festival is (__14__) holiday of the year.",
+     "choices": [
+      "quickly",
+      "carefully",
+      "sadly",
+      "angrily"
+     ],
+     "answer": 2,
+     "basis": "「because she tells stories very well」奶奶很會說故事，所以大家都「仔細地」聽，listen carefully。",
+     "wrong": {
+      "1": "quickly「快速地」不適合形容聽故事的樣子。",
+      "3": "sadly「難過地」與奶奶很會說故事沒有因果關係。",
+      "4": "奶奶很會講故事，大家不會 angrily「生氣地」聽。"
+     },
+     "point": "listen v. 聆聽 · carefully adv. 仔細地 · story n. 故事"
+    },
+    {
+     "id": "EL04-R2-14",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Moon Festival on the Roof】\nEvery year on the Moon Festival, my family has a barbecue on the roof of our building. This year, my aunt and uncle came, too. My father cooked meat and corn, and my mother (__11__) the moon cakes and fruit into small pieces. (__12__) After dinner, we sat together and looked at the big, round moon. My little cousin asked, \"Why is the moon so bright tonight?\" Grandma told us an old story about a woman who lives on the moon. Everyone listened (__13__) because she tells stories very well. It was late when my aunt and uncle went home, but nobody was tired. I think the Moon Festival is (__14__) holiday of the year.",
+     "choices": [
+      "best of",
+      "better",
+      "the best",
+      "good"
+     ],
+     "answer": 3,
+     "basis": "「of the year」表示在一年所有節日裡比較，要用最高級，最高級前面加 the，所以是 the best holiday。",
+     "wrong": {
+      "1": "best of holiday 語序錯誤，也少了 the。",
+      "2": "better 是比較級，用在兩者比較，句中沒有 than。",
+      "4": "good 是原級，而且前面少了冠詞，不能說 is good holiday of the year。"
+     },
+     "point": "holiday n. 節日；假日 · best adj. 最好的"
+    },
+    {
+     "id": "EL04-R2-15",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Badminton with Grandpa】\nLast year, my grandpa was often sick, and his doctor told him to exercise more. But Grandpa didn't like running, and he thought swimming was (__15__). Then one Sunday, I brought two badminton rackets to his house. \"Let's play in the park,\" I said. At first, Grandpa missed the ball many times, but he kept (__16__). After an hour, he was hitting the ball over the net easily. (__17__) Now we play every Sunday morning before lunch. Grandpa says he feels stronger, and he sleeps better at night. Last week, his doctor said he was much healthier (__18__) before. Next month, Grandpa and I are going to play in a badminton game for families at the sports center.",
+     "choices": [
+      "useful",
+      "famous",
+      "boring",
+      "delicious"
+     ],
+     "answer": 3,
+     "basis": "句首「But」表示爺爺不想做醫生說的運動：他不喜歡跑步，也覺得游泳很 boring「無聊的」。",
+     "wrong": {
+      "1": "useful「有用的」是正面意思，與 But 帶出的「不想運動」不合。",
+      "2": "famous「有名的」不能說明爺爺為什麼不想運動。",
+      "4": "delicious「美味的」用來形容食物，不能形容游泳。"
+     },
+     "point": "boring adj. 無聊的 · exercise v. 運動"
+    },
+    {
+     "id": "EL04-R2-16",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Badminton with Grandpa】\nLast year, my grandpa was often sick, and his doctor told him to exercise more. But Grandpa didn't like running, and he thought swimming was (__15__). Then one Sunday, I brought two badminton rackets to his house. \"Let's play in the park,\" I said. At first, Grandpa missed the ball many times, but he kept (__16__). After an hour, he was hitting the ball over the net easily. (__17__) Now we play every Sunday morning before lunch. Grandpa says he feels stronger, and he sleeps better at night. Last week, his doctor said he was much healthier (__18__) before. Next month, Grandpa and I are going to play in a badminton game for families at the sports center.",
+     "choices": [
+      "to try",
+      "try",
+      "tried",
+      "trying"
+     ],
+     "answer": 4,
+     "basis": "keep 後面接動名詞 V-ing，表示「持續做某事」，所以是 kept trying。",
+     "wrong": {
+      "1": "keep 後面不接 to try。",
+      "2": "keep 後面不接原形動詞 try。",
+      "3": "kept 後面不能再接過去式 tried。"
+     },
+     "point": "keep v. 持續（過去式 kept） · try v. 嘗試"
+    },
+    {
+     "id": "EL04-R2-17",
+     "unit_id": "u2",
+     "difficulty": 2,
+     "stem": "【Badminton with Grandpa】\nLast year, my grandpa was often sick, and his doctor told him to exercise more. But Grandpa didn't like running, and he thought swimming was (__15__). Then one Sunday, I brought two badminton rackets to his house. \"Let's play in the park,\" I said. At first, Grandpa missed the ball many times, but he kept (__16__). After an hour, he was hitting the ball over the net easily. (__17__) Now we play every Sunday morning before lunch. Grandpa says he feels stronger, and he sleeps better at night. Last week, his doctor said he was much healthier (__18__) before. Next month, Grandpa and I are going to play in a badminton game for families at the sports center.",
+     "choices": [
+      "He smiled and said, \"This is fun! Let's play again next week.\"",
+      "He was angry and never wanted to play again.",
+      "So he started running every morning.",
+      "I lost the rackets on the way home."
+     ],
+     "answer": 1,
+     "basis": "爺爺越打越好，接著說「This is fun! Let's play again next week.」，正好帶出下一句「Now we play every Sunday morning」。",
+     "wrong": {
+      "2": "說他再也不想打，與後面「Now we play every Sunday morning」矛盾。",
+      "3": "前文說「Grandpa didn't like running」，而且後面講的都是打羽毛球，不是跑步。",
+      "4": "說球拍弄丟了，與後面每週日都一起打球接不上。"
+     },
+     "point": "smile v. 微笑 · fun adj. 好玩的"
+    },
+    {
+     "id": "EL04-R2-18",
+     "unit_id": "u2",
+     "difficulty": 1,
+     "stem": "【Badminton with Grandpa】\nLast year, my grandpa was often sick, and his doctor told him to exercise more. But Grandpa didn't like running, and he thought swimming was (__15__). Then one Sunday, I brought two badminton rackets to his house. \"Let's play in the park,\" I said. At first, Grandpa missed the ball many times, but he kept (__16__). After an hour, he was hitting the ball over the net easily. (__17__) Now we play every Sunday morning before lunch. Grandpa says he feels stronger, and he sleeps better at night. Last week, his doctor said he was much healthier (__18__) before. Next month, Grandpa and I are going to play in a badminton game for families at the sports center.",
+     "choices": [
+      "then",
+      "as",
+      "that",
+      "than"
+     ],
+     "answer": 4,
+     "basis": "前面有比較級「much healthier」，後面要接 than「比」，表示比以前健康許多。",
+     "wrong": {
+      "1": "then 是「那時；然後」，拼字和 than 很像但意思不同。",
+      "2": "as 要用在 as...as 句型，例如 as healthy as。",
+      "3": "that 不能接在比較級後面表示「比」。"
+     },
+     "point": "healthy adj. 健康的 · before adv. 以前"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "name": "독해 (閱讀理解)",
+   "subject": "읽기",
+   "weight": 48,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "EL01-R3-19",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Swimming Pool Notice】\nSunshine Sports Center - Swimming Pool\n\nOpen: Tuesday to Sunday, 6:00 a.m. - 9:00 p.m. (Closed on Mondays)\n\nTickets:\nAdults: NT$100\nStudents: NT$70 (Please show your student card.)\nChildren under 6: Free\n\nPool Rules:\n1. Take a shower before you swim.\n2. Wear a swimming cap in the pool.\n3. Do not eat or drink near the pool.\n4. Children under 10 must swim with an adult.\n\nNews: From December 1 to December 13, the pool will close at 6:00 p.m. because workers will fix the lights. We are sorry for the trouble.\n\nWhat must people do before they swim?",
+     "choices": [
+      "Eat something.",
+      "Buy a swimming cap at the center.",
+      "Show their student card.",
+      "Take a shower."
+     ],
+     "answer": 4,
+     "basis": "規則第 1 條「Take a shower before you swim.」游泳前要先淋浴。",
+     "wrong": {
+      "1": "規則寫「Do not eat or drink near the pool」，沒有要人先吃東西。",
+      "2": "規定只說要戴泳帽，沒說一定要在中心購買。",
+      "3": "只有買學生票時才要出示學生證，不是每個人都要。"
+     },
+     "point": "shower n. 淋浴 · swimming cap n. 泳帽 · rule n. 規則"
+    },
+    {
+     "id": "EL01-R3-20",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Swimming Pool Notice】\nSunshine Sports Center - Swimming Pool\n\nOpen: Tuesday to Sunday, 6:00 a.m. - 9:00 p.m. (Closed on Mondays)\n\nTickets:\nAdults: NT$100\nStudents: NT$70 (Please show your student card.)\nChildren under 6: Free\n\nPool Rules:\n1. Take a shower before you swim.\n2. Wear a swimming cap in the pool.\n3. Do not eat or drink near the pool.\n4. Children under 10 must swim with an adult.\n\nNews: From December 1 to December 13, the pool will close at 6:00 p.m. because workers will fix the lights. We are sorry for the trouble.\n\nMr. Wang is going to the pool with his son, a high school student, and his five-year-old daughter. How much will they pay?",
+     "choices": [
+      "NT$100",
+      "NT$200",
+      "NT$170",
+      "NT$240"
+     ],
+     "answer": 3,
+     "basis": "大人「Adults: NT$100」＋學生「Students: NT$70」，五歲女兒符合「Children under 6: Free」，共 NT$170。",
+     "wrong": {
+      "1": "NT$100 只算了王先生一個人。",
+      "2": "NT$200 是把兒子算成大人票（100＋100），但高中生可以買學生票。",
+      "4": "NT$240 是把女兒也算成學生票（100＋70＋70），但未滿 6 歲免費。"
+     },
+     "point": "adult n. 成人 · free adj. 免費的 · under prep. 未滿"
+    },
+    {
+     "id": "EL01-R3-21",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Swimming Pool Notice】\nSunshine Sports Center - Swimming Pool\n\nOpen: Tuesday to Sunday, 6:00 a.m. - 9:00 p.m. (Closed on Mondays)\n\nTickets:\nAdults: NT$100\nStudents: NT$70 (Please show your student card.)\nChildren under 6: Free\n\nPool Rules:\n1. Take a shower before you swim.\n2. Wear a swimming cap in the pool.\n3. Do not eat or drink near the pool.\n4. Children under 10 must swim with an adult.\n\nNews: From December 1 to December 13, the pool will close at 6:00 p.m. because workers will fix the lights. We are sorry for the trouble.\n\nKevin can only go swimming after 7:00 p.m. On which day can he swim?",
+     "choices": [
+      "Saturday, December 19",
+      "Thursday, December 3",
+      "Monday, November 30",
+      "Sunday, December 13"
+     ],
+     "answer": 1,
+     "basis": "游泳池「Closed on Mondays」，而且「From December 1 to December 13」下午 6 點就關門。只有 12 月 19 日（星期六）照常開到 9:00 p.m.，7 點後可以游。",
+     "wrong": {
+      "2": "12 月 3 日在 12/1–12/13 修燈期間，6 點就關門。",
+      "3": "11 月 30 日是星期一，游泳池週一不開放。",
+      "4": "12 月 13 日仍在修燈期間內，6 點就關門。"
+     },
+     "point": "close v. 關閉；打烊 · fix v. 修理 · trouble n. 麻煩"
+    },
+    {
+     "id": "EL01-R3-22",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Breakfast Shop Menu】\nGrandma Lee's Breakfast Shop\nOpen: 6:00 - 11:00 a.m. (Closed on Wednesdays)\n\nEgg pancake: NT$35 (add cheese: + NT$10)\nRice ball: NT$40\nHam sandwich: NT$30\nTurnip cake: NT$35\nSoy milk: NT$20 (large: NT$25)\nBlack tea: NT$20\n\nSet: egg pancake + black tea = NT$50\n\n【Chat between Jessie and Tom】\nJessie (7:05): I'm at Grandma Lee's now. Do you want anything for breakfast?\nTom (7:06): Yes, please! A rice ball and a large soy milk.\nJessie (7:06): OK. What about Lily?\nTom (7:07): She wants an egg pancake with cheese. No drink.\nJessie (7:08): Got it. I'll get a ham sandwich and black tea for me.\nTom (7:08): Thanks! I'll give you the money in class.\n\nWhy did Jessie send the first message?",
+     "choices": [
+      "To tell Tom the shop was closed.",
+      "To ask Tom if he wanted breakfast.",
+      "To ask Tom to meet her at the shop.",
+      "To ask Tom to lend her money."
+     ],
+     "answer": 2,
+     "basis": "Jessie 第一則訊息說「Do you want anything for breakfast?」，是問 Tom 要不要幫他買早餐。",
+     "wrong": {
+      "1": "她人在店裡準備買東西，店有開。",
+      "3": "她說自己已經在店裡，沒有約 Tom 來店裡見面。",
+      "4": "是 Tom 說之後會把錢給她，她並沒有向 Tom 借錢。"
+     },
+     "point": "breakfast n. 早餐 · message n. 訊息"
+    },
+    {
+     "id": "EL01-R3-23",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Breakfast Shop Menu】\nGrandma Lee's Breakfast Shop\nOpen: 6:00 - 11:00 a.m. (Closed on Wednesdays)\n\nEgg pancake: NT$35 (add cheese: + NT$10)\nRice ball: NT$40\nHam sandwich: NT$30\nTurnip cake: NT$35\nSoy milk: NT$20 (large: NT$25)\nBlack tea: NT$20\n\nSet: egg pancake + black tea = NT$50\n\n【Chat between Jessie and Tom】\nJessie (7:05): I'm at Grandma Lee's now. Do you want anything for breakfast?\nTom (7:06): Yes, please! A rice ball and a large soy milk.\nJessie (7:06): OK. What about Lily?\nTom (7:07): She wants an egg pancake with cheese. No drink.\nJessie (7:08): Got it. I'll get a ham sandwich and black tea for me.\nTom (7:08): Thanks! I'll give you the money in class.\n\nHow much should Tom pay Jessie for his own breakfast?",
+     "choices": [
+      "NT$60",
+      "NT$45",
+      "NT$65",
+      "NT$50"
+     ],
+     "answer": 3,
+     "basis": "Tom 要「A rice ball and a large soy milk」；菜單上 Rice ball NT$40、large soy milk NT$25，共 NT$65。",
+     "wrong": {
+      "1": "NT$60 是把豆漿算成一般杯 NT$20，但 Tom 要的是大杯。",
+      "2": "NT$45 是 Lily 的加起司蛋餅價格，不是 Tom 的。",
+      "4": "NT$50 是 Jessie 自己的火腿三明治加紅茶（30＋20），不是 Tom 的。"
+     },
+     "point": "rice ball n. 飯糰 · soy milk n. 豆漿 · large adj. 大的；大杯的"
+    },
+    {
+     "id": "EL01-R3-24",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Breakfast Shop Menu】\nGrandma Lee's Breakfast Shop\nOpen: 6:00 - 11:00 a.m. (Closed on Wednesdays)\n\nEgg pancake: NT$35 (add cheese: + NT$10)\nRice ball: NT$40\nHam sandwich: NT$30\nTurnip cake: NT$35\nSoy milk: NT$20 (large: NT$25)\nBlack tea: NT$20\n\nSet: egg pancake + black tea = NT$50\n\n【Chat between Jessie and Tom】\nJessie (7:05): I'm at Grandma Lee's now. Do you want anything for breakfast?\nTom (7:06): Yes, please! A rice ball and a large soy milk.\nJessie (7:06): OK. What about Lily?\nTom (7:07): She wants an egg pancake with cheese. No drink.\nJessie (7:08): Got it. I'll get a ham sandwich and black tea for me.\nTom (7:08): Thanks! I'll give you the money in class.\n\nWhat is true about Grandma Lee's Breakfast Shop?",
+     "choices": [
+      "Black tea costs more than soy milk.",
+      "It opens at 7:00 a.m.",
+      "It is closed one day a week.",
+      "It sells breakfast all day."
+     ],
+     "answer": 3,
+     "basis": "菜單寫著「Closed on Wednesdays」，每週三公休，也就是一週休一天。",
+     "wrong": {
+      "1": "紅茶 NT$20 和一般杯豆漿 NT$20 一樣價錢，並沒有比較貴。",
+      "2": "菜單寫 6:00 開門；7:05 是 Jessie 傳訊息的時間。",
+      "4": "營業時間只到 11:00 a.m.，不是整天都賣。"
+     },
+     "point": "closed adj. 不營業的 · cost v. 價值；花費"
+    },
+    {
+     "id": "EL01-R3-25",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Email from Wei-jie】\nHi Mark,\n\nHow was your week? Last weekend, my family and I took a trip to Yilan. We left Taipei by bus early on Saturday morning, and the trip took only one hour. First, we went to a farm and picked strawberries. They were big and sweet, and I ate too many! In the afternoon, it started to rain, so we couldn't ride bikes along the river as we planned. Instead, we visited a museum of old toys. It was more interesting than I thought. At night, we stayed at a small hotel with a hot spring. On Sunday, my dad bought some green onion pancakes for my grandma because she loves them.\n\nMy family is going to Yilan again during the winter vacation. Would you like to come with us?\n\nWei-jie\n\nHow did Wei-jie's family get to Yilan?",
+     "choices": [
+      "By train.",
+      "By bus.",
+      "By MRT.",
+      "By car."
+     ],
+     "answer": 2,
+     "basis": "信中寫「We left Taipei by bus early on Saturday morning」，他們是搭客運（公車）去宜蘭。",
+     "wrong": {
+      "1": "文中沒有提到火車。",
+      "3": "文中沒有提到捷運。",
+      "4": "文中沒有提到開車。"
+     },
+     "point": "trip n. 旅行 · leave v. 離開（過去式 left）"
+    },
+    {
+     "id": "EL01-R3-26",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Email from Wei-jie】\nHi Mark,\n\nHow was your week? Last weekend, my family and I took a trip to Yilan. We left Taipei by bus early on Saturday morning, and the trip took only one hour. First, we went to a farm and picked strawberries. They were big and sweet, and I ate too many! In the afternoon, it started to rain, so we couldn't ride bikes along the river as we planned. Instead, we visited a museum of old toys. It was more interesting than I thought. At night, we stayed at a small hotel with a hot spring. On Sunday, my dad bought some green onion pancakes for my grandma because she loves them.\n\nMy family is going to Yilan again during the winter vacation. Would you like to come with us?\n\nWei-jie\n\nWhy didn't they ride bikes along the river?",
+     "choices": [
+      "The weather was bad.",
+      "There were no bikes to rent.",
+      "The museum was more fun.",
+      "They were too tired."
+     ],
+     "answer": 1,
+     "basis": "信中寫「it started to rain, so we couldn't ride bikes」，因為下雨所以不能騎腳踏車。",
+     "wrong": {
+      "2": "文中沒提到租不到腳踏車。",
+      "3": "他們是因為下雨才改去博物館；「比想像中有趣」是去了之後的感想，不是原因。",
+      "4": "文中沒說他們太累。"
+     },
+     "point": "ride v. 騎 · river n. 河 · instead adv. 改為；作為替代"
+    },
+    {
+     "id": "EL01-R3-27",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Email from Wei-jie】\nHi Mark,\n\nHow was your week? Last weekend, my family and I took a trip to Yilan. We left Taipei by bus early on Saturday morning, and the trip took only one hour. First, we went to a farm and picked strawberries. They were big and sweet, and I ate too many! In the afternoon, it started to rain, so we couldn't ride bikes along the river as we planned. Instead, we visited a museum of old toys. It was more interesting than I thought. At night, we stayed at a small hotel with a hot spring. On Sunday, my dad bought some green onion pancakes for my grandma because she loves them.\n\nMy family is going to Yilan again during the winter vacation. Would you like to come with us?\n\nWei-jie\n\nWhat does Wei-jie want to do at the end of the email?",
+     "choices": [
+      "Thank Mark for a gift.",
+      "Tell Mark about his grandma's hobby.",
+      "Ask Mark about his weekend.",
+      "Invite Mark on a trip."
+     ],
+     "answer": 4,
+     "basis": "信末寫「Would you like to come with us?」，是邀請 Mark 寒假一起去宜蘭玩。",
+     "wrong": {
+      "1": "信中沒有提到 Mark 送禮物。",
+      "2": "信中只說奶奶喜歡蔥油餅，不是介紹奶奶的嗜好，也不在信末。",
+      "3": "信的開頭問的是「How was your week?」，而且不是在信末。"
+     },
+     "point": "invite v. 邀請 · winter vacation n. 寒假 · hot spring n. 溫泉"
+    },
+    {
+     "id": "EL01-R3-28",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Movie Times】\nStar Cinema - Saturday Movie Times\n\nMovie | Show times | Length\nThe Lost Panda | 10:30, 1:00, 3:30 | 1 hr 40 min\nSpace Team 2 | 11:00, 2:00, 7:30 | 2 hr 10 min\nMy Dog Lucky | 12:30, 4:00, 6:30 | 1 hr 30 min\n\nTickets: Adults NT$280 / Students NT$240\nEvery Tuesday: all tickets NT$200\n\n【Chat between Amy and Ben】\nAmy: Do you want to see a movie this Saturday? My brother saw Space Team 2 and said it was great.\nBen: Sure! But I have a piano lesson from 10:00 to 12:00 that morning.\nAmy: No problem. Let's eat lunch together after your lesson and then see Space Team 2.\nBen: OK. But I have to be home by 6:00 for dinner.\nAmy: That's fine. We're both students, so remember to bring your student card. Then our tickets will be cheaper.\n\nWhy can't Ben see Space Team 2 at 11:00?",
+     "choices": [
+      "He has a piano lesson.",
+      "He has to go home early.",
+      "The tickets are too expensive.",
+      "His brother saw it already."
+     ],
+     "answer": 1,
+     "basis": "Ben 說「I have a piano lesson from 10:00 to 12:00 that morning」，11:00 他還在上鋼琴課。",
+     "wrong": {
+      "2": "Ben 要 6 點前回家，與早上 11:00 那場無關。",
+      "3": "對話只說帶學生證票會比較便宜，沒有說票太貴。",
+      "4": "看過這部電影的是 Amy 的 brother，不是 Ben 的。"
+     },
+     "point": "lesson n. 課 · piano n. 鋼琴"
+    },
+    {
+     "id": "EL01-R3-29",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Movie Times】\nStar Cinema - Saturday Movie Times\n\nMovie | Show times | Length\nThe Lost Panda | 10:30, 1:00, 3:30 | 1 hr 40 min\nSpace Team 2 | 11:00, 2:00, 7:30 | 2 hr 10 min\nMy Dog Lucky | 12:30, 4:00, 6:30 | 1 hr 30 min\n\nTickets: Adults NT$280 / Students NT$240\nEvery Tuesday: all tickets NT$200\n\n【Chat between Amy and Ben】\nAmy: Do you want to see a movie this Saturday? My brother saw Space Team 2 and said it was great.\nBen: Sure! But I have a piano lesson from 10:00 to 12:00 that morning.\nAmy: No problem. Let's eat lunch together after your lesson and then see Space Team 2.\nBen: OK. But I have to be home by 6:00 for dinner.\nAmy: That's fine. We're both students, so remember to bring your student card. Then our tickets will be cheaper.\n\nWhat time will their movie end?",
+     "choices": [
+      "1:10",
+      "9:40",
+      "4:10",
+      "3:40"
+     ],
+     "answer": 3,
+     "basis": "他們上完課吃完午餐才看，又必須「home by 6:00」，所以看 Space Team 2 的 2:00 場；片長「2 hr 10 min」，2:00 開始會在 4:10 結束。",
+     "wrong": {
+      "1": "1:10 是 11:00 那場的結束時間，但那時 Ben 還在上鋼琴課。",
+      "2": "9:40 是 7:30 那場的結束時間，但 Ben 必須 6 點前到家。",
+      "4": "3:40 是把片長算成 1 小時 40 分（那是 The Lost Panda 的長度）。"
+     },
+     "point": "end v. 結束 · length n. 長度 · show time n. 放映時間"
+    },
+    {
+     "id": "EL01-R3-30",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Movie Times】\nStar Cinema - Saturday Movie Times\n\nMovie | Show times | Length\nThe Lost Panda | 10:30, 1:00, 3:30 | 1 hr 40 min\nSpace Team 2 | 11:00, 2:00, 7:30 | 2 hr 10 min\nMy Dog Lucky | 12:30, 4:00, 6:30 | 1 hr 30 min\n\nTickets: Adults NT$280 / Students NT$240\nEvery Tuesday: all tickets NT$200\n\n【Chat between Amy and Ben】\nAmy: Do you want to see a movie this Saturday? My brother saw Space Team 2 and said it was great.\nBen: Sure! But I have a piano lesson from 10:00 to 12:00 that morning.\nAmy: No problem. Let's eat lunch together after your lesson and then see Space Team 2.\nBen: OK. But I have to be home by 6:00 for dinner.\nAmy: That's fine. We're both students, so remember to bring your student card. Then our tickets will be cheaper.\n\nHow much will Amy and Ben pay for their two tickets?",
+     "choices": [
+      "NT$560",
+      "NT$400",
+      "NT$480",
+      "NT$520"
+     ],
+     "answer": 3,
+     "basis": "Amy 提醒「bring your student card. Then our tickets will be cheaper」，兩人用學生票「Students NT$240」，240 × 2 = NT$480。",
+     "wrong": {
+      "1": "NT$560 是兩張全票（280 × 2），但他們會出示學生證。",
+      "2": "NT$400 是星期二的票價（200 × 2），但他們是星期六去。",
+      "4": "NT$520 是一張全票加一張學生票，但兩人都用學生票。"
+     },
+     "point": "ticket n. 票 · cheap adj. 便宜的 · student card n. 學生證"
+    },
+    {
+     "id": "EL02-R3-19",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Photo Club Poster】\nPhoto Club - New Members Wanted!\n\nDo you like taking pictures? Come and join us!\n\nWhen: Every Wednesday, 3:40 - 5:00 p.m.\nWhere: Room 205 (Art Building)\nWho can join: Seventh and eighth graders\n\nWhat we do:\n- Learn how to take good pictures with a phone or a camera\n- Take walks around the school and the park next to it\n- Show our best photos at the school art show in May\n\nClub fee: NT$300 for the whole school year\nNo camera? No problem! You can borrow one from the club.\n\nTo join, please sign up with Ms. Chen in the teachers' office by Friday, September 18.\n\nWho can join the Photo Club?",
+     "choices": [
+      "Students in the ninth grade.",
+      "Seventh and eighth graders.",
+      "Only students with their own cameras.",
+      "Teachers and parents."
+     ],
+     "answer": 2,
+     "basis": "海報寫「Who can join: Seventh and eighth graders」，七、八年級學生可以參加。",
+     "wrong": {
+      "1": "海報只寫七、八年級，沒有九年級。",
+      "3": "海報說「No camera? No problem!」，沒有相機也可以參加。",
+      "4": "海報只寫七、八年級學生，沒有提到老師和家長。"
+     },
+     "point": "join v. 參加；加入 · grade n. 年級 · member n. 成員"
+    },
+    {
+     "id": "EL02-R3-20",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Photo Club Poster】\nPhoto Club - New Members Wanted!\n\nDo you like taking pictures? Come and join us!\n\nWhen: Every Wednesday, 3:40 - 5:00 p.m.\nWhere: Room 205 (Art Building)\nWho can join: Seventh and eighth graders\n\nWhat we do:\n- Learn how to take good pictures with a phone or a camera\n- Take walks around the school and the park next to it\n- Show our best photos at the school art show in May\n\nClub fee: NT$300 for the whole school year\nNo camera? No problem! You can borrow one from the club.\n\nTo join, please sign up with Ms. Chen in the teachers' office by Friday, September 18.\n\nWhat will club members do in May?",
+     "choices": [
+      "Show their photos at an art show.",
+      "Take a trip to another city.",
+      "Buy new cameras.",
+      "Visit Ms. Chen's office."
+     ],
+     "answer": 1,
+     "basis": "海報寫「Show our best photos at the school art show in May」，五月要在學校美展展出最好的照片。",
+     "wrong": {
+      "2": "海報只提到在學校和旁邊的公園散步拍照，沒有去別的城市。",
+      "3": "海報說可以向社團借相機，沒有說五月要買相機。",
+      "4": "去 Ms. Chen 的辦公室是為了報名，期限是九月十八日，不是五月。"
+     },
+     "point": "show n./v. 展覽；展示 · art n. 美術"
+    },
+    {
+     "id": "EL02-R3-21",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Photo Club Poster】\nPhoto Club - New Members Wanted!\n\nDo you like taking pictures? Come and join us!\n\nWhen: Every Wednesday, 3:40 - 5:00 p.m.\nWhere: Room 205 (Art Building)\nWho can join: Seventh and eighth graders\n\nWhat we do:\n- Learn how to take good pictures with a phone or a camera\n- Take walks around the school and the park next to it\n- Show our best photos at the school art show in May\n\nClub fee: NT$300 for the whole school year\nNo camera? No problem! You can borrow one from the club.\n\nTo join, please sign up with Ms. Chen in the teachers' office by Friday, September 18.\n\nAndy is a seventh grader, and he wants to join the club. What should he do?",
+     "choices": [
+      "Buy a camera before the first meeting.",
+      "Sign up with Ms. Chen by September 18.",
+      "Pay NT$300 every month.",
+      "Go to Room 205 on Friday."
+     ],
+     "answer": 2,
+     "basis": "海報最後寫「sign up with Ms. Chen in the teachers' office by Friday, September 18」，要在九月十八日前找陳老師報名。",
+     "wrong": {
+      "1": "海報說「You can borrow one from the club」，不必自己買相機。",
+      "3": "社費是「NT$300 for the whole school year（一整個學年）」，不是每月 300 元。",
+      "4": "Room 205 是星期三社課的地點；星期五是報名截止日，報名地點在教師辦公室。"
+     },
+     "point": "sign up phr. 報名 · fee n. 費用 · borrow v. 借（入）"
+    },
+    {
+     "id": "EL02-R3-22",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Taipei Weather This Weekend】\nTaipei Weather Report\n\nDay | Weather | Temperature | Chance of rain\nFriday, December 4 | Cloudy | 18-23°C | 30%\nSaturday, December 5 | Rainy | 15-19°C | 90%\nSunday, December 6 | Sunny | 17-24°C | 10%\n\n【Chat between Mia and Jason】\nMia (Thu 8:10 p.m.): Do you want to ride bikes at Riverside Park this weekend?\nJason (8:12): Sure! I'm free all day on Saturday. On Sunday, I have a guitar lesson in the morning, but it ends at 11:30.\nMia (8:13): Did you see the weather report? There's a 90% chance of rain on Saturday.\nJason (8:14): Oh no. Then let's go after my lesson.\nMia (8:15): OK! Let's meet at the park gate at 1:30. I'll bring some sandwiches.\nJason (8:16): Great. I'll bring water for us. See you then!\n\nWhy don't Mia and Jason go riding on Saturday?",
+     "choices": [
+      "Jason has a guitar lesson.",
+      "Mia has to visit her grandma.",
+      "It will probably rain.",
+      "The park is closed on Saturday."
+     ],
+     "answer": 3,
+     "basis": "Mia 說「There's a 90% chance of rain on Saturday」，天氣表也寫星期六 Rainy、降雨機率 90%，所以很可能下雨。",
+     "wrong": {
+      "1": "Jason 的吉他課在星期日早上，不是星期六；他說星期六整天有空。",
+      "2": "文中沒有提到 Mia 要去看奶奶。",
+      "4": "文中沒有提到公園星期六不開。"
+     },
+     "point": "chance n. 可能性；機率 · probably adv. 很可能 · weather report n. 氣象報告"
+    },
+    {
+     "id": "EL02-R3-23",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Taipei Weather This Weekend】\nTaipei Weather Report\n\nDay | Weather | Temperature | Chance of rain\nFriday, December 4 | Cloudy | 18-23°C | 30%\nSaturday, December 5 | Rainy | 15-19°C | 90%\nSunday, December 6 | Sunny | 17-24°C | 10%\n\n【Chat between Mia and Jason】\nMia (Thu 8:10 p.m.): Do you want to ride bikes at Riverside Park this weekend?\nJason (8:12): Sure! I'm free all day on Saturday. On Sunday, I have a guitar lesson in the morning, but it ends at 11:30.\nMia (8:13): Did you see the weather report? There's a 90% chance of rain on Saturday.\nJason (8:14): Oh no. Then let's go after my lesson.\nMia (8:15): OK! Let's meet at the park gate at 1:30. I'll bring some sandwiches.\nJason (8:16): Great. I'll bring water for us. See you then!\n\nWhen will they ride bikes?",
+     "choices": [
+      "On Friday afternoon.",
+      "On Saturday afternoon.",
+      "On Sunday morning.",
+      "On Sunday afternoon."
+     ],
+     "answer": 4,
+     "basis": "Jason 星期日的吉他課 11:30 結束，他說「let's go after my lesson」，兩人約「1:30」在公園門口見面，所以是星期日下午。",
+     "wrong": {
+      "1": "Mia 問的是「this weekend（這個週末）」，最後約的是星期日課後，不是星期五。",
+      "2": "星期六降雨機率 90%，所以他們不在星期六去。",
+      "3": "星期日早上 Jason 要上吉他課，課後才去，見面時間是 1:30。"
+     },
+     "point": "ride v. 騎 · lesson n. 課 · gate n. 大門"
+    },
+    {
+     "id": "EL02-R3-24",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Taipei Weather This Weekend】\nTaipei Weather Report\n\nDay | Weather | Temperature | Chance of rain\nFriday, December 4 | Cloudy | 18-23°C | 30%\nSaturday, December 5 | Rainy | 15-19°C | 90%\nSunday, December 6 | Sunny | 17-24°C | 10%\n\n【Chat between Mia and Jason】\nMia (Thu 8:10 p.m.): Do you want to ride bikes at Riverside Park this weekend?\nJason (8:12): Sure! I'm free all day on Saturday. On Sunday, I have a guitar lesson in the morning, but it ends at 11:30.\nMia (8:13): Did you see the weather report? There's a 90% chance of rain on Saturday.\nJason (8:14): Oh no. Then let's go after my lesson.\nMia (8:15): OK! Let's meet at the park gate at 1:30. I'll bring some sandwiches.\nJason (8:16): Great. I'll bring water for us. See you then!\n\nWhat will the highest temperature be on the day of their bike ride?",
+     "choices": [
+      "23°C",
+      "24°C",
+      "17°C",
+      "19°C"
+     ],
+     "answer": 2,
+     "basis": "他們星期日（December 6）去騎車，天氣表寫星期日「17-24°C」，最高溫是 24°C。",
+     "wrong": {
+      "1": "23°C 是星期五的最高溫。",
+      "3": "17°C 是星期日的最低溫，不是最高溫。",
+      "4": "19°C 是星期六的最高溫。"
+     },
+     "point": "temperature n. 溫度 · highest adj. 最高的"
+    },
+    {
+     "id": "EL02-R3-25",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Friday Game Night】\nIn my family, Friday night is game night. After dinner, my parents, my older brother, and I sit around the table and play board games. Before we start, we put our phones in a box in the living room, and nobody can touch them until ten o'clock. My dad made this rule two years ago because we always looked at our phones at dinner and didn't talk much. At first, my brother didn't like game night at all. He said board games were for little kids. But now he is the first one at the table every Friday! Our favorite game is about building train lines across Europe. My mom usually wins because she plans everything carefully. Last week, I won for the first time, and everyone clapped for me. Game night is the best part of my week.\n\nWhy did the writer's dad make the phone rule?",
+     "choices": [
+      "The children played phone games too late at night.",
+      "The family always looked at their phones at dinner.",
+      "Mom asked him to make it.",
+      "The phones were too expensive."
+     ],
+     "answer": 2,
+     "basis": "文中寫爸爸訂規則是「because we always looked at our phones at dinner and didn't talk much」，因為家人吃飯時都在看手機。",
+     "wrong": {
+      "1": "文中沒有提到孩子玩手機遊戲玩到很晚。",
+      "3": "規則是爸爸訂的，文中沒有說是媽媽要求的。",
+      "4": "文中沒有提到手機的價錢。"
+     },
+     "point": "rule n. 規則 · touch v. 碰觸 · board game n. 桌上遊戲"
+    },
+    {
+     "id": "EL02-R3-26",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Friday Game Night】\nIn my family, Friday night is game night. After dinner, my parents, my older brother, and I sit around the table and play board games. Before we start, we put our phones in a box in the living room, and nobody can touch them until ten o'clock. My dad made this rule two years ago because we always looked at our phones at dinner and didn't talk much. At first, my brother didn't like game night at all. He said board games were for little kids. But now he is the first one at the table every Friday! Our favorite game is about building train lines across Europe. My mom usually wins because she plans everything carefully. Last week, I won for the first time, and everyone clapped for me. Game night is the best part of my week.\n\nWhat can we learn about the writer's brother?",
+     "choices": [
+      "He still thinks board games are for little kids.",
+      "He usually wins the games.",
+      "He doesn't play on Fridays anymore.",
+      "He likes game night now."
+     ],
+     "answer": 4,
+     "basis": "哥哥一開始不喜歡，但「now he is the first one at the table every Friday」，現在每週五都最早坐到桌邊，可見他現在喜歡遊戲之夜。",
+     "wrong": {
+      "1": "說桌遊是給小孩玩的是哥哥「一開始」的想法，現在已經改變了。",
+      "2": "文中說通常贏的是媽媽（My mom usually wins），不是哥哥。",
+      "3": "哥哥現在每週五都是第一個到桌邊的人，仍然有參加。"
+     },
+     "point": "at first phr. 起初 · anymore adv. （否定）不再"
+    },
+    {
+     "id": "EL02-R3-27",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Friday Game Night】\nIn my family, Friday night is game night. After dinner, my parents, my older brother, and I sit around the table and play board games. Before we start, we put our phones in a box in the living room, and nobody can touch them until ten o'clock. My dad made this rule two years ago because we always looked at our phones at dinner and didn't talk much. At first, my brother didn't like game night at all. He said board games were for little kids. But now he is the first one at the table every Friday! Our favorite game is about building train lines across Europe. My mom usually wins because she plans everything carefully. Last week, I won for the first time, and everyone clapped for me. Game night is the best part of my week.\n\nWhat happened last week?",
+     "choices": [
+      "The family bought a new train game.",
+      "The brother broke the phone rule.",
+      "Mom won the game again.",
+      "The writer won a game for the first time."
+     ],
+     "answer": 4,
+     "basis": "文中寫「Last week, I won for the first time, and everyone clapped for me」，上週作者第一次贏。",
+     "wrong": {
+      "1": "文中只說最喜歡的遊戲是蓋火車路線，沒有說上週買了新遊戲。",
+      "2": "文中沒有提到哥哥破壞手機規則。",
+      "3": "媽媽是「usually（通常）」會贏，但上週贏的是作者。"
+     },
+     "point": "win (won) v. 贏 · clap v. 拍手 · carefully adv. 仔細地"
+    },
+    {
+     "id": "EL02-R3-28",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Happy Tails Pet Hotel Prices】\nHappy Tails Pet Hotel\nOpen every day, 8:00 a.m. - 8:00 p.m.\n\nPet | Price for one night\nSmall dog (under 10 kg) | NT$500\nBig dog (10 kg or more) | NT$700\nCat | NT$400\nRabbit or bird | NT$250\n\nDog bath: NT$300 for each dog\nWe have quiet rooms for shy pets at no extra cost.\n\n【Email from Mrs. Huang】\nHello,\n\nMy family is going to Kaohsiung to visit my parents from Friday, December 18 to Sunday, December 20. Could you take care of our two pets? Coco is a dog, and she weighs 6 kg. Snow is a white cat. We will bring them to your hotel on Friday morning and pick them up on Sunday at about 6:00 p.m., so they will stay with you for two nights.\n\nCould you also give Coco a bath on Sunday before we come? Snow doesn't need a bath. Also, Snow is afraid of other animals, so could she stay in a quiet room?\n\nThank you,\nHuang Mei-ling\n\nWhy did Mrs. Huang write the email?",
+     "choices": [
+      "To say she is unhappy with the hotel.",
+      "To ask for a job at the hotel.",
+      "To ask the hotel to look after her pets.",
+      "To ask how much a dog bath costs."
+     ],
+     "answer": 3,
+     "basis": "信中問「Could you take care of our two pets?」，並說明送來和接回的時間，目的是請寵物旅館照顧她的寵物。",
+     "wrong": {
+      "1": "信中沒有抱怨旅館。",
+      "2": "信中沒有提到要找工作。",
+      "4": "她請旅館幫 Coco 洗澡，但沒有詢問洗澡的價錢。"
+     },
+     "point": "take care of phr. 照顧 · look after phr. 照顧 · pet n. 寵物"
+    },
+    {
+     "id": "EL02-R3-29",
+     "unit_id": "u3",
+     "difficulty": 3,
+     "stem": "【Happy Tails Pet Hotel Prices】\nHappy Tails Pet Hotel\nOpen every day, 8:00 a.m. - 8:00 p.m.\n\nPet | Price for one night\nSmall dog (under 10 kg) | NT$500\nBig dog (10 kg or more) | NT$700\nCat | NT$400\nRabbit or bird | NT$250\n\nDog bath: NT$300 for each dog\nWe have quiet rooms for shy pets at no extra cost.\n\n【Email from Mrs. Huang】\nHello,\n\nMy family is going to Kaohsiung to visit my parents from Friday, December 18 to Sunday, December 20. Could you take care of our two pets? Coco is a dog, and she weighs 6 kg. Snow is a white cat. We will bring them to your hotel on Friday morning and pick them up on Sunday at about 6:00 p.m., so they will stay with you for two nights.\n\nCould you also give Coco a bath on Sunday before we come? Snow doesn't need a bath. Also, Snow is afraid of other animals, so could she stay in a quiet room?\n\nThank you,\nHuang Mei-ling\n\nHow much will Mrs. Huang pay the hotel in total?",
+     "choices": [
+      "NT$2,400",
+      "NT$2,100",
+      "NT$2,500",
+      "NT$1,800"
+     ],
+     "answer": 2,
+     "basis": "Coco「weighs 6 kg」屬於 small dog（under 10 kg），一晚 NT$500；Snow 是貓，一晚 NT$400；住「two nights」：(500 + 400) × 2 = 1,800，再加 Coco 洗澡 NT$300（Snow doesn't need a bath），共 NT$2,100；安靜房間不另收費（at no extra cost）。",
+     "wrong": {
+      "1": "NT$2,400 是兩隻都算洗澡費；但信中說「Snow doesn't need a bath」，而且洗澡只限狗。",
+      "3": "NT$2,500 是把 Coco 算成大型犬（NT$700）；但 Coco 只有 6 公斤，屬於小型犬。",
+      "4": "NT$1,800 只算了兩隻寵物兩晚的住宿，漏掉 Coco 洗澡的 NT$300。"
+     },
+     "point": "weigh v. 重（若干） · in total phr. 總共 · extra adj. 額外的"
+    },
+    {
+     "id": "EL02-R3-30",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Happy Tails Pet Hotel Prices】\nHappy Tails Pet Hotel\nOpen every day, 8:00 a.m. - 8:00 p.m.\n\nPet | Price for one night\nSmall dog (under 10 kg) | NT$500\nBig dog (10 kg or more) | NT$700\nCat | NT$400\nRabbit or bird | NT$250\n\nDog bath: NT$300 for each dog\nWe have quiet rooms for shy pets at no extra cost.\n\n【Email from Mrs. Huang】\nHello,\n\nMy family is going to Kaohsiung to visit my parents from Friday, December 18 to Sunday, December 20. Could you take care of our two pets? Coco is a dog, and she weighs 6 kg. Snow is a white cat. We will bring them to your hotel on Friday morning and pick them up on Sunday at about 6:00 p.m., so they will stay with you for two nights.\n\nCould you also give Coco a bath on Sunday before we come? Snow doesn't need a bath. Also, Snow is afraid of other animals, so could she stay in a quiet room?\n\nThank you,\nHuang Mei-ling\n\nWhy does Mrs. Huang ask for a quiet room for Snow?",
+     "choices": [
+      "Snow sleeps all day.",
+      "Snow is sick.",
+      "Snow is afraid of other animals.",
+      "Snow is very old."
+     ],
+     "answer": 3,
+     "basis": "信中寫「Snow is afraid of other animals, so could she stay in a quiet room?」，因為 Snow 怕其他動物。",
+     "wrong": {
+      "1": "信中沒有提到 Snow 整天睡覺。",
+      "2": "信中沒有說 Snow 生病。",
+      "4": "信中沒有提到 Snow 的年紀。"
+     },
+     "point": "afraid adj. 害怕的 · quiet adj. 安靜的 · shy adj. 害羞的"
+    },
+    {
+     "id": "EL03-R3-19",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Library Notice】\nRose Street Library - Notice\n\nFrom Tuesday, December 1 to Sunday, December 13, 2026, the second floor of the library will be closed. Workers will put in new lights and new tables there.\n\nDuring this time:\n- The children's books on the second floor will move to Room 105 on the first floor.\n- The study room on the second floor will be closed. You can use the study room at Park Road Library. It is a ten-minute walk from here.\n- You can still borrow and return books at the front desk on the first floor.\n\nOpening hours: Tuesday to Sunday, 9:00 a.m. - 9:00 p.m. (closed on Mondays)\n\nQuestions? Please call 04-2233-5566.\n\nWhy will the second floor of the library be closed?",
+     "choices": [
+      "A typhoon is coming.",
+      "There will be a book sale.",
+      "It will get new lights and tables.",
+      "There will be a children's party."
+     ],
+     "answer": 3,
+     "basis": "公告寫「Workers will put in new lights and new tables there」，二樓關閉是因為要裝新的燈和桌子。",
+     "wrong": {
+      "1": "公告沒有提到颱風。",
+      "2": "公告沒有提到賣書活動。",
+      "4": "公告只說兒童書要搬到 105 室，沒有提到兒童派對。"
+     },
+     "point": "floor n. 樓層 · worker n. 工人 · light n. 燈"
+    },
+    {
+     "id": "EL03-R3-20",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Library Notice】\nRose Street Library - Notice\n\nFrom Tuesday, December 1 to Sunday, December 13, 2026, the second floor of the library will be closed. Workers will put in new lights and new tables there.\n\nDuring this time:\n- The children's books on the second floor will move to Room 105 on the first floor.\n- The study room on the second floor will be closed. You can use the study room at Park Road Library. It is a ten-minute walk from here.\n- You can still borrow and return books at the front desk on the first floor.\n\nOpening hours: Tuesday to Sunday, 9:00 a.m. - 9:00 p.m. (closed on Mondays)\n\nQuestions? Please call 04-2233-5566.\n\nWhere can children find their books from December 1 to December 13?",
+     "choices": [
+      "In Room 105",
+      "At Park Road Library",
+      "In the study room",
+      "On the second floor"
+     ],
+     "answer": 1,
+     "basis": "公告寫「The children's books on the second floor will move to Room 105 on the first floor」，兒童書會搬到一樓 105 室。",
+     "wrong": {
+      "2": "Park Road Library 是讓人去使用自習室的地方，不是放兒童書的地方。",
+      "3": "自習室在這段期間關閉，而且公告沒說兒童書放在那裡。",
+      "4": "二樓在這段期間關閉，兒童書已經從二樓搬走。"
+     },
+     "point": "move v. 搬移 · children n. 兒童（child 的複數）"
+    },
+    {
+     "id": "EL03-R3-21",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Library Notice】\nRose Street Library - Notice\n\nFrom Tuesday, December 1 to Sunday, December 13, 2026, the second floor of the library will be closed. Workers will put in new lights and new tables there.\n\nDuring this time:\n- The children's books on the second floor will move to Room 105 on the first floor.\n- The study room on the second floor will be closed. You can use the study room at Park Road Library. It is a ten-minute walk from here.\n- You can still borrow and return books at the front desk on the first floor.\n\nOpening hours: Tuesday to Sunday, 9:00 a.m. - 9:00 p.m. (closed on Mondays)\n\nQuestions? Please call 04-2233-5566.\n\nWhat is true about the notice?",
+     "choices": [
+      "The study room is still open on weekends.",
+      "Rose Street Library is open every day.",
+      "People cannot return books in early December.",
+      "Park Road Library is not far from Rose Street Library."
+     ],
+     "answer": 4,
+     "basis": "公告說 Park Road Library「is a ten-minute walk from here」走路只要十分鐘，表示離 Rose Street Library 不遠。",
+     "wrong": {
+      "1": "公告寫二樓自習室在這段期間關閉，沒有說週末會開放。",
+      "2": "公告寫「closed on Mondays」，星期一不開放。",
+      "3": "公告寫「You can still borrow and return books」，這段期間仍然可以還書。"
+     },
+     "point": "borrow v. 借入 · return v. 歸還 · front desk n. 櫃檯"
+    },
+    {
+     "id": "EL03-R3-22",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Bus 18 Weekend Times】\nBus 18 - Saturday and Sunday Times\n\nLeaves Sunshine Station | City Museum | Arrives at Green Lake Park\n8:40 a.m. | 9:00 a.m. | 9:25 a.m.\n9:40 a.m. | 10:00 a.m. | 10:25 a.m.\n10:40 a.m. | 11:00 a.m. | 11:25 a.m.\n11:40 a.m. | 12:00 p.m. | 12:25 p.m.\n\nOne ride (any stop): NT$15 with a bus card / NT$20 with cash\n\n【Chat between Kevin and Lily】\nKevin: Do you want to go to Green Lake Park this Saturday? We can take Bus 18 from Sunshine Station.\nLily: Sure! But I have a piano lesson until 9:30 that morning. It takes me fifteen minutes to walk from my piano teacher's house to the station.\nKevin: OK. Then let's take the first bus after you get to the station. I'll wait for you there.\nLily: Great. I don't have a bus card, so I'll pay with cash.\nKevin: No problem. I'll use my card. Let's ride boats on the lake when we get there!\n\nWhich bus will Kevin and Lily take from Sunshine Station?",
+     "choices": [
+      "The 8:40 bus",
+      "The 10:40 bus",
+      "The 9:40 bus",
+      "The 11:40 bus"
+     ],
+     "answer": 2,
+     "basis": "Lily 說鋼琴課上到「until 9:30」，再走「fifteen minutes」到車站，9:45 才到；他們要搭「the first bus after you get to the station」，時刻表上 9:45 之後的第一班是 10:40。",
+     "wrong": {
+      "1": "8:40 時 Lily 還在上鋼琴課。",
+      "3": "9:40 的車開走時 Lily 還沒到車站（她 9:45 才到）。",
+      "4": "11:40 不是 Lily 到站後的第一班車，前面還有 10:40 那一班。"
+     },
+     "point": "leave v. 離開；出發 · station n. 車站 · lesson n. 課程"
+    },
+    {
+     "id": "EL03-R3-23",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Bus 18 Weekend Times】\nBus 18 - Saturday and Sunday Times\n\nLeaves Sunshine Station | City Museum | Arrives at Green Lake Park\n8:40 a.m. | 9:00 a.m. | 9:25 a.m.\n9:40 a.m. | 10:00 a.m. | 10:25 a.m.\n10:40 a.m. | 11:00 a.m. | 11:25 a.m.\n11:40 a.m. | 12:00 p.m. | 12:25 p.m.\n\nOne ride (any stop): NT$15 with a bus card / NT$20 with cash\n\n【Chat between Kevin and Lily】\nKevin: Do you want to go to Green Lake Park this Saturday? We can take Bus 18 from Sunshine Station.\nLily: Sure! But I have a piano lesson until 9:30 that morning. It takes me fifteen minutes to walk from my piano teacher's house to the station.\nKevin: OK. Then let's take the first bus after you get to the station. I'll wait for you there.\nLily: Great. I don't have a bus card, so I'll pay with cash.\nKevin: No problem. I'll use my card. Let's ride boats on the lake when we get there!\n\nHow much will Kevin and Lily pay together for their bus ride from Sunshine Station to Green Lake Park?",
+     "choices": [
+      "NT$40",
+      "NT$30",
+      "NT$35",
+      "NT$15"
+     ],
+     "answer": 3,
+     "basis": "Kevin 說「I'll use my card」，刷卡「NT$15 with a bus card」；Lily 說「I'll pay with cash」，付現「NT$20 with cash」。15 + 20 = NT$35。",
+     "wrong": {
+      "1": "NT$40 是兩人都付現（20 × 2），但 Kevin 會刷卡。",
+      "2": "NT$30 是兩人都刷卡（15 × 2），但 Lily 沒有公車卡。",
+      "4": "NT$15 只是 Kevin 一個人刷卡的車資。"
+     },
+     "point": "ride n. 搭乘（一趟） · cash n. 現金 · together adv. 一共；一起"
+    },
+    {
+     "id": "EL03-R3-24",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Bus 18 Weekend Times】\nBus 18 - Saturday and Sunday Times\n\nLeaves Sunshine Station | City Museum | Arrives at Green Lake Park\n8:40 a.m. | 9:00 a.m. | 9:25 a.m.\n9:40 a.m. | 10:00 a.m. | 10:25 a.m.\n10:40 a.m. | 11:00 a.m. | 11:25 a.m.\n11:40 a.m. | 12:00 p.m. | 12:25 p.m.\n\nOne ride (any stop): NT$15 with a bus card / NT$20 with cash\n\n【Chat between Kevin and Lily】\nKevin: Do you want to go to Green Lake Park this Saturday? We can take Bus 18 from Sunshine Station.\nLily: Sure! But I have a piano lesson until 9:30 that morning. It takes me fifteen minutes to walk from my piano teacher's house to the station.\nKevin: OK. Then let's take the first bus after you get to the station. I'll wait for you there.\nLily: Great. I don't have a bus card, so I'll pay with cash.\nKevin: No problem. I'll use my card. Let's ride boats on the lake when we get there!\n\nWhat time will Kevin and Lily arrive at Green Lake Park?",
+     "choices": [
+      "11:25 a.m.",
+      "10:25 a.m.",
+      "10:40 a.m.",
+      "11:00 a.m."
+     ],
+     "answer": 1,
+     "basis": "他們搭 10:40 從 Sunshine Station 出發的車，時刻表同一列「Arrives at Green Lake Park」是 11:25 a.m.。",
+     "wrong": {
+      "2": "10:25 是 9:40 那班車到公園的時間，但他們搭不上那班。",
+      "3": "10:40 是他們從車站出發的時間，不是到達公園的時間。",
+      "4": "11:00 是 10:40 那班車到 City Museum 的時間，不是到公園。"
+     },
+     "point": "arrive v. 到達 · lake n. 湖"
+    },
+    {
+     "id": "EL03-R3-25",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Our First Used Book Sale】\nLast Friday, November 13, Ming-de Junior High School had its first used book sale. Students brought old books from home, and the school sold them for NT$10 to NT$50 each. Members of the art club made posters for the sale, and students from Class 8-2 helped sell the books in the school hall. The sale started at 12:30 p.m. and ended at 4:00 p.m. More than 600 books were sold, and the school made NT$15,000. All of the money will be used to buy new storybooks for a small elementary school in the mountains of Hualien.\n\n\"I got three comic books for only NT$60,\" said Wang Pei-yu, a seventh grader. \"That's much cheaper than at the bookstore.\"\n\nThe principal said the school will have another sale next spring. Students can bring their old books to the school library from March 1.\n\nWhat is the article mainly about?",
+     "choices": [
+      "A school event for selling old books",
+      "A new bookstore near the school",
+      "The art club's new posters",
+      "A school trip to Hualien"
+     ],
+     "answer": 1,
+     "basis": "第一句「Ming-de Junior High School had its first used book sale」，全文都在介紹學校的二手書義賣活動。",
+     "wrong": {
+      "2": "書店只出現在 Wang Pei-yu 比較價錢的話裡，文章沒有介紹新書店。",
+      "3": "美術社做海報只是活動中的一個細節，不是文章主旨。",
+      "4": "花蓮是義賣所得要幫助的學校所在地，文章沒有提到去花蓮旅行。"
+     },
+     "point": "used adj. 二手的；用過的 · sale n. 拍賣；販售 · poster n. 海報"
+    },
+    {
+     "id": "EL03-R3-26",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Our First Used Book Sale】\nLast Friday, November 13, Ming-de Junior High School had its first used book sale. Students brought old books from home, and the school sold them for NT$10 to NT$50 each. Members of the art club made posters for the sale, and students from Class 8-2 helped sell the books in the school hall. The sale started at 12:30 p.m. and ended at 4:00 p.m. More than 600 books were sold, and the school made NT$15,000. All of the money will be used to buy new storybooks for a small elementary school in the mountains of Hualien.\n\n\"I got three comic books for only NT$60,\" said Wang Pei-yu, a seventh grader. \"That's much cheaper than at the bookstore.\"\n\nThe principal said the school will have another sale next spring. Students can bring their old books to the school library from March 1.\n\nWhat will the school do with the money from the sale?",
+     "choices": [
+      "Buy new books for its own library",
+      "Build a new school hall",
+      "Give it to the art club",
+      "Buy storybooks for a school in Hualien"
+     ],
+     "answer": 4,
+     "basis": "文中寫「All of the money will be used to buy new storybooks for a small elementary school in the mountains of Hualien」，錢會用來替花蓮山區的小學買故事書。",
+     "wrong": {
+      "1": "書是買給花蓮的小學，不是買給明德國中自己的圖書館；圖書館只是收二手書的地點。",
+      "2": "學校禮堂只是義賣的地點，文章沒說要蓋新禮堂。",
+      "3": "美術社只負責做海報，文章沒說錢要給美術社。"
+     },
+     "point": "storybook n. 故事書 · mountain n. 山 · elementary school n. 小學"
+    },
+    {
+     "id": "EL03-R3-27",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Our First Used Book Sale】\nLast Friday, November 13, Ming-de Junior High School had its first used book sale. Students brought old books from home, and the school sold them for NT$10 to NT$50 each. Members of the art club made posters for the sale, and students from Class 8-2 helped sell the books in the school hall. The sale started at 12:30 p.m. and ended at 4:00 p.m. More than 600 books were sold, and the school made NT$15,000. All of the money will be used to buy new storybooks for a small elementary school in the mountains of Hualien.\n\n\"I got three comic books for only NT$60,\" said Wang Pei-yu, a seventh grader. \"That's much cheaper than at the bookstore.\"\n\nThe principal said the school will have another sale next spring. Students can bring their old books to the school library from March 1.\n\nWhat do we know about Wang Pei-yu?",
+     "choices": [
+      "She paid NT$60 for three books.",
+      "She made posters for the sale.",
+      "She sold more than 600 books.",
+      "She is in Class 8-2."
+     ],
+     "answer": 1,
+     "basis": "Wang Pei-yu 說「I got three comic books for only NT$60」，她花 NT$60 買了三本漫畫。",
+     "wrong": {
+      "2": "做海報的是美術社的社員，文章沒說她做了海報。",
+      "3": "600 多本是整場義賣賣出的總數，不是她一個人賣的。",
+      "4": "她是「a seventh grader」七年級生，Class 8-2 是八年級的班級。"
+     },
+     "point": "comic book n. 漫畫書 · seventh grader n. 七年級生 · cheap adj. 便宜的"
+    },
+    {
+     "id": "EL03-R3-28",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Happy Mart Weekend Sale】\nHappy Mart - Weekend Sale\nSaturday, November 21 - Sunday, November 22\n\nItem | Price | Weekend sale\nMilk (1 bottle) | NT$90 | Buy 2, get 1 free\nEggs (1 box of 10) | NT$70 | -\nApples (1 bag) | NT$120 | NT$100 per bag\nBread (1 bag) | NT$45 | 2 bags for NT$80\n\nOpen every day, 8:00 a.m. - 10:00 p.m.\n\n【Message from Mom】\nMom (Saturday, Nov. 21, 1:15 p.m.): Jason, can you go to Happy Mart for me this afternoon? Please buy three bottles of milk, one bag of apples, and two bags of bread. Don't buy any eggs. Grandma gave us a big box of them yesterday. I left NT$500 on the kitchen table. You can keep the change and buy a snack for yourself. Please be home before dinner.\nJason (1:20 p.m.): OK, Mom! I'll go after I finish my homework. Can I buy some chocolate with the change?\nMom (1:22 p.m.): Sure, but only one bar!\n\nWhy doesn't Jason need to buy eggs?",
+     "choices": [
+      "His grandma gave the family some eggs.",
+      "Happy Mart doesn't sell eggs.",
+      "Eggs are too expensive at Happy Mart.",
+      "His mom doesn't like eggs."
+     ],
+     "answer": 1,
+     "basis": "媽媽說「Don't buy any eggs. Grandma gave us a big box of them yesterday」，奶奶昨天給了一大盒蛋。",
+     "wrong": {
+      "2": "傳單上有「Eggs (1 box of 10) | NT$70」，Happy Mart 有賣蛋。",
+      "3": "媽媽沒有說蛋太貴，不買的理由是家裡已經有蛋。",
+      "4": "媽媽沒有說她不喜歡吃蛋。"
+     },
+     "point": "egg n. 蛋 · box n. 盒子"
+    },
+    {
+     "id": "EL03-R3-29",
+     "unit_id": "u3",
+     "difficulty": 3,
+     "stem": "【Happy Mart Weekend Sale】\nHappy Mart - Weekend Sale\nSaturday, November 21 - Sunday, November 22\n\nItem | Price | Weekend sale\nMilk (1 bottle) | NT$90 | Buy 2, get 1 free\nEggs (1 box of 10) | NT$70 | -\nApples (1 bag) | NT$120 | NT$100 per bag\nBread (1 bag) | NT$45 | 2 bags for NT$80\n\nOpen every day, 8:00 a.m. - 10:00 p.m.\n\n【Message from Mom】\nMom (Saturday, Nov. 21, 1:15 p.m.): Jason, can you go to Happy Mart for me this afternoon? Please buy three bottles of milk, one bag of apples, and two bags of bread. Don't buy any eggs. Grandma gave us a big box of them yesterday. I left NT$500 on the kitchen table. You can keep the change and buy a snack for yourself. Please be home before dinner.\nJason (1:20 p.m.): OK, Mom! I'll go after I finish my homework. Can I buy some chocolate with the change?\nMom (1:22 p.m.): Sure, but only one bar!\n\nJason buys everything on Mom's list at Happy Mart on Saturday afternoon. How much does he pay?",
+     "choices": [
+      "NT$450",
+      "NT$480",
+      "NT$380",
+      "NT$360"
+     ],
+     "answer": 4,
+     "basis": "星期六在特價期間內。牛奶「Buy 2, get 1 free」，三瓶只付兩瓶 90 × 2 = 180；蘋果特價「NT$100 per bag」= 100；麵包「2 bags for NT$80」= 80。180 + 100 + 80 = NT$360。",
+     "wrong": {
+      "1": "NT$450 是牛奶三瓶都付錢（270），沒有用「買二送一」。",
+      "2": "NT$480 是完全沒用特價的金額（270 + 120 + 90）。",
+      "3": "NT$380 是蘋果用原價 NT$120 計算，但週末蘋果特價 NT$100。"
+     },
+     "point": "bottle n. 瓶 · free adj. 免費的 · price n. 價格"
+    },
+    {
+     "id": "EL03-R3-30",
+     "unit_id": "u3",
+     "difficulty": 3,
+     "stem": "【Happy Mart Weekend Sale】\nHappy Mart - Weekend Sale\nSaturday, November 21 - Sunday, November 22\n\nItem | Price | Weekend sale\nMilk (1 bottle) | NT$90 | Buy 2, get 1 free\nEggs (1 box of 10) | NT$70 | -\nApples (1 bag) | NT$120 | NT$100 per bag\nBread (1 bag) | NT$45 | 2 bags for NT$80\n\nOpen every day, 8:00 a.m. - 10:00 p.m.\n\n【Message from Mom】\nMom (Saturday, Nov. 21, 1:15 p.m.): Jason, can you go to Happy Mart for me this afternoon? Please buy three bottles of milk, one bag of apples, and two bags of bread. Don't buy any eggs. Grandma gave us a big box of them yesterday. I left NT$500 on the kitchen table. You can keep the change and buy a snack for yourself. Please be home before dinner.\nJason (1:20 p.m.): OK, Mom! I'll go after I finish my homework. Can I buy some chocolate with the change?\nMom (1:22 p.m.): Sure, but only one bar!\n\nJason takes the NT$500 from the kitchen table and buys everything on Mom's list. How much money will he have left for a snack?",
+     "choices": [
+      "NT$20",
+      "NT$120",
+      "NT$50",
+      "NT$140"
+     ],
+     "answer": 4,
+     "basis": "媽媽留了「NT$500」，清單上的東西共 NT$360，500 − 360 = NT$140；媽媽說「You can keep the change and buy a snack」，找的錢都可以買零食。",
+     "wrong": {
+      "1": "NT$20 是用沒有特價的總額 NT$480 計算（500 − 480），但星期六有特價。",
+      "2": "NT$120 是用 NT$380 計算（500 − 380），蘋果沒有用特價。",
+      "3": "NT$50 是用 NT$450 計算（500 − 450），漏了牛奶買二送一。"
+     },
+     "point": "change n. 找零；零錢 · snack n. 零食 · list n. 清單"
+    },
+    {
+     "id": "EL04-R3-19",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Fun Run Notice】\nRiverside Fun Run\n\nDate: Sunday, December 13, 2026\nStart time: 7:30 a.m. (Please arrive by 7:00 a.m.)\nPlace: Riverside Park, Gate 2\n\nChoose your race:\n- 3 km: for children 6-12 years old and their parents\n- 5 km: for everyone 13 years old and older\n- 10 km: for adults 18 years old and older\n\nPrice: NT$300 for each runner. Children under 6 cannot run.\nEvery runner gets a T-shirt and a bottle of water.\nSign up online before November 30. The money from the run will help buy books for the children's hospital in our city.\nIf it rains, the run will move to Sunday, December 20.\n\nWhat is the notice mainly about?",
+     "choices": [
+      "A swimming race in a river",
+      "A new hospital for children",
+      "A running event in a park",
+      "A sale on sports T-shirts"
+     ],
+     "answer": 3,
+     "basis": "標題「Riverside Fun Run」和內容「Choose your race」、「Place: Riverside Park」都說明這是在公園舉辦的路跑活動。",
+     "wrong": {
+      "1": "Riverside 是公園名稱，活動是跑步，不是在河裡游泳。",
+      "2": "公告只說報名費會幫兒童醫院「buy books」，不是介紹新醫院。",
+      "4": "T-shirt 是每位跑者都會拿到的贈品，不是在特賣。"
+     },
+     "point": "notice n. 公告 · race n. 賽跑"
+    },
+    {
+     "id": "EL04-R3-20",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Fun Run Notice】\nRiverside Fun Run\n\nDate: Sunday, December 13, 2026\nStart time: 7:30 a.m. (Please arrive by 7:00 a.m.)\nPlace: Riverside Park, Gate 2\n\nChoose your race:\n- 3 km: for children 6-12 years old and their parents\n- 5 km: for everyone 13 years old and older\n- 10 km: for adults 18 years old and older\n\nPrice: NT$300 for each runner. Children under 6 cannot run.\nEvery runner gets a T-shirt and a bottle of water.\nSign up online before November 30. The money from the run will help buy books for the children's hospital in our city.\nIf it rains, the run will move to Sunday, December 20.\n\nLeo is 15 years old. Which race can he run?",
+     "choices": [
+      "The 3 km or the 5 km race",
+      "The 10 km race only",
+      "The 3 km race only",
+      "The 5 km race only"
+     ],
+     "answer": 4,
+     "basis": "3 公里限「children 6-12 years old and their parents」，10 公里限「adults 18 years old and older」，15 歲的 Leo 只符合「5 km: for everyone 13 years old and older」。",
+     "wrong": {
+      "1": "Leo 超過 12 歲，不能跑 3 公里。",
+      "2": "10 公里要 18 歲以上，Leo 才 15 歲。",
+      "3": "3 公里是給 6 到 12 歲的孩子和家長，15 歲的 Leo 不符合。"
+     },
+     "point": "adult n. 成人 · older adj. 年紀較大的"
+    },
+    {
+     "id": "EL04-R3-21",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Fun Run Notice】\nRiverside Fun Run\n\nDate: Sunday, December 13, 2026\nStart time: 7:30 a.m. (Please arrive by 7:00 a.m.)\nPlace: Riverside Park, Gate 2\n\nChoose your race:\n- 3 km: for children 6-12 years old and their parents\n- 5 km: for everyone 13 years old and older\n- 10 km: for adults 18 years old and older\n\nPrice: NT$300 for each runner. Children under 6 cannot run.\nEvery runner gets a T-shirt and a bottle of water.\nSign up online before November 30. The money from the run will help buy books for the children's hospital in our city.\nIf it rains, the run will move to Sunday, December 20.\n\nWhat will happen if it rains on December 13?",
+     "choices": [
+      "The run will happen one week later.",
+      "Runners will get their money back.",
+      "The races will be shorter.",
+      "Runners will run inside a building."
+     ],
+     "answer": 1,
+     "basis": "公告最後說「If it rains, the run will move to Sunday, December 20」，12 月 13 日是星期日，延到下一個星期日 12 月 20 日，也就是晚一週。",
+     "wrong": {
+      "2": "公告沒有提到下雨會退錢。",
+      "3": "公告沒有說下雨會縮短距離，只說改期。",
+      "4": "公告沒有說下雨改到室內跑。"
+     },
+     "point": "move v. 移動；改（時間） · rain v. 下雨"
+    },
+    {
+     "id": "EL04-R3-22",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Greenhill Class Schedule】\nGreenhill Sports Center - December Classes\n\nClass | Day | Time | Price (4 weeks)\nYoga | Monday & Wednesday | 7:00-8:00 p.m. | NT$1,600\nTable Tennis | Tuesday | 6:30-8:00 p.m. | NT$1,200\nBasketball | Saturday | 7:00-9:00 a.m. | NT$1,000\nRock Climbing | Sunday | 2:00-4:00 p.m. | NT$1,800\n\nMembers get NT$200 off the price of every class.\n\n【Chat between Nina and Ivy】\nNina: Ivy, let's take a class together at Greenhill this December!\nIvy: Good idea. I want to get more exercise this winter. But I have cram school on Monday and Wednesday nights.\nNina: And I visit my grandma every Sunday.\nIvy: I don't want to get up early on weekends, either.\nNina: Then there's only one class for us. I'm a member, so it's cheaper for me.\nIvy: Great! I'll sign us up tonight.\n\nWhich class will Nina and Ivy take?",
+     "choices": [
+      "Basketball",
+      "Yoga",
+      "Rock Climbing",
+      "Table Tennis"
+     ],
+     "answer": 4,
+     "basis": "Ivy 週一、週三晚上要上補習班（「cram school on Monday and Wednesday nights」），Nina 每週日要去看奶奶，Ivy 又不想週末早起，表上只剩週二晚上的 Table Tennis。",
+     "wrong": {
+      "1": "籃球是週六早上 7:00，Ivy 說「I don't want to get up early on weekends」。",
+      "2": "瑜伽在週一和週三晚上，Ivy 那時要上補習班。",
+      "3": "攀岩在週日，Nina 說「I visit my grandma every Sunday」。"
+     },
+     "point": "cram school n. 補習班 · member n. 會員"
+    },
+    {
+     "id": "EL04-R3-23",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Greenhill Class Schedule】\nGreenhill Sports Center - December Classes\n\nClass | Day | Time | Price (4 weeks)\nYoga | Monday & Wednesday | 7:00-8:00 p.m. | NT$1,600\nTable Tennis | Tuesday | 6:30-8:00 p.m. | NT$1,200\nBasketball | Saturday | 7:00-9:00 a.m. | NT$1,000\nRock Climbing | Sunday | 2:00-4:00 p.m. | NT$1,800\n\nMembers get NT$200 off the price of every class.\n\n【Chat between Nina and Ivy】\nNina: Ivy, let's take a class together at Greenhill this December!\nIvy: Good idea. I want to get more exercise this winter. But I have cram school on Monday and Wednesday nights.\nNina: And I visit my grandma every Sunday.\nIvy: I don't want to get up early on weekends, either.\nNina: Then there's only one class for us. I'm a member, so it's cheaper for me.\nIvy: Great! I'll sign us up tonight.\n\nHow much will Nina pay for the class?",
+     "choices": [
+      "NT$1,000",
+      "NT$1,200",
+      "NT$1,600",
+      "NT$800"
+     ],
+     "answer": 1,
+     "basis": "她們上的是桌球課，價格 NT$1,200；Nina 說「I'm a member」，表上寫「Members get NT$200 off」，所以 1,200 − 200 = NT$1,000。",
+     "wrong": {
+      "2": "NT$1,200 是非會員的原價，Nina 是會員可以少 NT$200。",
+      "3": "NT$1,600 是瑜伽課的價格，她們沒有選瑜伽。",
+      "4": "NT$800 是多扣了一次折扣，會員只少 NT$200。"
+     },
+     "point": "price n. 價格 · off adv. 減價；折扣"
+    },
+    {
+     "id": "EL04-R3-24",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Greenhill Class Schedule】\nGreenhill Sports Center - December Classes\n\nClass | Day | Time | Price (4 weeks)\nYoga | Monday & Wednesday | 7:00-8:00 p.m. | NT$1,600\nTable Tennis | Tuesday | 6:30-8:00 p.m. | NT$1,200\nBasketball | Saturday | 7:00-9:00 a.m. | NT$1,000\nRock Climbing | Sunday | 2:00-4:00 p.m. | NT$1,800\n\nMembers get NT$200 off the price of every class.\n\n【Chat between Nina and Ivy】\nNina: Ivy, let's take a class together at Greenhill this December!\nIvy: Good idea. I want to get more exercise this winter. But I have cram school on Monday and Wednesday nights.\nNina: And I visit my grandma every Sunday.\nIvy: I don't want to get up early on weekends, either.\nNina: Then there's only one class for us. I'm a member, so it's cheaper for me.\nIvy: Great! I'll sign us up tonight.\n\nWhy can't Ivy take the yoga class?",
+     "choices": [
+      "It is too expensive for her.",
+      "She is not a member.",
+      "She has cram school at that time.",
+      "She doesn't want to get up early."
+     ],
+     "answer": 3,
+     "basis": "瑜伽課在週一和週三晚上 7:00-8:00，而 Ivy 說「I have cram school on Monday and Wednesday nights」，時間衝突。",
+     "wrong": {
+      "1": "對話中 Ivy 沒有說價格太貴。",
+      "2": "不是會員只是價格沒有折扣，不會因此不能上課。",
+      "4": "Ivy 只是不想「週末」早起，瑜伽課是平日晚上。"
+     },
+     "point": "yoga n. 瑜伽 · at that time phr. 在那時候"
+    },
+    {
+     "id": "EL04-R3-25",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Email from Hao-ran】\nHi Daniel,\n\nThanks for your card and the oranges! I'm feeling much better now.\n\nLast Thursday night, I had a high fever, so I stayed in bed for three days. The worst part was that I missed our school sports day on Saturday. I was in the relay race with three classmates, and I was really sad because we practiced together for a month. Without me, my team needed another runner, so Ming-hui ran for me. She is very fast, and our team came in second! My classmates sent me photos of the race, and they all look so happy.\n\nThe doctor says I can go back to school on Wednesday. Can you come to my house on Tuesday afternoon? I want to show you the new board game my uncle gave me.\n\nYour friend,\nHao-ran\n\nWhy did Hao-ran write this email?",
+     "choices": [
+      "To say sorry for missing Daniel's party",
+      "To ask Daniel to run in a race",
+      "To thank Daniel and invite him over",
+      "To tell Daniel about his new school"
+     ],
+     "answer": 3,
+     "basis": "信一開頭說「Thanks for your card and the oranges!」，最後又問「Can you come to my house on Tuesday afternoon?」，目的是道謝並邀請 Daniel 來家裡。",
+     "wrong": {
+      "1": "浩然錯過的是學校運動會，不是 Daniel 的派對。",
+      "2": "接力賽已經結束，是 Ming-hui 代跑，沒有請 Daniel 去比賽。",
+      "4": "信中沒有提到轉學或新學校。"
+     },
+     "point": "invite v. 邀請 · card n. 卡片"
+    },
+    {
+     "id": "EL04-R3-26",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Email from Hao-ran】\nHi Daniel,\n\nThanks for your card and the oranges! I'm feeling much better now.\n\nLast Thursday night, I had a high fever, so I stayed in bed for three days. The worst part was that I missed our school sports day on Saturday. I was in the relay race with three classmates, and I was really sad because we practiced together for a month. Without me, my team needed another runner, so Ming-hui ran for me. She is very fast, and our team came in second! My classmates sent me photos of the race, and they all look so happy.\n\nThe doctor says I can go back to school on Wednesday. Can you come to my house on Tuesday afternoon? I want to show you the new board game my uncle gave me.\n\nYour friend,\nHao-ran\n\nWhat is true about the relay race?",
+     "choices": [
+      "Another student ran in Hao-ran's place.",
+      "It was on Thursday.",
+      "Hao-ran ran in it.",
+      "Hao-ran's team came in first."
+     ],
+     "answer": 1,
+     "basis": "信中說「my team needed another runner, so Ming-hui ran for me」，由另一位同學代替浩然上場。",
+     "wrong": {
+      "2": "星期四是浩然發燒的日子，運動會是「on Saturday」。",
+      "3": "浩然發燒躺了三天，沒有參加比賽。",
+      "4": "信中說「our team came in second」，是第二名。"
+     },
+     "point": "relay race n. 接力賽 · come in second phr. 得第二名"
+    },
+    {
+     "id": "EL04-R3-27",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Email from Hao-ran】\nHi Daniel,\n\nThanks for your card and the oranges! I'm feeling much better now.\n\nLast Thursday night, I had a high fever, so I stayed in bed for three days. The worst part was that I missed our school sports day on Saturday. I was in the relay race with three classmates, and I was really sad because we practiced together for a month. Without me, my team needed another runner, so Ming-hui ran for me. She is very fast, and our team came in second! My classmates sent me photos of the race, and they all look so happy.\n\nThe doctor says I can go back to school on Wednesday. Can you come to my house on Tuesday afternoon? I want to show you the new board game my uncle gave me.\n\nYour friend,\nHao-ran\n\nWhat will Hao-ran probably do on Tuesday afternoon?",
+     "choices": [
+      "See the doctor",
+      "Go back to school",
+      "Play a board game with Daniel",
+      "Practice for a race"
+     ],
+     "answer": 3,
+     "basis": "浩然邀 Daniel「come to my house on Tuesday afternoon」，並說「I want to show you the new board game」，所以週二下午很可能和 Daniel 玩桌遊。",
+     "wrong": {
+      "1": "信中沒有說星期二要看醫生。",
+      "2": "醫生說他「Wednesday」才能回學校，不是星期二。",
+      "4": "運動會已經結束，信中沒有提到要再練跑。"
+     },
+     "point": "board game n. 桌上遊戲 · probably adv. 可能"
+    },
+    {
+     "id": "EL04-R3-28",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Christmas Fair Events】\nSunny Square Christmas Fair (December 19-25, 2026)\n\nEvent | Day | Time\nChristmas Tree Lighting | Saturday, December 19 | 6:00 p.m.\nCookie-making Class | Sunday, December 20 | 2:00-4:00 p.m.\nChoir Concert | Wednesday, December 23 | 7:00 p.m.\nPhoto Time with Santa | Thursday, December 24 | 3:00-5:00 p.m.\nGift Market | Every day | 11:00 a.m.-9:00 p.m.\n\nCookie-making Class: NT$150 for each person. All other events are free.\n\n【Chat between Grace and Peter】\nGrace: Do you want to go to the Christmas Fair at Sunny Square with me?\nPeter: Sure! I'd like to take the cookie-making class. I want to make cookies for my mom.\nGrace: Me too! I have a basketball game that morning, but it ends at noon.\nPeter: Great. Then let's take the class together.\nGrace: OK! Let's meet at the fair at 1:30.\nPeter: Oh, my little sister wants a photo with Santa. Can we go again on Thursday, December 24?\nGrace: Sorry, I can't. My family is having dinner at my aunt's house that day.\nPeter: That's OK. I'll take her there myself.\n\nWhen will Grace and Peter go to the fair together?",
+     "choices": [
+      "Wednesday, December 23",
+      "Thursday, December 24",
+      "Saturday, December 19",
+      "Sunday, December 20"
+     ],
+     "answer": 4,
+     "basis": "兩人要一起上「cookie-making class」，表上這堂課在「Sunday, December 20」下午 2:00；Grace 早上的球賽「ends at noon」，來得及。",
+     "wrong": {
+      "1": "12 月 23 日是合唱音樂會，對話沒有提到。",
+      "2": "12 月 24 日 Peter 想再去時，Grace 說「Sorry, I can't」，只有 Peter 帶妹妹去。",
+      "3": "12 月 19 日是點燈活動，兩人想一起參加的是做餅乾課。"
+     },
+     "point": "fair n. 市集；園遊會 · together adv. 一起"
+    },
+    {
+     "id": "EL04-R3-29",
+     "unit_id": "u3",
+     "difficulty": 2,
+     "stem": "【Christmas Fair Events】\nSunny Square Christmas Fair (December 19-25, 2026)\n\nEvent | Day | Time\nChristmas Tree Lighting | Saturday, December 19 | 6:00 p.m.\nCookie-making Class | Sunday, December 20 | 2:00-4:00 p.m.\nChoir Concert | Wednesday, December 23 | 7:00 p.m.\nPhoto Time with Santa | Thursday, December 24 | 3:00-5:00 p.m.\nGift Market | Every day | 11:00 a.m.-9:00 p.m.\n\nCookie-making Class: NT$150 for each person. All other events are free.\n\n【Chat between Grace and Peter】\nGrace: Do you want to go to the Christmas Fair at Sunny Square with me?\nPeter: Sure! I'd like to take the cookie-making class. I want to make cookies for my mom.\nGrace: Me too! I have a basketball game that morning, but it ends at noon.\nPeter: Great. Then let's take the class together.\nGrace: OK! Let's meet at the fair at 1:30.\nPeter: Oh, my little sister wants a photo with Santa. Can we go again on Thursday, December 24?\nGrace: Sorry, I can't. My family is having dinner at my aunt's house that day.\nPeter: That's OK. I'll take her there myself.\n\nHow much will Grace and Peter pay for the cookie-making class in all?",
+     "choices": [
+      "NT$450",
+      "NT$200",
+      "NT$300",
+      "NT$150"
+     ],
+     "answer": 3,
+     "basis": "表上寫「Cookie-making Class: NT$150 for each person」，Grace 和 Peter 兩個人一起上，150 × 2 = NT$300。",
+     "wrong": {
+      "1": "NT$450 是三個人的費用，但只有 Grace 和 Peter 上課。",
+      "2": "NT$200 在表上和對話中都沒有根據。",
+      "4": "NT$150 只是一個人的費用，他們有兩個人。"
+     },
+     "point": "in all phr. 總共 · each adj. 每一個"
+    },
+    {
+     "id": "EL04-R3-30",
+     "unit_id": "u3",
+     "difficulty": 1,
+     "stem": "【Christmas Fair Events】\nSunny Square Christmas Fair (December 19-25, 2026)\n\nEvent | Day | Time\nChristmas Tree Lighting | Saturday, December 19 | 6:00 p.m.\nCookie-making Class | Sunday, December 20 | 2:00-4:00 p.m.\nChoir Concert | Wednesday, December 23 | 7:00 p.m.\nPhoto Time with Santa | Thursday, December 24 | 3:00-5:00 p.m.\nGift Market | Every day | 11:00 a.m.-9:00 p.m.\n\nCookie-making Class: NT$150 for each person. All other events are free.\n\n【Chat between Grace and Peter】\nGrace: Do you want to go to the Christmas Fair at Sunny Square with me?\nPeter: Sure! I'd like to take the cookie-making class. I want to make cookies for my mom.\nGrace: Me too! I have a basketball game that morning, but it ends at noon.\nPeter: Great. Then let's take the class together.\nGrace: OK! Let's meet at the fair at 1:30.\nPeter: Oh, my little sister wants a photo with Santa. Can we go again on Thursday, December 24?\nGrace: Sorry, I can't. My family is having dinner at my aunt's house that day.\nPeter: That's OK. I'll take her there myself.\n\nWhat will Peter's sister do at the fair?",
+     "choices": [
+      "Sing in the choir",
+      "Make cookies for her mom",
+      "Take a photo with Santa",
+      "Go shopping with Grace"
+     ],
+     "answer": 3,
+     "basis": "Peter 說「my little sister wants a photo with Santa」，最後又說「I'll take her there myself」，表上 12 月 24 日正好有「Photo Time with Santa」。",
+     "wrong": {
+      "1": "對話沒有提到妹妹要去合唱團唱歌。",
+      "2": "想做餅乾送媽媽的是 Peter，不是他妹妹。",
+      "4": "Grace 12 月 24 日要去阿姨家吃飯，不會和妹妹一起去。"
+     },
+     "point": "photo n. 照片 · myself pron. 我自己"
+    }
+   ]
+  }
+ ]
+}
