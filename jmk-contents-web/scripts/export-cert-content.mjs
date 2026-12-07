@@ -18,6 +18,7 @@ const KCA = { name: '한국커피협회', url: 'https://www.kcoffee.or.kr' }
 
 // slug는 사이트 주소(/exams/<slug>)다. 한 번 정하면 바꾸지 않는다.
 // existing: 사이트(Firestore)에 이미 있는 종목(참고용 표시). icon: 9.2 앱의 App Store 아이콘.
+// okStatuses: 올릴 예상문제의 검수 상태(기본 ok). dropUnusedUnits: 비중 0이고 예상문제가 없는 최상위 단원을 뺀다.
 // passRule: 'per_subject'(과목당 40점·평균 60점) 또는 'total'(전체 60점). 없으면 과목이 둘 이상일 때 per_subject로 본다.
 const CERTS = [
   { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true,
@@ -61,6 +62,20 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/b5/ba/1cb5ba7a-1125-d2b2-f5d8-48fc6a0ccb89/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'word', slug: 'wodeupeuroseseo', name: '워드프로세서', category: '컴퓨터자격증', authority: KORCHAM, passRule: 'per_subject',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/56/59/d1565971-0c40-23d7-95fb-1cb1dd68d65b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'jogyeong', slug: 'jogyeonggineungsa', name: '조경기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/04/19/7c041976-898d-758c-cd78-e8858042c75d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 건축기사·전산응용건축제도기능사: 구 앱 기출용 과목(비중 0, 예상문제 없음)은 출제기준 표에서 뺀다.
+  { cert: 'architecture', slug: 'geonchuggisa', name: '건축기사', category: '기사', authority: QNET, passRule: 'per_subject', dropUnusedUnits: true,
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/69/d0/ef69d045-3604-ae8c-ec09-7ad34ca39e5d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'architectural_drafting', slug: 'jeonsaneungyonggeonchugjedogineungsa', name: '전산응용건축제도기능사', category: '기능사', authority: QNET, passRule: 'total', dropUnusedUnits: true,
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/ab/8d/ceab8da6-4583-096b-0dca-e88a9412b362/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'infoproc', slug: 'jeongbocheorigisa', name: '정보처리기사', category: '기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/bd/d9/e6bdd98c-af90-33d9-26ee-a6c9b7167294/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  { cert: 'fire_elec', slug: 'sobangseolbigisa-jeongi', name: '소방설비기사(전기)', category: '기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/01/bd/d901bdf1-52d1-7aff-1762-330e9ccbac3b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 임상심리사 2급: 예상문제 검수 상태를 'verified'로 적는다(독립 교차 풀이 통과).
+  { cert: 'clinical_psychology', slug: 'imsangsimrisa2geup', name: '임상심리사 2급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject', okStatuses: ['ok', 'verified'],
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/ea/da/e8eada10-19f8-7b6e-6c06-bbcbd7110ddc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
 ]
 
 const certAppsDir = process.argv[2]
@@ -100,13 +115,14 @@ for (const entry of CERTS) {
   const config = readFileSync(path.join(appDir, 'config.yaml'), 'utf8')
   const appStoreId = entry.storePending ? '' : configValue(config, 'app_store_id').replace(/^'|'$/g, '')
 
+  const okList = (entry.okStatuses || ['ok']).map((status) => `'${status}'`).join(', ')
   const units = query(dbPath, 'SELECT id, parent_id, subject, name, weight FROM units ORDER BY sort_order, id')
   const questions = query(dbPath, `
     SELECT q.id, q.unit_id, q.difficulty, q.stem,
            e.answer_basis, e.wrong_reasons, e.memory_point
     FROM questions q
     LEFT JOIN explanations e ON e.question_id = q.id
-    WHERE q.source = 'expected' AND q.review_status = 'ok' AND q.unit_id IS NOT NULL
+    WHERE q.source = 'expected' AND q.review_status IN (${okList}) AND q.unit_id IS NOT NULL
       AND NOT EXISTS (SELECT 1 FROM media m WHERE m.question_id = q.id)
       AND NOT EXISTS (SELECT 1 FROM choices c WHERE c.question_id = q.id
                       AND (c.image_path IS NOT NULL OR c.body IS NULL))
@@ -114,7 +130,7 @@ for (const entry of CERTS) {
   const choices = query(dbPath, `
     SELECT c.question_id, c.number, c.body, c.is_correct
     FROM choices c JOIN questions q ON q.id = c.question_id
-    WHERE q.source = 'expected' AND q.review_status = 'ok'
+    WHERE q.source = 'expected' AND q.review_status IN (${okList})
     ORDER BY c.question_id, c.number`)
 
   const choicesByQuestion = new Map()
@@ -124,7 +140,9 @@ for (const entry of CERTS) {
   }
 
   const unitById = new Map(units.map((unit) => [unit.id, unit]))
-  const topUnits = units.filter((unit) => !unit.parent_id)
+  const expectedUnitIds = new Set(questions.map((question) => question.unit_id))
+  const topUnits = units.filter((unit) => !unit.parent_id).filter((unit) => !entry.dropUnusedUnits || unit.weight > 0
+    || expectedUnitIds.has(unit.id) || units.some((sub) => sub.parent_id === unit.id && expectedUnitIds.has(sub.id)))
   const exported = topUnits.map((unit) => ({
     id: unit.id,
     name: unit.name,
