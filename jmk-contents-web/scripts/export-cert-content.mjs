@@ -85,6 +85,9 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/48/fb/3d48fb05-b041-1fbb-2c50-c463f2fe228b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg' },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
+  // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  { cert: 'sqld', slug: 'sqld', name: 'SQLD SQL 개발자', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
+    authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
 ]
 
 const certAppsDir = process.argv[2]
