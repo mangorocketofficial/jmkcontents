@@ -1,0 +1,216 @@
+{
+ "slug": "jogyeonggisa",
+ "name": "조경기사",
+ "jm_cd": "1370",
+ "fetched_on": "2026-12-08",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-24",
+    "apply_end": "2026-01-25",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-12",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 5357,
+    "passed": 1121,
+    "rate": 20.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 1739,
+    "passed": 662,
+    "rate": 38.1,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 4991,
+    "passed": 1344,
+    "rate": 26.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 2382,
+    "passed": 1123,
+    "rate": 47.1,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 5073,
+    "passed": 1118,
+    "rate": 22,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 1991,
+    "passed": 652,
+    "rate": 32.7,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 4516,
+    "passed": 1202,
+    "rate": 26.6,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 2035,
+    "passed": 864,
+    "rate": 42.5,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 4923,
+    "passed": 1008,
+    "rate": 20.5,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 1694,
+    "passed": 730,
+    "rate": 43.1,
+    "rounds": 3
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학의 조경학, 원예조경학, 환경조경학, 녹지조경학 관련학과",
+  "시험과목",
+  "- 필기 1. 조경사 2. 조경계획 3. 조경설계 4. 조경식재 5. 조경시공구조학 6. 조경관리론",
+  "- 실기 : 조경설계 및 시공 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형 과목당 20문항(과목당 30분)",
+  "- 실기 : 복합형(4시간 30분 정도): 작업형(3시간 정도)도면작업 60점+ 필답형(1시간 30분) 40점",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}

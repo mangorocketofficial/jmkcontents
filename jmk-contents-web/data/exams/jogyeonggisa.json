@@ -1,0 +1,29 @@
+{
+  "app": {
+    "bundle_id": "jogyeonggisa",
+    "app_category": "기사",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [
+      "조경사",
+      "조경계획",
+      "조경설계",
+      "조경식재",
+      "조경시공구조학",
+      "조경관리론"
+    ],
+    "marketing_url": "https://jmkcontents.com/exams/jogyeonggisa",
+    "created_at": "2026-11-25T00:00:00.000Z",
+    "app_name": "조경기사",
+    "app_name_full": "조경기사 필기",
+    "description": "조경기사 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
+    "description_full": "조경기사 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ea/a8/ddeaa8b1-9e80-ff87-3b5e-218049ae67ef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6742435935",
+    "updated_at": "2026-11-25T00:00:00.000Z"
+  },
+  "concepts": []
+}

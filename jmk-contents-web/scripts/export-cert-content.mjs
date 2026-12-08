@@ -83,6 +83,8 @@ const CERTS = [
   // ADsP: 새 앱이 심사 중이라 스토어 링크와 종목 기록(data/exams)은 출시 뒤에 storePending을 지우고 다시 만든다.
   { cert: 'tomok', slug: 'tomokgisa', name: '토목기사', category: '기사', authority: QNET, passRule: 'per_subject',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/48/fb/3d48fb05-b041-1fbb-2c50-c463f2fe228b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg' },
+  { cert: 'jogyeong_eng', slug: 'jogyeonggisa', name: '조경기사', category: '기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ea/a8/ddeaa8b1-9e80-ff87-3b5e-218049ae67ef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg' },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
