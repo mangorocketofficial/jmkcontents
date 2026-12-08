@@ -84,6 +84,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
   const { exam } = cert
+  const isSocialWorkerExam = bundle_id === 'sahoebogjisa1geup'
   const subjects = cert.subjects.length > 1 ? cert.subjects : ['']
 
   return (
@@ -109,7 +110,19 @@ export default async function ExamInfoPage({ params }: PageProps) {
           <dd>{cert.time_text || `${exam.time_limit_min}분`}</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
-            {cert.pass_text || ((cert.pass_rule || (cert.subjects.length > 1 ? 'per_subject' : 'total')) === 'per_subject'
+            {isSocialWorkerExam ? (
+              <>
+                <p>총점 200점 중 120점 이상이면서, 아래 세 과목 기준을 모두 충족해야 합니다.</p>
+                <ul className="mt-1 list-disc space-y-0.5 pl-5">
+                  <li>사회복지기초: 50점 중 20점 이상</li>
+                  <li>사회복지실천: 75점 중 30점 이상</li>
+                  <li>사회복지정책과 제도: 75점 중 30점 이상</li>
+                </ul>
+                <a href="https://www.q-net.or.kr/cst002.do?artlSeq=5249524&gId=52&gSite=L&id=cst00202" target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-sm underline underline-offset-4">
+                  Q-Net 합격예정자 결정기준
+                </a>
+              </>
+            ) : cert.pass_text || ((cert.pass_rule || (cert.subjects.length > 1 ? 'per_subject' : 'total')) === 'per_subject'
               ? '과목당 40점 이상, 전 과목 평균 60점 이상 (100점 만점)'
               : `100점 만점에 60점 이상 (${exam.pass_count}문항 이상 정답)`)}
           </dd>
@@ -124,7 +137,23 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 일정과 접수</h2>
-        {rounds.length > 0 ? (
+        {isSocialWorkerExam ? (
+          <div className="border p-4 text-sm">
+            <h3 className="font-semibold">2027년 제25회 사회복지사 1급 (한국시간)</h3>
+            <dl className="mt-2 grid grid-cols-[minmax(5.5rem,auto)_1fr] gap-x-3 gap-y-2">
+              <dt className="text-muted-foreground">정기 원서접수</dt>
+              <dd>2026년 12월 7일 09:00 ~ 12월 11일 18:00</dd>
+              <dt className="text-muted-foreground">빈자리 접수</dt>
+              <dd>2027년 1월 7일 ~ 1월 8일 (잔여석이 있는 경우)</dd>
+              <dt className="text-muted-foreground">필기시험</dt>
+              <dd>2027년 1월 16일(토)</dd>
+            </dl>
+            <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+              <a href="https://www.q-net.or.kr/man001.do?gId=52&gSite=L" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Q-Net 제25회 시험 일정</a>
+              <a href="https://www.q-net.or.kr/rcv003.do?gSite=Q&id=rcv00301&jmCd=2960" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">Q-Net 원서접수 현황</a>
+            </div>
+          </div>
+        ) : rounds.length > 0 ? (
           <>
             {upcoming.length > 0 ? (
               <ScheduleTable rounds={upcoming} />
