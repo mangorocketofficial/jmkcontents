@@ -85,6 +85,9 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/48/fb/3d48fb05-b041-1fbb-2c50-c463f2fe228b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg' },
   { cert: 'jogyeong_eng', slug: 'jogyeonggisa', name: '조경기사', category: '기사', authority: QNET, passRule: 'per_subject',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/ea/a8/ddeaa8b1-9e80-ff87-3b5e-218049ae67ef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg' },
+  // 용접기능사: 큐넷 종목명은 '피복아크용접기능사'(jmCd 6223). 2026-12-08 9.2.0 심사 제출.
+  { cert: 'welding', slug: 'yongjeopgineungsa', name: '용접기능사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/1c/0d/8f1c0d26-e690-a93f-1b24-8ef15542cd6d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.

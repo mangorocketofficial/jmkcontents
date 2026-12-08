@@ -1,0 +1,272 @@
+{
+ "slug": "yongjeopgineungsa",
+ "name": "피복아크용접기능사",
+ "jm_cd": "6223",
+ "fetched_on": "2026-12-08",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 0,
+   "description": "국가기술자격 기능사 (2026년도 제0회)",
+   "written": {
+    "apply_start": "",
+    "apply_end": "",
+    "exam_start": "",
+    "exam_end": "",
+    "result": ""
+   },
+   "practical": {
+    "apply_start": "2026-05-11",
+    "apply_end": "2026-05-14",
+    "exam_start": "2026-06-13",
+    "exam_end": "2026-06-24",
+    "result": "2026-07-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-14",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-09-10",
+    "apply_end": "2026-09-11",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-08-24",
+    "apply_end": "2026-08-27",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 11805,
+    "passed": 3565,
+    "rate": 30.2,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 4692,
+    "passed": 1950,
+    "rate": 41.6,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 11593,
+    "passed": 3364,
+    "rate": 29,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 4395,
+    "passed": 1862,
+    "rate": 42.4,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 11787,
+    "passed": 3569,
+    "rate": 30.3,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 4505,
+    "passed": 1880,
+    "rate": 41.7,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 12615,
+    "passed": 3727,
+    "rate": 29.5,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 5129,
+    "passed": 2276,
+    "rate": 44.4,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 14356,
+    "passed": 4420,
+    "rate": 30.8,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 6696,
+    "passed": 3508,
+    "rate": 52.4,
+    "rounds": 4
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 1.아크용접 2.용접안전 3.용접재료 4. 도면해독 5. 가스절단 6. 기타용접",
+  "- 실기 :피복아크용접실무",
+  "검정방법",
+  "- 필기 :객관식 4지 택일형 60문항(60분)",
+  "- 실기 : 작업형(2시간 정도)",
+  "합격기준",
+  "- 필기 :100점을 만점으로 하여 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}
