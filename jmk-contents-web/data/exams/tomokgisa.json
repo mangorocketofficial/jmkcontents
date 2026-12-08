@@ -1,0 +1,29 @@
+{
+  "app": {
+    "bundle_id": "tomokgisa",
+    "app_category": "기사",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [
+      "응용역학",
+      "측량학",
+      "수리학 및 수문학",
+      "철근콘크리트 및 강구조",
+      "토질 및 기초",
+      "상하수도공학"
+    ],
+    "marketing_url": "https://jmkcontents.com/exams/tomokgisa",
+    "created_at": "2026-11-25T00:00:00.000Z",
+    "app_name": "토목기사",
+    "app_name_full": "토목기사 필기",
+    "description": "토목기사 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
+    "description_full": "토목기사 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/48/fb/3d48fb05-b041-1fbb-2c50-c463f2fe228b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6742696305",
+    "updated_at": "2026-11-25T00:00:00.000Z"
+  },
+  "concepts": []
+}

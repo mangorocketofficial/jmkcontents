@@ -34,6 +34,7 @@ const CERTS = [
   { slug: 'geonchuggisa', name: '건축기사', jmCd: '1630', grdCd: '30' },
   { slug: 'jeongbocheorigisa', name: '정보처리기사', jmCd: '1320', grdCd: '30' },
   { slug: 'sobangseolbigisa-jeongi', name: '소방설비기사(전기분야)', jmCd: '1910', grdCd: '30' },
+  { slug: 'tomokgisa', name: '토목기사', jmCd: '1250', grdCd: '30' },
   { slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기분야)', jmCd: '2910', grdCd: '31' },
   { slug: 'imsangsimrisa2geup', name: '임상심리사2급', jmCd: '9540', grdCd: '30' },
 ]

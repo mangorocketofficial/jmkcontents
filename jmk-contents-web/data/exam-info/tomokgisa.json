@@ -1,0 +1,216 @@
+{
+ "slug": "tomokgisa",
+ "name": "토목기사",
+ "jm_cd": "1250",
+ "fetched_on": "2026-12-08",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-24",
+    "apply_end": "2026-01-25",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-12",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 11922,
+    "passed": 3983,
+    "rate": 33.4,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 8166,
+    "passed": 3686,
+    "rate": 45.1,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 11821,
+    "passed": 3753,
+    "rate": 31.7,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 6879,
+    "passed": 2220,
+    "rate": 32.3,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 11762,
+    "passed": 3477,
+    "rate": 29.6,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 6557,
+    "passed": 3364,
+    "rate": 51.3,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 10774,
+    "passed": 2963,
+    "rate": 27.5,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 5678,
+    "passed": 2514,
+    "rate": 44.3,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 11523,
+    "passed": 3220,
+    "rate": 27.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 6173,
+    "passed": 2946,
+    "rate": 47.7,
+    "rounds": 3
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학에 개설되어 있는 토목공학, 농업토목, 해양토목 관련학과",
+  "시험과목",
+  "- 필기 :1. 응용역학 2. 측량학 3. 수리학 및 수문학4. 철근콘크리트 및 강구조 5. 토질 및 기초 6. 상하수도공학",
+  "- 실기 : 토목설계 및 시공 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형 과목당 20문항(과목당 30분)",
+  "- 실기 : 필답형(3시간, 100점)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}
