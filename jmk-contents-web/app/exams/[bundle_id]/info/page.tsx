@@ -29,6 +29,34 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 }
 
+// 공개 API에는 기사 공통 발표일과 정규·빈자리 접수를 합친 범위가 들어올 수 있다.
+const verifiedPracticalCodes: Readonly<Record<string, string | undefined>> = {
+  jeongigisa: '1150',
+  tomokgisa: '1250',
+  jogyeonggisa: '1370',
+}
+
+// Q-Net 종목별 일정에서 확인한 2026년 정기 기사 1~3회 실기 일정.
+const verifiedPractical2026 = [
+  ['2026-03-23', '2026-03-26', '2026-04-12', '2026-04-13', '2026-06-12'],
+  ['2026-06-22', '2026-06-25', '2026-07-12', '2026-07-13', '2026-09-11'],
+  ['2026-09-21', '2026-09-28', '2026-10-18', '2026-10-19', '2026-12-18'],
+] as const
+
+function applyVerifiedPractical(round: ExamRound, code: string | undefined): ExamRound {
+  const dates = code && round.year === 2026 ? verifiedPractical2026[round.round - 1] : undefined
+  if (!dates) return round
+  const [regularStart, regularEnd, vacancyStart, vacancyEnd, result] = dates
+  return {
+    ...round,
+    practicalApply: [
+      `정규 접수 ${formatRange(regularStart, regularEnd)}`,
+      `빈자리 접수 ${formatRange(vacancyStart, vacancyEnd)}`,
+    ],
+    practical: { ...round.practical, apply_start: regularStart, apply_end: regularEnd, result },
+  }
+}
+
 function ScheduleTable({ rounds }: { rounds: ExamRound[] }) {
   return (
     <div className="overflow-x-auto">
@@ -79,7 +107,11 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
   const info = await getExamInfo(bundle_id)
   // 받은 날짜 이후에 필기시험이 끝나는 회차만 '남은 회차'로 본다(페이지는 배포할 때 만들어진다).
-  const rounds = info ? groupRounds(info.schedules) : []
+  const verifiedCode = verifiedPracticalCodes[bundle_id]
+  const scheduleUrl = verifiedCode
+    ? `https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=${verifiedCode}`
+    : cert.authority.url
+  const rounds = info ? groupRounds(info.schedules).map((round) => applyVerifiedPractical(round, verifiedCode)) : []
   const cutoff = info?.fetched_on || ''
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
@@ -180,6 +212,15 @@ export default async function ExamInfoPage({ params }: PageProps) {
                 {cert.authority.name}
               </a>
               에서 확인하세요.
+              {verifiedCode && (
+                <>
+                  {' '}2026년 실기 접수와 최종 발표는{' '}
+                  <a href={scheduleUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+                    Q-Net 종목별 일정
+                  </a>
+                  을 기준으로 정정했습니다. 최종 발표는 해당일 오전 9시(한국시간)입니다.
+                </>
+              )}
             </p>
           </>
         ) : (
