@@ -93,6 +93,9 @@ const CERTS = [
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
   { cert: 'sqld', slug: 'sqld', name: 'SQLD SQL 개발자', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
+  // 빅데이터분석기사 필기: 새 앱이 심사 중(2026-12-09 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  { cert: 'bigdata', slug: 'bigdata', name: '빅데이터분석기사 필기', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
+    authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
 ]
 
 const certAppsDir = process.argv[2]
