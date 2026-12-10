@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
+import path from 'node:path'
+
+const out = '.pages-build/out'
+const site = 'https://www.jmkcontents.com'
+const read = file => readFileSync(file, 'utf8')
+const html = route => read(path.join(out, route === '/' ? 'index.html' : route + '.html'))
+const expected = new Set(['/', '/exams', '/concepts', '/about', '/contact', '/privacy', '/privacy/the-sori', '/support', '/terms'])
+const jsonDir = dir => readdirSync(dir).filter(file => file.endsWith('.json')).map(file => JSON.parse(read(path.join(dir, file))))
+const { apps, concepts } = JSON.parse(read('cloudflare/published.json'))
+assert(apps.length > 0 && concepts.length > 0)
+const local = jsonDir('data/exams').filter(row => row.app.status === 'published')
+const published = new Set([...apps, ...local.map(row => row.app)].map(app => app.bundle_id))
+const conceptIds = new Set([...concepts, ...local.flatMap(row => row.concepts)].map(c => c.app_id + ':' + c.id))
+for (const slug of published) {
+  expected.add('/exams/' + slug)
+  expected.add('/exams/' + slug + '/concepts')
+}
+assert(html('/concepts').includes(conceptIds.size.toLocaleString('en-US')), 'Concept count mismatch')
+let questions = 0
+for (const cert of jsonDir('data/cert')) {
+  const base = '/exams/' + cert.slug
+  for (const suffix of ['', '/summary', '/info']) expected.add(base + suffix)
+  for (const unit of cert.units) {
+    const route = base + '/questions/' + unit.id
+    expected.add(route)
+    const page = html(route)
+    assert.equal((page.match(/>정답과 해설 보기<\/summary>/g) ?? []).length, unit.questions.length, route)
+    assert.equal((page.match(/<li\b[^>]*\bid="/g) ?? []).length, unit.questions.length, route)
+    for (const q of unit.questions) {
+      assert(page.includes('id="' + q.id + '"'), route + '#' + q.id)
+      questions++
+    }
+  }
+}
+const xml = read(path.join(out, 'sitemap.xml'))
+const urls = new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]))
+for (const route of expected) {
+  const url = site + (route === '/' ? '' : route)
+  assert(urls.has(url) || (route === '/' && urls.has(url + '/')), 'Missing sitemap URL ' + url)
+  const page = html(route)
+  assert(page.includes('rel="canonical" href="' + url + '"') ||
+    (route === '/' && page.includes('rel="canonical" href="' + site + '/"')), 'Canonical mismatch ' + route)
+  assert(!/<meta[^>]+content="[^"]*noindex/.test(page), 'Unexpected noindex ' + route)
+}
+assert.equal(urls.size, expected.size)
+const pca = html('/exams/bigdata/questions/u4')
+for (const corrected of ['2, 1, 0.75, 0.25', '2.2, 1.3, 0.6, 0.5, 0.4']) assert(pca.includes(corrected))
+assert(html('/contact').includes('mailto:bombezzang100@gmail.com'))
+assert.equal(read(out + '/ads.txt').trim(), 'google.com, pub-2598779635969436, DIRECT, f08c47fec0942fa0')
+assert.equal(read(out + '/app-ads.txt'), read('public/app-ads.txt'))
+for (const name of ['404.html', '_redirects', 'robots.txt']) assert(existsSync(path.join(out, name)))
+for (const name of ['admin', 'api', '_worker.js', 'published.json', '.env', 'functions']) assert(!existsSync(path.join(out, name)))
+const files = readdirSync(out, { recursive: true }).map(name => path.join(out, name)).filter(name => statSync(name).isFile())
+let largest = 0
+for (const file of files) {
+  largest = Math.max(largest, statSync(file).size)
+  if (/\.(html|js|txt|json)$/.test(file)) assert(!/-----BEGIN (?:RSA |EC )?PRIVATE KEY-----|FIREBASE_SERVICE_ACCOUNT_KEY|firebase-adminsdk-[^@ ]+@/.test(read(file)), 'Private material: ' + file)
+}
+assert(files.length <= 20000 && largest <= 25 * 1024 * 1024)
+console.log({ urls: urls.size, questions, concepts: conceptIds.size, files: files.length, largestBytes: largest })

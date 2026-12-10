@@ -1,3 +1,4 @@
+import { getSiteExams } from '@/lib/site-menu'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
 import { Button } from '@/components/ui/button'
@@ -14,6 +15,10 @@ interface ExamPageProps {
   params: Promise<{
     bundle_id: string
   }>
+}
+
+export async function generateStaticParams() {
+  return (await getSiteExams()).map(row => ({ bundle_id: row.slug }))
 }
 
 export const revalidate = 3600
@@ -49,10 +54,11 @@ export async function generateMetadata({ params }: ExamPageProps) {
     description: cert
       ? `${certTitle(cert)} 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
       : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
+    alternates: { canonical: `/exams/${bundle_id}` },
     openGraph: {
       title: `${app.app_name} 자격증 시험 학습`,
       description: `${app.app_name_full || app.app_name} 핵심개념`,
-      url: `https://jmkcontents.com/exams/${bundle_id}`,
+      url: `https://www.jmkcontents.com/exams/${bundle_id}`,
       type: 'website',
       ...(app.icon_url ? { images: [{ url: app.icon_url }] } : {}),
     },

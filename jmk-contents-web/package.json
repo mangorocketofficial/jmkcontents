@@ -10,7 +10,9 @@
     "sync:content": "node scripts/sync-content.mjs",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "build:pages": "node scripts/build-pages.mjs",
+    "snapshot:pages": "node scripts/snapshot-public.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

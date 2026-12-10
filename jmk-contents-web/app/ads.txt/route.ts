@@ -1,6 +1,7 @@
+export const dynamic = 'force-static'
 import { ADSENSE_PUBLISHER_ID } from '@/lib/adsense'
 
-export const revalidate = 3600
+
 
 export function GET() {
   const body = ADSENSE_PUBLISHER_ID

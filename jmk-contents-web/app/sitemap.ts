@@ -1,9 +1,10 @@
+export const dynamic = 'force-static'
 import type { MetadataRoute } from 'next'
 import { getApps } from '@/lib/content'
 import { getCertContent, getCertSlugs } from '@/lib/cert-content'
 import { SITE_URL } from '@/lib/site'
 
-export const revalidate = 3600
+
 
 function createStaticEntries(): MetadataRoute.Sitemap {
   const now = new Date()
@@ -39,6 +40,7 @@ function createStaticEntries(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
+    { url: `${SITE_URL}/privacy/the-sori`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
     {
       url: `${SITE_URL}/privacy`,
       lastModified: now,

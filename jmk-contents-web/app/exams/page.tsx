@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { getSiteExams } from '@/lib/site-menu'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/exams' },
   title: '종목 목록 - JMK Contents',
   description: '자격증 종목별 필기 예상문제, 핵심요약, 핵심개념 자료 목록입니다.',
 }

@@ -1,3 +1,4 @@
+import { getApps } from '@/lib/content'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
@@ -9,6 +10,10 @@ interface ConceptsPageProps {
   params: Promise<{
     bundle_id: string
   }>
+}
+
+export async function generateStaticParams() {
+  return (await getApps()).map(row => ({ bundle_id: row.bundle_id }))
 }
 
 export const revalidate = 3600
@@ -28,10 +33,11 @@ export async function generateMetadata({ params }: ConceptsPageProps) {
   return {
     title: `핵심 개념 - ${app.app_name} - JMK Contents`,
     description,
+    alternates: { canonical: `/exams/${bundle_id}/concepts` },
     openGraph: {
       title: `${app.app_name} 핵심 개념`,
       description,
-      url: `https://jmkcontents.com/exams/${bundle_id}/concepts`,
+      url: `https://www.jmkcontents.com/exams/${bundle_id}/concepts`,
       type: 'website',
     },
   }
