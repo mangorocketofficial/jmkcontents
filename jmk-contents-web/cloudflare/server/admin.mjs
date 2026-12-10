@@ -81,11 +81,18 @@ export async function admin(request, env, connect = database) {
     } else await db.update(section.collection,id,textField(form.get('version'),1,80),data)
     let suffix = '?saved=1'
     if (slug === 'apps' || slug === 'concepts') {
-      let queued = false
+      let errorCode = 'unconfigured'
       if (env.PAGES_DEPLOY_HOOK) {
-        try { queued = (await fetch(env.PAGES_DEPLOY_HOOK,{ method:'POST',redirect:'error' })).ok } catch {}
+        try {
+          const response = await fetch(env.PAGES_DEPLOY_HOOK, {
+            method: 'POST', redirect: 'error', body: '',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'JMK-Contents-Admin' },
+          })
+          const result = await response.json().catch(() => null)
+          errorCode = response.ok && result?.success ? '' : String(response.status)
+        } catch { errorCode = 'connection' }
       }
-      if (!queued) suffix += '&publishError=1'
+      if (errorCode) suffix += '&publishError=' + errorCode
     }
     return redirect(docURL(slug,savedId) + suffix)
   } catch (error) {
