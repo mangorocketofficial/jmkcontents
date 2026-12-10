@@ -19,6 +19,7 @@ await copy('cloudflare/contact.tsx', 'app/contact/page.tsx')
 await copy('cloudflare/content.ts', 'lib/content.ts')
 await copy('cloudflare/published.json', 'published.json')
 await copy('cloudflare/_redirects', 'public/_redirects')
+await copy('cloudflare/_headers', 'public/_headers')
 const options = JSON.parse(await readFile('tsconfig.json', 'utf8'))
 options.include = ['next-env.d.ts', 'app/**/*.ts', 'app/**/*.tsx', '.next/types/**/*.ts']
 await writeFile(path.join(stage, 'tsconfig.json'), JSON.stringify(options, null, 2))
