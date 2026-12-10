@@ -1,10 +1,12 @@
-import { applicationDefault, initializeApp } from 'firebase-admin/app'
+import { applicationDefault, cert, initializeApp } from 'firebase-admin/app'
 import { getFirestore } from 'firebase-admin/firestore'
 import { writeFile, rename, readdir, readFile } from 'node:fs/promises'
 
 // Only public fields consumed by the website are allowed into the Pages build.
 const projectId = 'exam-affiliate-ads'
-const db = getFirestore(initializeApp({ projectId, credential: applicationDefault() }))
+const account = process.env.FIREBASE_SERVICE_ACCOUNT_KEY && JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT_KEY)
+if (account && account.project_id !== projectId) throw new Error('Incorrect Firestore project')
+const db = getFirestore(initializeApp({ projectId, credential: account ? cert(account) : applicationDefault() }))
 const appFields = ['app_name', 'app_name_full', 'description', 'description_full', 'app_category', 'status',
   'icon_url', 'app_store_url', 'google_play_url', 'toss_miniapp_url', 'rating', 'review_count',
   'is_featured', 'created_at', 'updated_at']

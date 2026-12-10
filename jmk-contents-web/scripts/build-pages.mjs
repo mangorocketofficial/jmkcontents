@@ -2,6 +2,9 @@ import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
 import path from 'node:path'
 
+if (process.env.FIREBASE_SERVICE_ACCOUNT_KEY) {
+  execFileSync(process.execPath, ['scripts/snapshot-public.mjs'], { stdio: 'inherit' })
+}
 const stage = path.resolve('.pages-build')
 await rm(stage, { recursive: true, force: true })
 await mkdir(stage)
@@ -16,6 +19,10 @@ for (const name of ['app', 'components', 'lib', 'data', 'public', 'postcss.confi
 const copy = (source, dest) => cp(source, path.join(stage, dest))
 await mkdir(path.join(stage, 'app/contact'))
 await copy('cloudflare/contact.tsx', 'app/contact/page.tsx')
+await copy('app/contact/page.tsx', 'app/contact/contact-form.tsx')
+await mkdir(path.join(stage, 'app/actions'))
+await copy('cloudflare/contact-client.ts', 'app/actions/contact.ts')
+await copy('cloudflare/_routes.json', 'public/_routes.json')
 await copy('cloudflare/content.ts', 'lib/content.ts')
 await copy('cloudflare/published.json', 'published.json')
 await copy('cloudflare/_redirects', 'public/_redirects')
