@@ -85,7 +85,7 @@ export async function admin(request, env, connect = database) {
       if (env.PAGES_DEPLOY_HOOK) {
         try {
           const response = await fetch(env.PAGES_DEPLOY_HOOK, {
-            method: 'POST', redirect: 'error', body: '',
+            method: 'POST', redirect: 'manual', body: '',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'JMK-Contents-Admin' },
           })
           const result = await response.json().catch(() => null)
