@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
 import path from 'node:path'
+import { createHash } from 'node:crypto'
 
 const out = '.pages-build/out'
 const site = 'https://www.jmkcontents.com'
@@ -59,6 +60,20 @@ for (const app of storeApps) {
 }
 for (const [slug, id] of [['adsp', '6843931183'], ['sqld', '6844384610'], ['bigdata', '6844863851']]) {
   assert(html('/exams/' + slug).includes('https://apps.apple.com/kr/app/id' + id), slug + ' App Store link')
+}
+const practiceExams = JSON.parse(read('data/mock-exams.json'))
+for (const [slug, practice] of Object.entries(practiceExams)) {
+  const page = html('/exams/' + slug)
+  const pdf = '/mock-exams/' + slug + '.pdf'
+  if (practice.notice) {
+    assert(page.includes(practice.notice) && !page.includes(pdf), slug)
+  } else {
+    const file = readFileSync(path.join(out, pdf))
+    assert.equal(file.subarray(0, 5).toString(), '%PDF-', slug)
+    assert.equal(file.length, practice.bytes, slug)
+    assert.equal(createHash('sha256').update(file).digest('hex'), practice.sha256, slug)
+    assert(page.includes('href="' + pdf + '"') && page.includes(practice.questions + '문항'), slug)
+  }
 }
 const pca = html('/exams/bigdata/questions/u4')
 for (const corrected of ['2, 1, 0.75, 0.25', '2.2, 1.3, 0.6, 0.5, 0.4']) assert(pca.includes(corrected))

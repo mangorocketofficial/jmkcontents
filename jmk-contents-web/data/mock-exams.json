@@ -1,0 +1,217 @@
+{
+  "adsp": {
+    "bytes": 133228,
+    "edition": "2026-12-11",
+    "minutes": 90,
+    "questions": 50,
+    "sha256": "26d8dc3263dec7c8bfd5ba9b3b8694dd1d50fa4a5340b0104f142ac9b7e08a12"
+  },
+  "barista2geup": {
+    "bytes": 133171,
+    "edition": "2026-12-11",
+    "minutes": 50,
+    "questions": 50,
+    "sha256": "edb1bf42487919461fa589827f30e0069c3cf8b654816091d5bd31e871aa1fa6"
+  },
+  "bigdata": {
+    "bytes": 183536,
+    "edition": "2026-12-11",
+    "minutes": 120,
+    "questions": 80,
+    "sha256": "b9c9475288d3a17937e83dc0c34d9a8440e00731a1035879b6a91b17f7803c56"
+  },
+  "comactiv1": {
+    "bytes": 138133,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "f67e60c3b94ff6726cfe9a70e62ea0617942b5e7e86c1b5fcad14eccb7a833e5"
+  },
+  "comactiv2": {
+    "bytes": 113873,
+    "edition": "2026-12-11",
+    "minutes": 40,
+    "questions": 40,
+    "sha256": "e9408c39661bf623944b97d27c889c92eec73651f1bbc8565f0a59eaade7d857"
+  },
+  "geonchuggisa": {
+    "notice": "건축관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
+  },
+  "gulchakgiunjeongineungsa": {
+    "bytes": 148738,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "07a6da90a5c9f1029697e68febd93b94fc4363795d360341737bbce77fdc3837"
+  },
+  "hansigjorigineungsa": {
+    "bytes": 152049,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "96827b820f5c3aabc7102cb931a7d8ec34a027d1b8918ec824284c4c6c9664fd"
+  },
+  "hwahwejangsikgineungsa": {
+    "bytes": 157296,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "b4736db9a1a24accfc60f1a77c4b8a0902975d2e10216199abe3ee92be9d8840"
+  },
+  "imsangsimrisa2geup": {
+    "bytes": 218511,
+    "edition": "2026-12-11",
+    "minutes": 150,
+    "questions": 100,
+    "sha256": "275051dfdc354633d2b926bfefa8dd07413bcac4140d39acb7e11d385bad5daf"
+  },
+  "jegwagineungsa": {
+    "bytes": 156340,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "edda9d9a1b92d3e0910fa24682aa2ba7d01545150dc27f560af2082b154a022b"
+  },
+  "jeongbocheorigisa": {
+    "bytes": 206441,
+    "edition": "2026-12-11",
+    "minutes": 150,
+    "questions": 100,
+    "sha256": "d00511c5992e8f0995a8ae9d1b209db614416255ce5972ca882753e79be0420a"
+  },
+  "jeongigineungsa": {
+    "bytes": 128311,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "3cc7e6ba077f7613ee1b4459ac2aeaec022fab5ddb57488f3d5b8f21f476b5bc"
+  },
+  "jeongigisa": {
+    "bytes": 188602,
+    "edition": "2026-12-11",
+    "minutes": 150,
+    "questions": 100,
+    "sha256": "efd6c4ecb8ee5afdea4e17afa6c1fabebb21ea1af1c91ae8c9d7c0342b48b372"
+  },
+  "jeonsaneungyonggeonchugjedogineungsa": {
+    "bytes": 139720,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "e5dba611e36843054e865a659871434756fe8d2d31f4705fda822a74de011526"
+  },
+  "jeppanggineungsa": {
+    "bytes": 138818,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "851d9baa822eebb8e29cab5e7c24a35c3dafb4654a7a41761390e069688aed16"
+  },
+  "jigechaunjeongineungsa": {
+    "bytes": 150168,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "058d28d7ed5a7cefce7d0e61b4bc64be29a7bd1b2e0688db12cf1ab3a5e4a861"
+  },
+  "jogyeonggineungsa": {
+    "bytes": 153324,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "06a4210c59a48ee6922378bcfdc658fa7f01eaf0e03a99cd0ca557c6c71ed1f5"
+  },
+  "jogyeonggisa": {
+    "bytes": 244619,
+    "edition": "2026-12-11",
+    "minutes": 180,
+    "questions": 120,
+    "sha256": "31e8a830f0735cd88e0f73880e83e9c7e8dfb76a108589cf04de2da7c450d4e9"
+  },
+  "miyongsa": {
+    "bytes": 148819,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "c08c2277ad6454c7bcccf97c6cb7ed68705ed5bd62fc8533c60f29115c0e6c04"
+  },
+  "miyongsa-ilban": {
+    "bytes": 151938,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "76c090ddb336d4c4785e863dd8233fa98e54aa9b7a83b2609ff08e5ee45e2042"
+  },
+  "miyongsa-makeup": {
+    "bytes": 153078,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "4bc74dbcd9b88b0aebc4b64f776dbb7d3c19a0f6ba8889a6f6fc12fd9dd8dc24"
+  },
+  "miyongsa-pibu": {
+    "bytes": 143238,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "96a755e7f715ccc176f6e92199afbcde0cc934062252f67f1a350b9309d8f035"
+  },
+  "sahoebogjisa1geup": {
+    "notice": "사회복지법제론의 공개 문항이 시험 분량에 미치지 않아 전 과목 모의고사 준비 중입니다."
+  },
+  "saneobanjeongisa": {
+    "bytes": 253185,
+    "edition": "2026-12-11",
+    "minutes": 180,
+    "questions": 120,
+    "sha256": "fb52c35ef93de27061f5d0c4068d94b951d1163ef1ca54d0905eff0612f7d520"
+  },
+  "saneobanjeonsaneobgisa": {
+    "bytes": 222946,
+    "edition": "2026-12-11",
+    "minutes": 150,
+    "questions": 100,
+    "sha256": "b0a47a02f066b50af68472c9ef50ace543ac7ef87132e8d96f3c81a6acc3120d"
+  },
+  "sobangseolbigisa-jeongi": {
+    "notice": "소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
+  },
+  "sobangseolbisaneobgisa-jeongi": {
+    "notice": "소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
+  },
+  "sqld": {
+    "bytes": 121419,
+    "edition": "2026-12-11",
+    "minutes": 90,
+    "questions": 50,
+    "sha256": "902a821c4d130540c01dfea8f2d13edc590eb7cb7d7ac1a35c333f667efc21c9"
+  },
+  "tomokgisa": {
+    "bytes": 215976,
+    "edition": "2026-12-11",
+    "minutes": 180,
+    "questions": 120,
+    "sha256": "a88f2553888c9d22829363cc26355b57c20f76b0f89fb7b8dc41cea62a3df116"
+  },
+  "wodeupeuroseseo": {
+    "bytes": 150672,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "8a92450220de4d943da41453b07e4139202e46608fe0a2ee3c3030515fa5212a"
+  },
+  "yangsigjorigineungsa": {
+    "bytes": 148273,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "af9d9116b216b3cb17a7431dea883274ae3965bd61c6c109a91a9a22ab4a006d"
+  },
+  "yongjeopgineungsa": {
+    "bytes": 158748,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "9a1706b8b55967119c823669de6c9a46a02800b29f0e4179b186059ec07effe4"
+  }
+}

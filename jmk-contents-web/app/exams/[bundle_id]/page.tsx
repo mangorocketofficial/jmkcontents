@@ -5,8 +5,9 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { extractAppLegalInfo } from '@/lib/utils'
 import { getExamStoreLinks } from '@/lib/exam-store-links'
+import { getMockExam } from '@/lib/mock-exam'
 import { appStoreUrl, googlePlayUrl, storeApps } from '@/lib/store-catalog'
-import { Apple, Play, Smartphone } from 'lucide-react'
+import { Apple, Download, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
 import { countQuestions, getCertContent, type CertContent, certTitle } from '@/lib/cert-content'
@@ -105,6 +106,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
   const privacyPolicyUrl = descriptionInfo.privacyPolicyUrl || fullDescriptionInfo.privacyPolicyUrl
 
   const multiSubject = cert ? cert.subjects.length > 1 : false
+  const mockExam = cert && getMockExam(bundle_id)
 
   return (
     <div>
@@ -124,6 +126,22 @@ export default async function ExamPage({ params }: ExamPageProps) {
       {cert ? (
         <>
           <CertTabs slug={bundle_id} active="questions" />
+          {mockExam && ('notice' in mockExam ? (
+            <p className="mb-4 rounded-md border bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
+              {mockExam.notice}
+            </p>
+          ) : (
+            <div className="mb-4 flex flex-wrap items-center gap-3 rounded-md border bg-emerald-50/60 p-3 dark:bg-emerald-950/30">
+              <Button asChild variant="outline">
+                <a href={`/mock-exams/${bundle_id}.pdf`} download>
+                  <Download aria-hidden="true" />
+                  모의고사 1회분 PDF 다운로드
+                </a>
+              </Button>
+              <span className="text-xs text-muted-foreground">{`${mockExam.questions}문항 · 정답·해설 포함`}</span>
+            </div>
+          ))}
+
           <table className="w-full text-sm">
             <thead className="border-b bg-muted/40 text-xs text-muted-foreground">
               <tr>
