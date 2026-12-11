@@ -1,9 +1,10 @@
+export const dynamic = 'force-static'
 import type { MetadataRoute } from 'next'
-import { getApps } from '@/lib/content'
+import { getAppsWithConceptCounts } from '@/lib/content'
 import { getCertContent, getCertSlugs } from '@/lib/cert-content'
 import { SITE_URL } from '@/lib/site'
 
-export const revalidate = 3600
+
 
 function createStaticEntries(): MetadataRoute.Sitemap {
   const now = new Date()
@@ -39,6 +40,8 @@ function createStaticEntries(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
+    { url: `${SITE_URL}/apps`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${SITE_URL}/privacy/the-sori`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
     {
       url: `${SITE_URL}/privacy`,
       lastModified: now,
@@ -88,7 +91,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticEntries = [...createStaticEntries(), ...(await createCertEntries())]
 
   try {
-    const apps = await getApps()
+    const apps = await getAppsWithConceptCounts()
     const examEntries = apps.flatMap((app) => {
       const lastModified = app.updated_at || app.created_at || new Date()
 
@@ -99,12 +102,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'weekly' as const,
           priority: 0.8,
         },
-        {
+        ...(app.app_category !== '공무원 시험' || app.conceptCount > 0 ? [{
           url: `${SITE_URL}/exams/${app.bundle_id}/concepts`,
           lastModified,
           changeFrequency: 'weekly' as const,
           priority: 0.7,
-        },
+        }] : []),
       ]
     })
 

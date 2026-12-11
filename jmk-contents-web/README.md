@@ -152,3 +152,9 @@ Proxy: Enabled
 - Email: bombezzang2607@gmail.com
 - Website: jmkcontents.com
 end
+
+## Cloudflare Pages 공개 사이트
+
+Pages의 루트 디렉터리는 `jmk-contents-web`, 빌드 명령은 `npm run build:pages`, 출력 디렉터리는 `.pages-build/out`이다. Node.js 22 이상을 사용한다. 공개 사이트 빌드는 저장소의 종목 자료와 `cloudflare/published.json`을 읽는다. 빌드 마지막에 사이트맵, 종목별 문항, canonical, 광고 파일, 404 파일 및 Pages 용량 한도를 검증한다.
+
+Firestore 공개 데이터를 갱신할 때는 프로젝트 읽기 권한이 있는 Google Application Default Credentials로 `npm run snapshot:pages`를 실행하고 변경된 공개 스냅샷을 검토한 뒤 커밋한다. 웹 요청과 Pages 빌드에는 Firebase 자격 증명이 필요 없다. 관리자와 문의 서버는 기존 Next.js 소스에 보존되어 있고, 공개 사이트의 문의 경로는 지원 이메일로 연결된다.

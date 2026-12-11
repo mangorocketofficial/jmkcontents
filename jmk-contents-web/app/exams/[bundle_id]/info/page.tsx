@@ -6,6 +6,7 @@ import { CertAppBanner } from '@/components/CertAppBanner'
 import { getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { formatRange, getExamInfo, groupRounds, type ExamRound } from '@/lib/exam-info'
 import { SITE_URL } from '@/lib/site'
+import { getMockExam } from '@/lib/mock-exam'
 
 interface PageProps {
   params: Promise<{ bundle_id: string }>
@@ -116,6 +117,10 @@ export default async function ExamInfoPage({ params }: PageProps) {
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
   const { exam } = cert
+  const mockExam = getMockExam(bundle_id)
+  const writtenQuestions = mockExam && 'questions' in mockExam ? mockExam.questions : exam.question_count
+  const writtenMinutes = mockExam && 'questions' in mockExam ? mockExam.minutes : exam.time_limit_min
+  const showEstimatedWeights = cert.weights_are_question_counts && writtenQuestions === exam.question_count
   const isSocialWorkerExam = bundle_id === 'sahoebogjisa1geup'
   const subjects = cert.subjects.length > 1 ? cert.subjects : ['']
 
@@ -137,9 +142,9 @@ export default async function ExamInfoPage({ params }: PageProps) {
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
         <dl className="grid grid-cols-[8rem_1fr] gap-y-2 border p-5">
           <dt className="text-muted-foreground">문항 수</dt>
-          <dd>{cert.question_count_text || `${exam.question_count}문항 (객관식)`}</dd>
+          <dd>{cert.question_count_text || `${writtenQuestions}문항 (객관식)`}</dd>
           <dt className="text-muted-foreground">시험 시간</dt>
-          <dd>{cert.time_text || `${exam.time_limit_min}분`}</dd>
+          <dd>{cert.time_text || `${writtenMinutes}분`}</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
             {isSocialWorkerExam ? (
@@ -325,7 +330,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                       ) : (
                         <span>{unit.name}</span>
                       )}
-                      {cert.weights_are_question_counts && unit.weight > 0 && (
+                      {showEstimatedWeights && unit.weight > 0 && (
                         <span className="shrink-0 text-sm text-muted-foreground">약 {unit.weight}문항</span>
                       )}
                     </li>
@@ -335,9 +340,9 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </div>
           )
         })}
-        {cert.weights_are_question_counts && (
+        {showEstimatedWeights && (
           <p className="text-sm text-muted-foreground">
-            단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.
+            {cert.outline_weights_note || '단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.'}
           </p>
         )}
       </section>

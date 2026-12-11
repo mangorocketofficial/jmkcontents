@@ -8,9 +8,10 @@ export function Header() {
           <span className="text-xl font-bold">JMK Contents</span>
           <span className="hidden text-xs text-muted-foreground sm:inline">자격증 필기 공부방</span>
         </Link>
-        <nav className="flex gap-4 text-sm">
+        <nav className="flex flex-wrap justify-end gap-x-3 gap-y-1 text-sm">
           <Link href="/exams" className="hover:underline">종목 목록</Link>
           <Link href="/concepts" className="hover:underline">핵심개념</Link>
+          <Link href="/apps" className="hover:underline">앱 다운로드</Link>
           <Link href="/support" className="hover:underline">지원</Link>
         </nav>
       </div>

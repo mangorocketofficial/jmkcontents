@@ -1,10 +1,13 @@
+import { getSiteExams } from '@/lib/site-menu'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { extractAppLegalInfo } from '@/lib/utils'
 import { getExamStoreLinks } from '@/lib/exam-store-links'
-import { Apple, Play, Smartphone } from 'lucide-react'
+import { getMockExam } from '@/lib/mock-exam'
+import { appStoreUrl, googlePlayUrl, storeApps } from '@/lib/store-catalog'
+import { Apple, Download, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
 import { countQuestions, getCertContent, type CertContent, certTitle } from '@/lib/cert-content'
@@ -14,6 +17,10 @@ interface ExamPageProps {
   params: Promise<{
     bundle_id: string
   }>
+}
+
+export async function generateStaticParams() {
+  return (await getSiteExams()).map(row => ({ bundle_id: row.slug }))
 }
 
 export const revalidate = 3600
@@ -42,17 +49,20 @@ export async function generateMetadata({ params }: ExamPageProps) {
     return { title: '시험을 찾을 수 없습니다' }
   }
 
+  const civilExam = app.app_category === '공무원 시험'
+  const generalRoom = civilExam || Boolean(app.official_exam_guide)
   return {
     title: cert
       ? `${certTitle(cert)} 예상문제·핵심요약·시험 정보 - JMK Contents`
-      : `${app.app_name} - 핵심개념 - JMK Contents`,
+      : `${app.app_name} - ${generalRoom ? '필기 공부방' : '핵심개념'} - JMK Contents`,
     description: cert
       ? `${certTitle(cert)} 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
-      : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
+      : generalRoom ? app.description : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
+    alternates: { canonical: `/exams/${bundle_id}` },
     openGraph: {
-      title: `${app.app_name} 자격증 시험 학습`,
-      description: `${app.app_name_full || app.app_name} 핵심개념`,
-      url: `https://jmkcontents.com/exams/${bundle_id}`,
+      title: `${app.app_name} ${civilExam ? '시험 학습' : '자격증 시험 학습'}`,
+      description: generalRoom ? app.description : `${app.app_name_full || app.app_name} 핵심개념`,
+      url: `https://www.jmkcontents.com/exams/${bundle_id}`,
       type: 'website',
       ...(app.icon_url ? { images: [{ url: app.icon_url }] } : {}),
     },
@@ -72,12 +82,25 @@ export default async function ExamPage({ params }: ExamPageProps) {
     notFound()
   }
 
+  const civilExam = app.app_category === '공무원 시험'
   const storeLinks = getExamStoreLinks(bundle_id, {
     catalog: app.app_store_url,
     ios: cert?.ios_url,
     android: app.google_play_url,
     toss: app.toss_miniapp_url,
   })
+  const featuredStoreIds = new Set(storeLinks.flatMap(link => {
+    const url = new URL(link.href)
+    if (link.platform === 'ios') return url.pathname.match(/id(\d+)\/?$/)?.slice(1) ?? []
+    if (link.platform === 'android') return [url.searchParams.get('id')]
+    return []
+  }))
+  const relatedStoreApps = storeApps.filter(entry => entry.exam === bundle_id).flatMap(entry => {
+    const ios = entry.ios && !featuredStoreIds.has(entry.ios) ? appStoreUrl(entry.ios, entry.iosRegion) : null
+    const android = entry.android && !featuredStoreIds.has(entry.android) ? googlePlayUrl(entry.android) : null
+    return ios || android ? [{ name: entry.name, ios, android }] : []
+  })
+  const hasAppDownloads = storeLinks.length > 0 || relatedStoreApps.length > 0
   const tossSearchOnly = bundle_id === 'jigechaunjeongineungsa'
     && !storeLinks.some((link) => link.platform === 'toss')
   const descriptionInfo = extractAppLegalInfo(app.description)
@@ -86,6 +109,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
   const privacyPolicyUrl = descriptionInfo.privacyPolicyUrl || fullDescriptionInfo.privacyPolicyUrl
 
   const multiSubject = cert ? cert.subjects.length > 1 : false
+  const mockExam = cert && getMockExam(bundle_id)
 
   return (
     <div>
@@ -105,6 +129,23 @@ export default async function ExamPage({ params }: ExamPageProps) {
       {cert ? (
         <>
           <CertTabs slug={bundle_id} active="questions" />
+          {mockExam && ('notice' in mockExam ? (
+            <p className="mb-4 rounded-md border bg-muted/30 px-3 py-2 text-sm text-muted-foreground">
+              {mockExam.notice}
+            </p>
+          ) : (
+            <div className="mb-4 flex flex-wrap items-center gap-3 rounded-md border bg-emerald-50/60 p-3 dark:bg-emerald-950/30">
+              <Button asChild variant="outline">
+                <a href={`/mock-exams/${bundle_id}.pdf`} download>
+                  <Download aria-hidden="true" />
+                  모의고사 1회분 PDF 다운로드
+                </a>
+              </Button>
+              <span className="text-xs text-muted-foreground">{`${mockExam.questions}문항 · 정답·해설 포함`}</span>
+              {mockExam.scope && <p className="w-full text-xs text-muted-foreground">{mockExam.scope}</p>}
+            </div>
+          ))}
+
           <table className="w-full text-sm">
             <thead className="border-b bg-muted/40 text-xs text-muted-foreground">
               <tr>
@@ -117,7 +158,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
               </tr>
             </thead>
             <tbody>
-              {storeLinks.length > 0 && (
+              {hasAppDownloads && (
                 <tr className="border-b bg-muted/30">
                   <td className="px-2 py-2 text-center text-xs font-bold text-emerald-700">공지</td>
                   <td colSpan={multiSubject ? 3 : 2} className="px-2 py-2">
@@ -147,7 +188,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
             단원 {cert.units.length}개, 예상문제 {countQuestions(cert).toLocaleString()}문항. 모든 문항에 정답과 해설이 있습니다.
           </p>
         </>
-      ) : (
+      ) : !civilExam && concepts.length > 0 ? (
         <ul className="border-t border-foreground text-sm">
           <li className="border-b px-2 py-2">
             <Link href={`/exams/${bundle_id}/concepts`} className="hover:underline">
@@ -156,25 +197,43 @@ export default async function ExamPage({ params }: ExamPageProps) {
             <span className="text-xs font-bold text-emerald-700">[{concepts.length}]</span>
           </li>
         </ul>
+      ) : null}
+
+      {civilExam && (
+        <section className="mb-4 space-y-2 border-t border-foreground pt-3 text-sm">
+          <h2 className="font-bold">학습 범위</h2>
+          {!cert && app.categories?.length ? <p>{app.categories.join(' · ')}</p> : null}
+          {fullDescriptionInfo.cleanedText && (
+            <p className="whitespace-pre-wrap leading-relaxed text-muted-foreground">{fullDescriptionInfo.cleanedText}</p>
+          )}
+          {app.official_exam_guide && (
+            <a href={app.official_exam_guide.url} className="inline-block underline underline-offset-4">
+              {app.official_exam_guide.name}
+            </a>
+          )}
+        </section>
       )}
 
-      {!cert && fullDescriptionInfo.cleanedText && (
+      {!cert && !civilExam && fullDescriptionInfo.cleanedText && (
         <section className="mt-8">
           <h2 className="border-b pb-1.5 text-sm font-bold">시험 소개</h2>
           <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-muted-foreground">
             {fullDescriptionInfo.cleanedText}
           </p>
+          {app.official_exam_guide && (
+            <a href={app.official_exam_guide.url} className="mt-2 inline-block text-sm underline underline-offset-4">
+              {app.official_exam_guide.name}
+            </a>
+          )}
         </section>
       )}
 
       {/* App Download - Secondary CTA */}
-      {(storeLinks.length > 0 || tossSearchOnly || termsOfUseUrl || privacyPolicyUrl) && <section id="app-download" className="mt-10 scroll-mt-6">
+      {(hasAppDownloads || tossSearchOnly || termsOfUseUrl || privacyPolicyUrl) && <section id="app-download" className="mt-10 scroll-mt-6">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle>{storeLinks.length > 0 || tossSearchOnly ? "기출문제 앱 이용하기" : "앱 정보"}</CardTitle>
-            <CardDescription>
-              {app.app_name} 기출문제를 앱에서 풀어보세요
-            </CardDescription>
+            <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
+            {!civilExam && <CardDescription>{app.app_name} 시험을 앱으로 준비하세요</CardDescription>}
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex flex-wrap items-center gap-4">
@@ -187,7 +246,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
                   <Button key={platform} asChild variant="outline" className="min-h-11">
                     <a href={href} target="_blank" rel="noopener noreferrer" data-store={platform}>
                       <Icon aria-hidden="true" />
-                      {label}
+                      {platform === 'ios' && new URL(href).pathname.startsWith('/us/') ? '미국 App Store에서 보기' : label}
                     </a>
                   </Button>
                 )
@@ -201,6 +260,18 @@ export default async function ExamPage({ params }: ExamPageProps) {
                 </span>
               )}
             </div>
+
+            {relatedStoreApps.length > 0 && (
+              <ul className="divide-y text-sm">
+                {relatedStoreApps.map(entry => (
+                  <li key={entry.ios || entry.android} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2">
+                    <span className="font-medium">{entry.name}</span>
+                    {entry.ios && <a href={entry.ios} className="underline underline-offset-4">App Store</a>}
+                    {entry.android && <a href={entry.android} className="underline underline-offset-4">Google Play</a>}
+                  </li>
+                ))}
+              </ul>
+            )}
 
             {tossSearchOnly && (
               <details className="rounded-md border bg-background px-4 py-3 text-sm">

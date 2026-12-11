@@ -1,3 +1,5 @@
+export const metadata = { alternates: { canonical: '/' } }
+
 import Link from 'next/link'
 import { getCertContent } from '@/lib/cert-content'
 import { getSiteExams } from '@/lib/site-menu'

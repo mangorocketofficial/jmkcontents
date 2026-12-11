@@ -20,6 +20,11 @@ const KCA = { name: '한국커피협회', url: 'https://www.kcoffee.or.kr' }
 // existing: 사이트(Firestore)에 이미 있는 종목(참고용 표시). icon: 9.2 앱의 App Store 아이콘.
 // okStatuses: 올릴 예상문제의 검수 상태(기본 ok). dropUnusedUnits: 비중 0이고 예상문제가 없는 최상위 단원을 뺀다.
 // passRule: 'per_subject'(과목당 40점·평균 60점) 또는 'total'(전체 60점). 없으면 과목이 둘 이상일 때 per_subject로 본다.
+const CIVIL_SERVICE = {
+  name: '인사혁신처',
+  url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
+}
+
 const CERTS = [
   { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/e8/f3/8ee8f32c-e1db-95bd-0653-06369648b17e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
@@ -96,6 +101,73 @@ const CERTS = [
   // 빅데이터분석기사 필기: 새 앱이 심사 중(2026-12-09 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
   { cert: 'bigdata', slug: 'bigdata', name: '빅데이터분석기사 필기', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
+  { cert: 'graphics', slug: 'computer-graphics', name: '컴퓨터그래픽기능사', category: '기능사',
+    authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7796' },
+    keepCatalog: true, requireExplanation: true, passRule: 'total',
+    info: { outline_weights_note: '단원별 배분은 9.2 앱 문제은행의 연습용 기준입니다.' },
+  },
+  { cert: 'energy', slug: 'eneojigwanrigineungsa', name: '에너지관리기능사', category: '기능사',
+    authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7761' },
+    keepCatalog: true, requireExplanation: true, passRule: 'total',
+    info: { outline_weights_note: '단원별 배분은 9.2 앱 문제은행의 연습용 기준입니다.' },
+  },
+  { cert: 'hygiene', slug: 'saneobwisaenggwanrigisa', name: '산업위생관리기사', category: '기사',
+    authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=1472' },
+    keepCatalog: true, requireExplanation: true, passRule: 'per_subject',
+    subjectNames: { 작업위생측정및평가: '작업위생측정 및 평가', 물리적유해인자관리: '물리적 유해인자 관리' },
+    info: { outline_weights_note: '과목당 20문항입니다. 과목 안 단원별 배분은 9.2 앱 문제은행의 연습용 기준입니다.' },
+  },
+  { cert: 'realtor', slug: 'gonginjunggaesa', name: '공인중개사', category: '기타전문자격증',
+    authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?gId=36&id=crf00503s02&jmCd=9630&jmInfoDivCcd=B0' },
+    keepCatalog: true, requireExplanation: true, passRule: 'per_subject', okStatuses: ['verified'],
+    mock: {
+      counts: { 부동산학개론: 40, '민법 및 민사특별법': 40, '공인중개사법령 및 중개실무': 40, 부동산공법: 40, '부동산공시법 및 부동산세법': 40 },
+      scope: '1차 80문항 · 2차 120문항. 과목별로 40문항씩, 세부 주제는 앱 문제은행 범위에서 구성했습니다.',
+      minutes: 250,
+      choiceCount: 5,
+      sessions: [
+        { heading: '1차', minutes: 100, subjects: ['부동산학개론', '민법 및 민사특별법'] },
+        { heading: '2차 1교시', minutes: 100, subjects: ['공인중개사법령 및 중개실무', '부동산공법'] },
+        { heading: '2차 2교시', minutes: 50, subjects: ['부동산공시법 및 부동산세법'] },
+      ],
+      // 배포본의 E<과목>-<주제>-<번호>에서 감정평가론과 세법의 출제 비중을 반영한다.
+      topicCounts: { 부동산학개론: { 'E0-5-': 6 }, '부동산공시법 및 부동산세법': { 'E4-4-': 8, 'E4-5-': 8 } },
+    },
+    info: {
+      exam_label: '',
+      question_count_text: '1차 2과목 80문항, 2차 3과목 120문항입니다. 모두 5지선다형으로 과목당 40문항입니다.',
+      time_text: '1차 100분, 2차 1교시 100분, 2차 2교시 50분',
+      pass_text: '1차와 2차 각각 과목당 40점 이상이면서 전 과목 평균 60점 이상입니다.',
+    },
+  },
+  { cert: 'civil_admin', slug: 'civil-service-grade-9', name: '9급 공무원 일반행정', category: '공무원 시험',
+    authority: CIVIL_SERVICE, keepCatalog: true, requireExplanation: true,
+    mock: { counts: { 국어: 25, 영어: 25, 행정법총론: 25, 행정학개론: 25 },
+      scope: '2027년 일반행정 필기 과목 기준 · 과목당 25문항' },
+    info: {
+      question_count_text: '2027년부터 국어·영어·행정법총론·행정학개론 각 25문항, 총 100문항. 한국사는 한국사능력검정시험 3급 이상으로 대체됩니다.',
+      pass_text: '필기 합격선은 모집 구분과 선발 인원에 따라 달라집니다. 해당 연도 시험 공고를 확인하세요.',
+    },
+  },
+  { cert: 'civil_english', slug: 'civil-service-english', name: '9급 공무원 영어', category: '공무원 시험',
+    authority: CIVIL_SERVICE, keepCatalog: true, requireExplanation: true,
+    mock: { counts: { 영어: 25 }, scope: '2027년 기준 영어 과목 25문항', practiceTime: true },
+    info: {
+      question_count_text: '영어는 2027년부터 25문항입니다. 이 공부방은 영어 과목 예상문제를 제공합니다.',
+      time_text: '9급 공채 필기 전체 110분. 영어 모의고사의 권장 풀이 시간은 28분입니다.',
+      pass_text: '영어는 공통과목입니다. 필기 합격은 전체 시험 기준을 따릅니다.',
+    },
+  },
+  { cert: 'fire_intro', slug: 'sobanggongmuwon', name: '소방공무원', category: '공무원 시험',
+    authority: { name: '소방청', url: 'https://www.nfa.go.kr/nfa/news/notice/?cntId=729&mode=view&pageIdx=5' },
+    keepCatalog: true, requireExplanation: true,
+    mock: { counts: { 소방학개론: 25, 소방관계법규: 25 }, scope: '소방학개론·소방관계법규 각 25문항', practiceTime: true, minutes: 50 },
+    info: {
+      question_count_text: '공개경쟁채용 필기는 소방학개론·소방관계법규·행정법총론으로 구성됩니다. 이 공부방의 모의고사는 앞의 두 과목 각 25문항으로 구성했습니다.',
+      time_text: '공부방의 두 과목 모의고사는 50분 풀이를 권장합니다. 실제 시험 시간은 소방청 채용 공고를 확인하세요.',
+      pass_text: '채용 필기 합격 결정 기준은 응시하는 시험의 소방청 공고를 확인하세요.',
+    },
+  },
 ]
 
 const certAppsDir = process.argv[2]
@@ -133,7 +205,12 @@ for (const entry of CERTS) {
   const appDir = path.join(certAppsDir, 'apps', entry.cert)
   const dbPath = path.join(appDir, 'content.db')
   const config = readFileSync(path.join(appDir, 'config.yaml'), 'utf8')
+  const examFile = path.join(examsDir, `${entry.slug}.json`)
+  const existing = existsSync(examFile) ? JSON.parse(readFileSync(examFile, 'utf8')) : null
   const appStoreId = entry.storePending ? '' : configValue(config, 'app_store_id').replace(/^'|'$/g, '')
+  const iosUrl = entry.keepCatalog ? existing?.app?.app_store_url || ''
+    : appStoreId ? `https://apps.apple.com/kr/app/id${appStoreId}` : ''
+  if (entry.keepCatalog && !existing) throw new Error(`누락된 공개 종목 설정: ${examFile}`)
 
   const okList = (entry.okStatuses || ['ok']).map((status) => `'${status}'`).join(', ')
   const units = query(dbPath, 'SELECT id, parent_id, subject, name, weight FROM units ORDER BY sort_order, id')
@@ -143,6 +220,7 @@ for (const entry of CERTS) {
     FROM questions q
     LEFT JOIN explanations e ON e.question_id = q.id
     WHERE q.source = 'expected' AND q.review_status IN (${okList}) AND q.unit_id IS NOT NULL
+      ${entry.requireExplanation ? "AND length(trim(e.answer_basis)) > 0" : ''}
       AND NOT EXISTS (SELECT 1 FROM media m WHERE m.question_id = q.id)
       AND NOT EXISTS (SELECT 1 FROM choices c WHERE c.question_id = q.id
                       AND (c.image_path IS NOT NULL OR c.body IS NULL))
@@ -165,8 +243,8 @@ for (const entry of CERTS) {
     || expectedUnitIds.has(unit.id) || units.some((sub) => sub.parent_id === unit.id && expectedUnitIds.has(sub.id)))
   const exported = topUnits.map((unit) => ({
     id: unit.id,
-    name: unit.name,
-    subject: unit.subject || '',
+    name: entry.keepCatalog ? unit.name.replace(/ 기출$/, '') : unit.name,
+    subject: entry.subjectNames?.[unit.subject] || unit.subject || '',
     weight: unit.weight || 0,
     subunits: units.filter((sub) => sub.parent_id === unit.id).map((sub) => ({ id: sub.id, name: sub.name })),
     questions: [],
@@ -197,7 +275,8 @@ for (const entry of CERTS) {
   }
 
   const withQuestions = exported.filter((unit) => unit.questions.length > 0)
-  const questionCount = Number(configValue(config, 'question_count')) || 0
+  const questionCount = entry.mock ? Object.values(entry.mock.counts).reduce((sum, count) => sum + count, 0)
+    : Number(configValue(config, 'question_count')) || 0
   const weightSum = topUnits.reduce((sum, unit) => sum + (unit.weight || 0), 0)
 
   const data = {
@@ -208,21 +287,23 @@ for (const entry of CERTS) {
     authority: entry.authority,
     exam: {
       question_count: questionCount,
-      time_limit_min: Number(configValue(config, 'time_limit_min')) || 0,
+      time_limit_min: entry.mock?.minutes || Number(configValue(config, 'time_limit_min')) || 0,
       pass_count: Number(configValue(config, 'pass_count')) || 0,
     },
     // 단원 비중의 합이 문항 수와 같을 때만 "단원별 출제 문항 수"로 보여 준다.
     pass_rule: entry.passRule || (topUnits.some((unit) => unit.subject) && new Set(topUnits.map((unit) => unit.subject)).size > 1 ? 'per_subject' : 'total'),
     weights_are_question_counts: questionCount > 0 && weightSum === questionCount,
-    ios_url: appStoreId ? `https://apps.apple.com/kr/app/id${appStoreId}` : '',
-    subjects: [...new Set(topUnits.map((unit) => unit.subject).filter(Boolean))],
-    outline: topUnits.map((unit) => ({
+    ios_url: iosUrl,
+    subjects: [...new Set(exported.map((unit) => unit.subject).filter(Boolean))],
+    outline: exported.map((unit) => ({
       id: unit.id,
       name: unit.name,
       subject: unit.subject || '',
       weight: unit.weight || 0,
     })),
     units: withQuestions,
+    ...(entry.mock && { mock_exam: entry.mock }),
+    ...entry.info,
   }
   if (entry.includeReviewMaterials) {
     data.ox = query(dbPath, 'SELECT id, statement, answer, explanation FROM ox ORDER BY id')
@@ -234,16 +315,13 @@ for (const entry of CERTS) {
   console.log(`${entry.slug}: 단원 ${withQuestions.length}개, 문항 ${total}개${skipped ? `, 제외 ${skipped}개` : ''}`)
 
   // 공개 앱이 없는 동안 종목 목록과 공부방은 필기 콘텐츠 파일만 사용한다.
-  if (entry.storePending) continue
+  if (entry.storePending || entry.keepCatalog) continue
 
   // 종목 기록(data/exams/<slug>.json)의 앱 정보를 9.2 앱 것으로 맞춘다.
   // 이 파일의 값은 Firestore의 같은 종목 기록보다 우선한다(lib/content.ts의 mergeApps).
   // 파일이 이미 있으면 핵심개념 등 나머지는 그대로 두고 앱 정보만 덮어쓴다.
-  const examFile = path.join(examsDir, `${entry.slug}.json`)
   const stamp = '2026-11-25T00:00:00.000Z'
-  const stored = existsSync(examFile)
-    ? JSON.parse(readFileSync(examFile, 'utf8'))
-    : {
+  const stored = existing ?? {
         app: {
           bundle_id: entry.slug,
           app_category: entry.category,
