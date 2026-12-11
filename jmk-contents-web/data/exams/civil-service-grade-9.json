@@ -1,0 +1,23 @@
+{
+  "app": {
+    "bundle_id": "civil-service-grade-9",
+    "app_name": "9급 공무원 일반행정",
+    "app_category": "공무원 시험",
+    "status": "published",
+    "description": "국가직 9급 일반행정 시험의 필기 과목과 제도 변경을 확인할 수 있습니다.",
+    "description_full": "2026년까지 일반행정 필기는 국어·영어·한국사·행정법총론·행정학개론으로 구성됩니다. 2027년부터 한국사는 한국사능력검정시험 3급 이상으로 대체되며, 나머지 네 과목은 각 25문항입니다. 필기시험은 총 100문항, 110분입니다. 일반행정 앱은 출시 준비 중입니다.",
+    "categories": [
+      "국어",
+      "영어",
+      "행정법총론",
+      "행정학개론"
+    ],
+    "official_exam_guide": {
+      "name": "인사혁신처 2027년 9급 공채 개편 안내",
+      "url": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3"
+    },
+    "created_at": "2026-12-11T00:00:00.000Z",
+    "updated_at": "2026-12-11T00:00:00.000Z"
+  },
+  "concepts": []
+}

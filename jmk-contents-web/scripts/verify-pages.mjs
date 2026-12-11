@@ -12,11 +12,21 @@ const jsonDir = dir => readdirSync(dir).filter(file => file.endsWith('.json')).m
 const { apps, concepts } = JSON.parse(read('cloudflare/published.json'))
 assert(apps.length > 0 && concepts.length > 0)
 const local = jsonDir('data/exams').filter(row => row.app.status === 'published')
-const published = new Set([...apps, ...local.map(row => row.app)].map(app => app.bundle_id))
-const conceptIds = new Set([...concepts, ...local.flatMap(row => row.concepts)].map(c => c.app_id + ':' + c.id))
-for (const slug of published) {
+const published = new Map([...apps, ...local.map(row => row.app)].map(app => [app.bundle_id, app]))
+const publicConcepts = [...concepts, ...local.flatMap(row => row.concepts)]
+const conceptIds = new Set(publicConcepts.map(c => c.app_id + ':' + c.id))
+const appsWithConcepts = new Set(publicConcepts.map(row => row.app_id))
+for (const [slug, app] of published) {
   expected.add('/exams/' + slug)
-  expected.add('/exams/' + slug + '/concepts')
+  if (app.app_category !== '공무원 시험' || appsWithConcepts.has(slug)) expected.add('/exams/' + slug + '/concepts')
+}
+assert(html('/exams').includes('공무원 시험'))
+for (const slug of ['sobanggongmuwon', 'civil-service-english', 'civil-service-grade-9']) {
+  assert(html('/exams').includes('href="/exams/' + slug + '"'), slug)
+  const app = published.get(slug)
+  const landing = html('/exams/' + slug)
+  assert(landing.includes(app.official_exam_guide.name), slug)
+  if (app.app_store_url) assert(landing.includes(app.app_store_url), slug)
 }
 assert(html('/concepts').includes(conceptIds.size.toLocaleString('en-US')), 'Concept count mismatch')
 let questions = 0

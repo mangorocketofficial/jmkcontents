@@ -62,7 +62,7 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
                     <Link href={base} className={linkClass(active)}>
                       {exam.name}
                     </Link>
-                    {active && (
+                    {active && (exam.hasCert || exam.hasConcepts) && (
                       <ul className="mb-1 ml-3 border-l pl-1 text-xs text-muted-foreground">
                         {exam.hasCert && (
                           <>

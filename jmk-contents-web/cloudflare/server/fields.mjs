@@ -4,7 +4,7 @@ export const sections = {
   contacts: { collection: 'contact_submissions', label: '문의함', title: 'subject', fields: { status: ['처리 상태', ['pending','in_progress','resolved']] } },
   apps: { collection: 'apps', label: '앱', title: 'app_name', fields: {
     app_name: ['앱 이름', text, true], app_name_full: ['전체 이름', text], description: ['설명', long], description_full: ['상세 설명', long],
-    app_category: ['자격증 분류', ['','기능사','산업기사','기사','컴퓨터자격증','기타전문자격증']], categories: ['과목 (쉼표로 구분)', list],
+    app_category: ['종목 분류', ['','기능사','산업기사','기사','컴퓨터자격증','기타전문자격증','공무원 시험']], categories: ['과목 (쉼표로 구분)', list],
     status: ['공개 상태', ['draft','published','archived']], is_featured: ['추천 앱', flag],
     app_store_url: ['App Store 주소', url], google_play_url: ['Google Play 주소', url], toss_miniapp_url: ['토스 주소', url], icon_url: ['아이콘 주소', url],
   } },

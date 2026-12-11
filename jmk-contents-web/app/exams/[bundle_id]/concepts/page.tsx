@@ -1,4 +1,4 @@
-import { getApps } from '@/lib/content'
+import { getAppsWithConceptCounts } from '@/lib/content'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
@@ -13,7 +13,9 @@ interface ConceptsPageProps {
 }
 
 export async function generateStaticParams() {
-  return (await getApps()).map(row => ({ bundle_id: row.bundle_id }))
+  return (await getAppsWithConceptCounts())
+    .filter(row => row.app_category !== '공무원 시험' || row.conceptCount > 0)
+    .map(row => ({ bundle_id: row.bundle_id }))
 }
 
 export const revalidate = 3600
@@ -51,7 +53,7 @@ export default async function ConceptsPage({ params }: ConceptsPageProps) {
     getCertContent(bundle_id),
   ])
 
-  if (!app) {
+  if (!app || (app.app_category === '공무원 시험' && concepts.length === 0)) {
     notFound()
   }
 

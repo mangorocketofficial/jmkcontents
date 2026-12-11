@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "sobanggongmuwon",
+    "app_name": "소방공무원",
+    "app_category": "공무원 시험",
+    "status": "published",
+    "description": "소방학개론과 소방관계법규 학습 자료입니다.",
+    "description_full": "소방공무원 공개경쟁채용 필기의 전공 과목은 소방학개론, 소방관계법규, 행정법총론입니다. 이 공부방에서 연결하는 앱은 소방학개론과 소방관계법규를 다룹니다.",
+    "categories": [
+      "소방학개론",
+      "소방관계법규"
+    ],
+    "official_exam_guide": {
+      "name": "소방청 채용시험 공고",
+      "url": "https://www.nfa.go.kr/nfa/news/notice/?cntId=729&mode=view&pageIdx=5"
+    },
+    "created_at": "2026-12-11T00:00:00.000Z",
+    "updated_at": "2026-12-11T00:00:00.000Z",
+    "app_store_url": "https://apps.apple.com/kr/app/id6844893390"
+  },
+  "concepts": []
+}
