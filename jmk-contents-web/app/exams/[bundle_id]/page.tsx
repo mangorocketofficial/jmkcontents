@@ -50,17 +50,18 @@ export async function generateMetadata({ params }: ExamPageProps) {
   }
 
   const civilExam = app.app_category === '공무원 시험'
+  const generalRoom = civilExam || Boolean(app.official_exam_guide)
   return {
     title: cert
       ? `${certTitle(cert)} 예상문제·핵심요약·시험 정보 - JMK Contents`
-      : `${app.app_name} - ${civilExam ? '필기 공부방' : '핵심개념'} - JMK Contents`,
+      : `${app.app_name} - ${generalRoom ? '필기 공부방' : '핵심개념'} - JMK Contents`,
     description: cert
       ? `${certTitle(cert)} 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
-      : civilExam ? app.description : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
+      : generalRoom ? app.description : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
     alternates: { canonical: `/exams/${bundle_id}` },
     openGraph: {
       title: `${app.app_name} ${civilExam ? '시험 학습' : '자격증 시험 학습'}`,
-      description: civilExam ? app.description : `${app.app_name_full || app.app_name} 핵심개념`,
+      description: generalRoom ? app.description : `${app.app_name_full || app.app_name} 핵심개념`,
       url: `https://www.jmkcontents.com/exams/${bundle_id}`,
       type: 'website',
       ...(app.icon_url ? { images: [{ url: app.icon_url }] } : {}),
@@ -187,7 +188,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
             단원 {cert.units.length}개, 예상문제 {countQuestions(cert).toLocaleString()}문항. 모든 문항에 정답과 해설이 있습니다.
           </p>
         </>
-      ) : !civilExam ? (
+      ) : !civilExam && concepts.length > 0 ? (
         <ul className="border-t border-foreground text-sm">
           <li className="border-b px-2 py-2">
             <Link href={`/exams/${bundle_id}/concepts`} className="hover:underline">
@@ -219,6 +220,11 @@ export default async function ExamPage({ params }: ExamPageProps) {
           <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-muted-foreground">
             {fullDescriptionInfo.cleanedText}
           </p>
+          {app.official_exam_guide && (
+            <a href={app.official_exam_guide.url} className="mt-2 inline-block text-sm underline underline-offset-4">
+              {app.official_exam_guide.name}
+            </a>
+          )}
         </section>
       )}
 
@@ -227,7 +233,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
         <Card className="bg-muted/30">
           <CardHeader>
             <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
-            {!civilExam && <CardDescription>{app.app_name} 기출문제를 앱에서 풀어보세요</CardDescription>}
+            {!civilExam && <CardDescription>{app.app_name} 시험을 앱으로 준비하세요</CardDescription>}
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex flex-wrap items-center gap-4">

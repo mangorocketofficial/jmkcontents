@@ -198,7 +198,8 @@ def blueprint(cert):
 
 def choose_questions(cert, groups):
     slug = cert['slug']
-    choice_count = 5 if slug == 'sahoebogjisa1geup' else 4
+    mock = cert.get('mock_exam', {})
+    choice_count = mock.get('choiceCount', 5 if slug == 'sahoebogjisa1geup' else 4)
     seen = set()
     selection = []
     for subject, quota, units in groups:
@@ -215,12 +216,27 @@ def choose_questions(cert, groups):
             pools.append(unique)
         weights = [unit['weight'] for unit in units]
         capacity = [len(pool) for pool in pools]
-        if cert.get('mock_exam') and not any(weights):
+        if mock and not any(weights):
             weights = capacity
         quantities = allocate(quota, weights, capacity)
         selected = []
         for unit, pool, count in zip(units, pools, quantities):
             ranked = sorted(pool, key=lambda question: sha256(f'{slug}/form-1/{question["id"]}'.encode()).digest())
+            topic_counts = mock.get('topicCounts', {}).get(subject, {})
+            if topic_counts:
+                if len(units) != 1 or sum(topic_counts.values()) > count:
+                    raise ValueError(f'{subject}: 세부 주제 배정이 과목 구성과 일치하지 않습니다.')
+                topic_choices = []
+                for prefix, quantity in topic_counts.items():
+                    matches = [q for q in ranked if q['id'].startswith(prefix)]
+                    if len(matches) < quantity:
+                        raise ValueError(f'{subject}: {prefix} 적격 문항 {quantity}개가 필요합니다.')
+                    topic_choices.extend(matches[:quantity])
+                rest = [q for q in ranked if not q['id'].startswith(tuple(topic_counts))]
+                remaining = count - len(topic_choices)
+                if len(rest) < remaining:
+                    raise ValueError(f'{subject}: 나머지 주제에서 적격 문항 {remaining}개가 필요합니다.')
+                ranked = topic_choices + rest
             selected.extend((unit['id'], question) for question in ranked[:count])
         selected.sort(key=lambda pair: sha256(f'{slug}/order-1/{pair[1]["id"]}'.encode()).digest())
         selection.append((subject, selected))
@@ -268,8 +284,21 @@ def render(cert, groups, time_limit, selection, edition, target):
         paragraph(mock.get('scope', '공부방 예상문제를 시험 과목 배분에 맞춰 편집한 연습 시험지입니다.'), 'small'),
         summary_table(groups),
     ]
+    session_starts = {}
+    sessions = mock.get('sessions', [])
+    if sessions:
+        if [subject for session in sessions for subject in session['subjects']] != [subject for subject, _ in selection]:
+            raise ValueError('교시별 과목 순서가 모의고사 과목 순서와 일치하지 않습니다.')
+        if sum(session['minutes'] for session in sessions) != time_limit:
+            raise ValueError('교시별 시험 시간의 합이 전체 시험 시간과 일치하지 않습니다.')
+        session_starts = {session['subjects'][0]: session for session in sessions}
     numbered = []
     for subject, questions in selection:
+        if subject in session_starts:
+            session = session_starts[subject]
+            if numbered:
+                sections.append(PageBreak())
+            sections.append(paragraph(f'{session["heading"]} · {session["minutes"]}분', 'heading'))
         sections.append(paragraph(subject, 'heading'))
         for unit_id, question in questions:
             number = len(numbered) + 1
@@ -292,6 +321,9 @@ def render(cert, groups, time_limit, selection, edition, target):
         ('ROWBACKGROUNDS', (0, 0), (-1, -1), [PALE, colors.white]),
         ('GRID', (0, 0), (-1, -1), 0.35, RULE),
     ]))
+    if len(key) > 30:
+        table.setStyle(TableStyle([('TOPPADDING', (0, 0), (-1, -1), 1.5),
+                                   ('BOTTOMPADDING', (0, 0), (-1, -1), 1.5)]))
     sections.extend([table, paragraph('문항별 해설', 'heading')])
     for number, (unit_id, q) in enumerate(numbered, 1):
         url = f'{OUR_SITE}/exams/{slug}/questions/{unit_id}#{q["id"]}'

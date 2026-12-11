@@ -50,8 +50,30 @@
     "questions": 40,
     "sha256": "e9408c39661bf623944b97d27c889c92eec73651f1bbc8565f0a59eaade7d857"
   },
+  "computer-graphics": {
+    "bytes": 158192,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "67e53d33597b1efbdfd756aa022af4180a732b6342d6b5fe5d684080a9e8c34a"
+  },
+  "eneojigwanrigineungsa": {
+    "bytes": 148503,
+    "edition": "2026-12-11",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "75a9890e23f5d156749a6114c8167759c8cd87fe96fd737f198097275226ff81"
+  },
   "geonchuggisa": {
     "notice": "건축관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
+  },
+  "gonginjunggaesa": {
+    "bytes": 256125,
+    "edition": "2026-12-11",
+    "minutes": 250,
+    "questions": 200,
+    "scope": "1차 80문항 · 2차 120문항. 과목별로 40문항씩, 세부 주제는 앱 문제은행 범위에서 구성했습니다.",
+    "sha256": "2babb9c640aade00dd6a74386ea256d5817dae1df234b00ac7445889aaf406e6"
   },
   "gulchakgiunjeongineungsa": {
     "bytes": 148738,
@@ -188,6 +210,13 @@
     "minutes": 150,
     "questions": 100,
     "sha256": "b0a47a02f066b50af68472c9ef50ace543ac7ef87132e8d96f3c81a6acc3120d"
+  },
+  "saneobwisaenggwanrigisa": {
+    "bytes": 227947,
+    "edition": "2026-12-11",
+    "minutes": 150,
+    "questions": 100,
+    "sha256": "270d64a44b4a540fe5343840097fdd48f56f91ebcd0da8519a89c6b4130e1451"
   },
   "sobanggongmuwon": {
     "bytes": 115532,

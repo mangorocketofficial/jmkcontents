@@ -342,7 +342,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
         })}
         {showEstimatedWeights && (
           <p className="text-sm text-muted-foreground">
-            단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.
+            {cert.outline_weights_note || '단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.'}
           </p>
         )}
       </section>
