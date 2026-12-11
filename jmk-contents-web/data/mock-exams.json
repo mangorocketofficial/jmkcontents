@@ -68,12 +68,12 @@
     "notice": "건축관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
   },
   "gonginjunggaesa": {
-    "bytes": 256125,
+    "bytes": 256127,
     "edition": "2026-12-11",
     "minutes": 250,
     "questions": 200,
     "scope": "1차 80문항 · 2차 120문항. 과목별로 40문항씩, 세부 주제는 앱 문제은행 범위에서 구성했습니다.",
-    "sha256": "2babb9c640aade00dd6a74386ea256d5817dae1df234b00ac7445889aaf406e6"
+    "sha256": "6729430a26a8790e85bf5e191cd34557877e1844aa9fb03c6b97eab2c433d258"
   },
   "gulchakgiunjeongineungsa": {
     "bytes": 148738,
