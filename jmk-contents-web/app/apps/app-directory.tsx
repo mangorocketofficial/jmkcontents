@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { appStoreUrl, googlePlayUrl, type StoreApp } from '@/lib/store-catalog'
 
+const iosLabels = { jp: 'App Store (일본)', us: 'App Store (미국)' }
 const categories = ['학습', '게임', '기타'] as const
 const normalize = (text: string) => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '')
 
@@ -52,7 +53,12 @@ export function AppDirectory({ apps }: { apps: StoreApp[] }) {
               </div>
               <div className="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2 text-sm">
                 {app.exam && <Link href={`/exams/${app.exam}`} className="underline underline-offset-4">공부방</Link>}
-                {app.ios && <a href={appStoreUrl(app.ios, app.iosRegion)} className="underline underline-offset-4" aria-label={`${app.name} App Store`}>App Store</a>}
+                {app.ios && (
+                  <a href={appStoreUrl(app.ios, app.iosRegion)} className="underline underline-offset-4"
+                    aria-label={`${app.name} ${app.iosRegion ? iosLabels[app.iosRegion] : 'App Store'}`}>
+                    {app.iosRegion ? iosLabels[app.iosRegion] : 'App Store'}
+                  </a>
+                )}
                 {app.android && <a href={googlePlayUrl(app.android)} className="underline underline-offset-4" aria-label={`${app.name} Google Play`}>Google Play</a>}
               </div>
             </li>

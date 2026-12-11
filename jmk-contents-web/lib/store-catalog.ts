@@ -4,14 +4,14 @@ export type StoreApp = {
   name: string
   category: '학습' | '게임' | '기타'
   ios?: string
-  iosRegion?: 'jp'
+  iosRegion?: 'jp' | 'us'
   android?: string
   exam?: string
 }
 
 export const storeApps: StoreApp[] = entries as StoreApp[]
 
-export function appStoreUrl(id: string, region: 'kr' | 'jp' = 'kr') {
+export function appStoreUrl(id: string, region: 'kr' | NonNullable<StoreApp['iosRegion']> = 'kr') {
   return `https://apps.apple.com/${region}/app/id${id}`
 }
 
