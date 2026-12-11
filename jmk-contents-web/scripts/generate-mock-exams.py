@@ -5,7 +5,7 @@ NotoSansKR variable TrueType font and the two optional fallback fonts named belo
 Example: python3 scripts/generate-mock-exams.py --fonts /path/to/fonts --edition 2026-12-11
 """
 import argparse
-from collections import Counter, defaultdict
+from collections import defaultdict
 from datetime import date
 from fractions import Fraction
 from hashlib import sha256
@@ -175,7 +175,13 @@ def blueprint(cert):
         by_subject[unit['subject']].append(unit)
     total = cert['exam']['question_count']
     weights = [sum(unit['weight'] for unit in group) for group in by_subject.values()]
-    if len(by_subject) == 1:
+    mock = cert.get('mock_exam')
+    if mock:
+        if set(mock['counts']) != set(by_subject):
+            raise ValueError('모의고사 과목과 공개된 문항의 과목이 일치하지 않습니다.')
+        by_subject = {subject: by_subject[subject] for subject in mock['counts']}
+        quotas = list(mock['counts'].values())
+    elif len(by_subject) == 1:
         quotas = [total]
     elif total == sum(weights):
         quotas = [int(weight) for weight in weights]
@@ -207,7 +213,11 @@ def choose_questions(cert, groups):
                     seen.add(key)
                     unique.append(question)
             pools.append(unique)
-        quantities = allocate(quota, [unit['weight'] for unit in units], [len(pool) for pool in pools])
+        weights = [unit['weight'] for unit in units]
+        capacity = [len(pool) for pool in pools]
+        if cert.get('mock_exam') and not any(weights):
+            weights = capacity
+        quantities = allocate(quota, weights, capacity)
         selected = []
         for unit, pool, count in zip(units, pools, quantities):
             ranked = sorted(pool, key=lambda question: sha256(f'{slug}/form-1/{question["id"]}'.encode()).digest())
@@ -249,11 +259,13 @@ def render(cert, groups, time_limit, selection, edition, target):
     slug = cert['slug']
     title = cert['name']
     number_total = sum(len(rows) for _, rows in selection)
+    mock = cert.get('mock_exam', {})
+    time_label = '권장 시간' if mock.get('practiceTime') else '시험 시간'
     sections = [
         paragraph('JMK Contents 문제은행 | 모의고사 제1회', 'small'),
         paragraph(title, 'title'),
-        paragraph(f'필기 {number_total}문항 · 시험 시간 {time_limit}분 · 제작일 {edition}', 'small'),
-        paragraph('공부방 예상문제를 시험 과목 배분에 맞춰 편집한 연습 시험지입니다.', 'small'),
+        paragraph(f'필기 {number_total}문항 · {time_label} {time_limit}분 · 제작일 {edition}', 'small'),
+        paragraph(mock.get('scope', '공부방 예상문제를 시험 과목 배분에 맞춰 편집한 연습 시험지입니다.'), 'small'),
         summary_table(groups),
     ]
     numbered = []
@@ -312,13 +324,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--fonts', type=Path, required=True)
     parser.add_argument('--edition', type=date.fromisoformat, required=True)
+    parser.add_argument('--only', nargs='+', metavar='SLUG')
     args = parser.parse_args()
+    sources = {path.stem: path for path in sorted(SOURCE.glob('*.json'))}
+    if args.only and (not MANIFEST.exists() or not set(args.only) <= sources.keys()):
+        parser.error('--only requires an existing manifest and valid exam slugs')
     with TemporaryDirectory() as scratch:
         configure_fonts(args.fonts, scratch)
         staged = {}
-        manifest = {slug: {'notice': notice} for slug, notice in BLOCKED.items()}
-        for source in sorted(SOURCE.glob('*.json')):
-            cert = json.loads(source.read_text())
+        manifest = json.loads(MANIFEST.read_text()) if args.only else {slug: {'notice': notice} for slug, notice in BLOCKED.items()}
+        for name in args.only or sources:
+            cert = json.loads(sources[name].read_text())
             slug = cert['slug']
             if slug in BLOCKED or cert['category'] == '어학시험':
                 continue
@@ -338,6 +354,8 @@ def main():
                 'edition': str(args.edition), 'bytes': target.stat().st_size,
                 'sha256': sha256(target.read_bytes()).hexdigest(),
             }
+            if cert.get('mock_exam', {}).get('scope'):
+                manifest[slug]['scope'] = cert['mock_exam']['scope']
             print(slug, len(questions), target.stat().st_size, flush=True)
         DESTINATION.mkdir(parents=True, exist_ok=True)
         for slug, target in staged.items():

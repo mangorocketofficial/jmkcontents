@@ -20,6 +20,22 @@
     "questions": 80,
     "sha256": "b9c9475288d3a17937e83dc0c34d9a8440e00731a1035879b6a91b17f7803c56"
   },
+  "civil-service-english": {
+    "bytes": 61869,
+    "edition": "2026-12-11",
+    "minutes": 28,
+    "questions": 25,
+    "scope": "2027년 기준 영어 과목 25문항",
+    "sha256": "1ca21cb93cdbe8453a0e40a94497f43e89a1177f84ad7aba1a9afb26470845ab"
+  },
+  "civil-service-grade-9": {
+    "bytes": 145125,
+    "edition": "2026-12-11",
+    "minutes": 110,
+    "questions": 100,
+    "scope": "2027년 일반행정 필기 과목 기준 · 과목당 25문항",
+    "sha256": "d1ab5fdcc948c312a0afa4a55a26efab67190a48fda733924397d5026b120de7"
+  },
   "comactiv1": {
     "bytes": 138133,
     "edition": "2026-12-11",
@@ -172,6 +188,14 @@
     "minutes": 150,
     "questions": 100,
     "sha256": "b0a47a02f066b50af68472c9ef50ace543ac7ef87132e8d96f3c81a6acc3120d"
+  },
+  "sobanggongmuwon": {
+    "bytes": 115532,
+    "edition": "2026-12-11",
+    "minutes": 50,
+    "questions": 50,
+    "scope": "소방학개론·소방관계법규 각 25문항",
+    "sha256": "6ff08123f32fcaa56807ff2589d4a81ccca33f5acda0ca88d29b9835100c338d"
   },
   "sobangseolbigisa-jeongi": {
     "notice": "소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."

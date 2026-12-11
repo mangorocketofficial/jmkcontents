@@ -1,7 +1,7 @@
 import manifest from '@/data/mock-exams.json'
 
 type MockExam =
-  | { questions: number; minutes: number; edition: string; bytes: number; sha256: string }
+  | { questions: number; minutes: number; edition: string; bytes: number; sha256: string; scope?: string }
   | { notice: string }
 
 export function getMockExam(slug: string): MockExam | undefined {

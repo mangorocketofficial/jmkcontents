@@ -141,6 +141,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
                 </a>
               </Button>
               <span className="text-xs text-muted-foreground">{`${mockExam.questions}문항 · 정답·해설 포함`}</span>
+              {mockExam.scope && <p className="w-full text-xs text-muted-foreground">{mockExam.scope}</p>}
             </div>
           ))}
 
@@ -186,10 +187,21 @@ export default async function ExamPage({ params }: ExamPageProps) {
             단원 {cert.units.length}개, 예상문제 {countQuestions(cert).toLocaleString()}문항. 모든 문항에 정답과 해설이 있습니다.
           </p>
         </>
-      ) : civilExam ? (
-        <section className="space-y-3 border-t border-foreground pt-3 text-sm">
+      ) : !civilExam ? (
+        <ul className="border-t border-foreground text-sm">
+          <li className="border-b px-2 py-2">
+            <Link href={`/exams/${bundle_id}/concepts`} className="hover:underline">
+              {app.app_name} 핵심개념
+            </Link>{' '}
+            <span className="text-xs font-bold text-emerald-700">[{concepts.length}]</span>
+          </li>
+        </ul>
+      ) : null}
+
+      {civilExam && (
+        <section className="mb-4 space-y-2 border-t border-foreground pt-3 text-sm">
           <h2 className="font-bold">학습 범위</h2>
-          {app.categories?.length ? <p>{app.categories.join(' · ')}</p> : null}
+          {!cert && app.categories?.length ? <p>{app.categories.join(' · ')}</p> : null}
           {fullDescriptionInfo.cleanedText && (
             <p className="whitespace-pre-wrap leading-relaxed text-muted-foreground">{fullDescriptionInfo.cleanedText}</p>
           )}
@@ -199,15 +211,6 @@ export default async function ExamPage({ params }: ExamPageProps) {
             </a>
           )}
         </section>
-      ) : (
-        <ul className="border-t border-foreground text-sm">
-          <li className="border-b px-2 py-2">
-            <Link href={`/exams/${bundle_id}/concepts`} className="hover:underline">
-              {app.app_name} 핵심개념
-            </Link>{' '}
-            <span className="text-xs font-bold text-emerald-700">[{concepts.length}]</span>
-          </li>
-        </ul>
       )}
 
       {!cert && !civilExam && fullDescriptionInfo.cleanedText && (
