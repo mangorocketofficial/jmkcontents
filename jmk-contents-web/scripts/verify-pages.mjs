@@ -6,7 +6,7 @@ const out = '.pages-build/out'
 const site = 'https://www.jmkcontents.com'
 const read = file => readFileSync(file, 'utf8')
 const html = route => read(path.join(out, route === '/' ? 'index.html' : route + '.html'))
-const expected = new Set(['/', '/exams', '/concepts', '/about', '/contact', '/privacy', '/privacy/the-sori', '/support', '/terms'])
+const expected = new Set(['/', '/exams', '/apps', '/concepts', '/about', '/contact', '/privacy', '/privacy/the-sori', '/support', '/terms'])
 const jsonDir = dir => readdirSync(dir).filter(file => file.endsWith('.json')).map(file => JSON.parse(read(path.join(dir, file))))
 const { apps, concepts } = JSON.parse(read('cloudflare/published.json'))
 assert(apps.length > 0 && concepts.length > 0)
@@ -45,6 +45,21 @@ for (const route of expected) {
   assert(!/<meta[^>]+content="[^"]*noindex/.test(page), 'Unexpected noindex ' + route)
 }
 assert.equal(urls.size, expected.size)
+const appDirectory = html('/apps')
+const storeApps = JSON.parse(read('data/store-apps.json'))
+for (const platform of ['ios', 'android']) {
+  const ids = storeApps.flatMap(app => app[platform] ?? [])
+  assert.equal(ids.length, new Set(ids).size, platform + ' duplicates')
+}
+for (const app of storeApps) {
+  assert(app.ios || app.android, app.name)
+  if (app.ios) assert(appDirectory.includes('https://apps.apple.com/' + (app.iosRegion || 'kr') + '/app/id' + app.ios), app.name)
+  if (app.android) assert(appDirectory.includes('https://play.google.com/store/apps/details?id=' + app.android), app.name)
+  if (app.exam) assert(existsSync(path.join(out, 'exams', app.exam + '.html')), app.name)
+}
+for (const [slug, id] of [['adsp', '6843931183'], ['sqld', '6844384610'], ['bigdata', '6844863851']]) {
+  assert(html('/exams/' + slug).includes('https://apps.apple.com/kr/app/id' + id), slug + ' App Store link')
+}
 const pca = html('/exams/bigdata/questions/u4')
 for (const corrected of ['2, 1, 0.75, 0.25', '2.2, 1.3, 0.6, 0.5, 0.4']) assert(pca.includes(corrected))
 assert(html('/contact').includes('mailto:bombezzang100@gmail.com'))

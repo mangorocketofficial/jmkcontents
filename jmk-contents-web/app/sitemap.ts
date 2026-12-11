@@ -40,6 +40,7 @@ function createStaticEntries(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
+    { url: `${SITE_URL}/apps`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${SITE_URL}/privacy/the-sori`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
     {
       url: `${SITE_URL}/privacy`,

@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { extractAppLegalInfo } from '@/lib/utils'
 import { getExamStoreLinks } from '@/lib/exam-store-links'
+import { appStoreUrl, googlePlayUrl, storeApps } from '@/lib/store-catalog'
 import { Apple, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
@@ -84,6 +85,18 @@ export default async function ExamPage({ params }: ExamPageProps) {
     android: app.google_play_url,
     toss: app.toss_miniapp_url,
   })
+  const featuredStoreIds = new Set(storeLinks.flatMap(link => {
+    const url = new URL(link.href)
+    if (link.platform === 'ios') return url.pathname.match(/id(\d+)\/?$/)?.slice(1) ?? []
+    if (link.platform === 'android') return [url.searchParams.get('id')]
+    return []
+  }))
+  const relatedStoreApps = storeApps.filter(entry => entry.exam === bundle_id).flatMap(entry => {
+    const ios = entry.ios && !featuredStoreIds.has(entry.ios) ? appStoreUrl(entry.ios, entry.iosRegion) : null
+    const android = entry.android && !featuredStoreIds.has(entry.android) ? googlePlayUrl(entry.android) : null
+    return ios || android ? [{ name: entry.name, ios, android }] : []
+  })
+  const hasAppDownloads = storeLinks.length > 0 || relatedStoreApps.length > 0
   const tossSearchOnly = bundle_id === 'jigechaunjeongineungsa'
     && !storeLinks.some((link) => link.platform === 'toss')
   const descriptionInfo = extractAppLegalInfo(app.description)
@@ -123,7 +136,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
               </tr>
             </thead>
             <tbody>
-              {storeLinks.length > 0 && (
+              {hasAppDownloads && (
                 <tr className="border-b bg-muted/30">
                   <td className="px-2 py-2 text-center text-xs font-bold text-emerald-700">공지</td>
                   <td colSpan={multiSubject ? 3 : 2} className="px-2 py-2">
@@ -174,10 +187,10 @@ export default async function ExamPage({ params }: ExamPageProps) {
       )}
 
       {/* App Download - Secondary CTA */}
-      {(storeLinks.length > 0 || tossSearchOnly || termsOfUseUrl || privacyPolicyUrl) && <section id="app-download" className="mt-10 scroll-mt-6">
+      {(hasAppDownloads || tossSearchOnly || termsOfUseUrl || privacyPolicyUrl) && <section id="app-download" className="mt-10 scroll-mt-6">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle>{storeLinks.length > 0 || tossSearchOnly ? "기출문제 앱 이용하기" : "앱 정보"}</CardTitle>
+            <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
             <CardDescription>
               {app.app_name} 기출문제를 앱에서 풀어보세요
             </CardDescription>
@@ -207,6 +220,18 @@ export default async function ExamPage({ params }: ExamPageProps) {
                 </span>
               )}
             </div>
+
+            {relatedStoreApps.length > 0 && (
+              <ul className="divide-y text-sm">
+                {relatedStoreApps.map(entry => (
+                  <li key={entry.ios || entry.android} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-2">
+                    <span className="font-medium">{entry.name}</span>
+                    {entry.ios && <a href={entry.ios} className="underline underline-offset-4">App Store</a>}
+                    {entry.android && <a href={entry.android} className="underline underline-offset-4">Google Play</a>}
+                  </li>
+                ))}
+              </ul>
+            )}
 
             {tossSearchOnly && (
               <details className="rounded-md border bg-background px-4 py-3 text-sm">

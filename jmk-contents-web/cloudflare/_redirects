@@ -1,7 +1,6 @@
 /apps/indsafetyind /exams/saneobanjeonsaneobgisa 302
 /apps/driverexam /exams 302
 /apps/takkenapp /exams 302
-/apps /exams 308
 /lectures /concepts 308
 /exams/miyongsa-nail /exams/miyongsa 308
 /exams/miyongsa-nail/* /exams/miyongsa/:splat 308
