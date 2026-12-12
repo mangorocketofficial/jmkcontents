@@ -103,6 +103,13 @@
     "questions": 100,
     "sha256": "275051dfdc354633d2b926bfefa8dd07413bcac4140d39acb7e11d385bad5daf"
   },
+  "iyongsa": {
+    "bytes": 169810,
+    "edition": "2026-12-12",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "3ffe15b7c73e26d8f56d685a15e42f3bbdd7925cf8674afba246640c106dac62"
+  },
   "jegwagineungsa": {
     "bytes": 156340,
     "edition": "2026-12-11",
