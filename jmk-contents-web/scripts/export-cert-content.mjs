@@ -96,6 +96,15 @@ const CERTS = [
   // 빅데이터분석기사 필기: 새 앱이 심사 중(2026-12-09 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
   { cert: 'bigdata', slug: 'bigdata', name: '빅데이터분석기사 필기', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
+  // 공인중개사: 9.2.0 출시(2026-12-10). 예상문제 검수 상태가 verified다.
+  { cert: 'realtor', slug: 'gonginjunggaesa', name: '공인중개사', category: '기타전문자격증', authority: QNET, passRule: 'per_subject', okStatuses: ['ok', 'verified'],
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/ab/9b/72ab9ba0-fb95-f789-285c-d9fd7a14d409/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 이용사: 9.2.0 심사 제출(2026-12-11). 아이콘은 6.0의 것이라 9.2 출시 뒤 다시 받는다.
+  { cert: 'barber', slug: 'iyongsa', name: '이용사', category: '기능사', authority: QNET, passRule: 'total',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/7d/05/db7d05bc-1cf0-7fc5-724d-99e21ee4de5c/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg' },
+  // 9급 공무원 일반행정: 새 앱(civil-service-apps 저장소) 9.2.1 심사 제출(2026-12-11). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  { cert: 'civil_admin', slug: 'gongmuwon-9geup-ilbanhaengjeong', name: '9급 공무원 일반행정', category: '공무원', passRule: 'per_subject', storePending: true,
+    authority: { name: '인사혁신처 국가공무원 채용시스템', url: 'https://www.gosi.kr' } },
 ]
 
 const certAppsDir = process.argv[2]

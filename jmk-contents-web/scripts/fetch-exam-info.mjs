@@ -39,6 +39,8 @@ const CERTS = [
   { slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기분야)', jmCd: '2910', grdCd: '31' },
   { slug: 'yongjeopgineungsa', name: '피복아크용접기능사', jmCd: '6223', grdCd: '40' },
   { slug: 'imsangsimrisa2geup', name: '임상심리사2급', jmCd: '9540', grdCd: '30' },
+  { slug: 'iyongsa', name: '이용사', jmCd: '7908', grdCd: '40' },
+  { slug: 'gonginjunggaesa', name: '공인중개사', jmCd: '9630', grdCd: '30' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
