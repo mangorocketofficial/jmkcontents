@@ -70,6 +70,9 @@ BLOCKED = {
     'sobangseolbigisa-jeongi': '소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다.',
     'sobangseolbisaneobgisa-jeongi': '소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다.',
 }
+# No PDF yet: Japanese shinjitai kanji (訳, 価, 払 ...) are missing from NotoSansKR.
+# Remove these once a Japanese TrueType font (e.g. NotoSansJP) is added to the font folder.
+NO_PDF = {'nissho-boki-3kyu', 'nissho-boki-2kyu', 'nissho-boki-1kyu'}
 
 INK = colors.HexColor('#15232d')
 ACCENT = colors.HexColor('#17644e')
@@ -368,7 +371,7 @@ def main():
         for name in args.only or sources:
             cert = json.loads(sources[name].read_text())
             slug = cert['slug']
-            if slug in BLOCKED or cert['category'] == '어학시험':
+            if slug in BLOCKED or slug in NO_PDF or cert['category'] == '어학시험':
                 continue
             groups, time_limit = blueprint(cert)
             try:

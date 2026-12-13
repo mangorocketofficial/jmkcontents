@@ -7,6 +7,8 @@
 // 올리는 것: 자체 제작 예상문제(source = 'expected') 중 검수 상태가 ok인 문항과 그 해설.
 // 올리지 않는 것: 기출 원문(source = 'past'), 법령 대조가 안 끝난 문항(law_pending),
 // 정답이 의심되는 문항(suspect), 그림이 있는 문항.
+// 예외: sources로 'past'를 허용한 종목(日商簿記)은 앱용으로 새로 쓴 연습문제를 source='past'
+// (회차형)로 저장했을 뿐 실제 기출 원문이 아니어서 올린다. 실제 기출을 담은 종목에는 쓰지 않는다.
 import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
@@ -20,6 +22,19 @@ const KCA = { name: '한국커피협회', url: 'https://www.kcoffee.or.kr' }
 // existing: 사이트(Firestore)에 이미 있는 종목(참고용 표시). icon: 9.2 앱의 App Store 아이콘.
 // okStatuses: 올릴 예상문제의 검수 상태(기본 ok). dropUnusedUnits: 비중 0이고 예상문제가 없는 최상위 단원을 뺀다.
 // passRule: 'per_subject'(과목당 40점·평균 60점) 또는 'total'(전체 60점). 없으면 과목이 둘 이상일 때 per_subject로 본다.
+// 과정(級)이 여러 개인 앱(config.yaml의 tracks): 과정마다 페이지를 하나씩 만든다.
+//   db: 과정의 콘텐츠 DB 파일(기본 content.db, 나머지 과정은 content_<과정 id>.db).
+//   examRules: 그 과정의 앱 모의고사 규칙(tracks[].exam). config.yaml 맨 위 exam은 첫 과정 것이다.
+//   sources: 올릴 문항의 source(기본 ['expected']). 위 머리 주석의 예외 참고.
+const JCCI = { name: '日本商工会議所 · 各地商工会議所', url: 'https://www.kentei.ne.jp/bookkeeping' }
+const BOKI = {
+  cert: 'boki', category: '기타전문자격증', authority: JCCI, sources: ['past'],
+  keepCatalog: true, requireExplanation: true, includeReviewMaterials: true, okStatuses: ['ok', 'fixed'],
+  icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/81/98/658198f5-db45-cb4b-5954-77f1856f46aa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg',
+}
+const BOKI_FORMAT = '실제 시험은 4지선다가 아니라 서술·계산형(100점 만점)입니다. 이 공부방은 앱의 4지선다 연습문제로 같은 범위를 풀어 봅니다.'
+const BOKI_WEIGHTS_NOTE = '단원별 문항 수는 앱 모의고사(4지선다 25문항)의 배분이며 실제 시험의 배점과 다릅니다.'
+
 const CIVIL_SERVICE = {
   name: '인사혁신처',
   url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
@@ -177,6 +192,37 @@ const CERTS = [
       pass_text: '과목마다 40% 이상, 전 과목 총점 60% 이상인 사람 중 고득점 순으로 정합니다. 자세한 기준은 소방청 공고를 확인하세요.',
     },
   },
+
+  { ...BOKI, slug: 'nissho-boki-3kyu', name: '日商簿記 3級', db: 'content.db', passRule: 'total',
+    examRules: { question_count: 25, time_limit_min: 40, pass_count: 18 },
+    info: {
+      exam_label: '',
+      question_count_text: BOKI_FORMAT,
+      time_text: '60분 (ネット試験·統一試験)',
+      pass_text: '100점 만점에 70점 이상',
+      outline_weights_note: BOKI_WEIGHTS_NOTE,
+    },
+  },
+  { ...BOKI, slug: 'nissho-boki-2kyu', name: '日商簿記 2級', db: 'content_2.db', passRule: 'total',
+    examRules: { question_count: 25, time_limit_min: 50, pass_count: 18 },
+    info: {
+      exam_label: '',
+      question_count_text: `상업부기와 공업부기를 함께 봅니다. ${BOKI_FORMAT}`,
+      time_text: '90분 (ネット試験·統一試験)',
+      pass_text: '100점 만점에 70점 이상',
+      outline_weights_note: BOKI_WEIGHTS_NOTE,
+    },
+  },
+  { ...BOKI, slug: 'nissho-boki-1kyu', name: '日商簿記 1級', db: 'content_1.db', passRule: 'per_subject',
+    examRules: { question_count: 25, time_limit_min: 60, pass_count: 18 },
+    info: {
+      exam_label: '',
+      question_count_text: `商業簿記·会計学·工業簿記·原価計算 4과목(각 25점)입니다. 종이 시험(統一試験)으로만 시행합니다. ${BOKI_FORMAT}`,
+      time_text: '180분',
+      pass_text: '100점 만점에 70점 이상, 그리고 4과목 각각 40% 이상',
+      outline_weights_note: BOKI_WEIGHTS_NOTE,
+    },
+  },
 ]
 
 const certAppsDir = process.argv[2]
@@ -212,7 +258,7 @@ mkdirSync(outDir, { recursive: true })
 for (const entry of CERTS) {
   if (only.length > 0 && !only.includes(entry.cert)) continue
   const appDir = path.join(certAppsDir, 'apps', entry.cert)
-  const dbPath = path.join(appDir, 'content.db')
+  const dbPath = path.join(appDir, entry.db || 'content.db')
   const config = readFileSync(path.join(appDir, 'config.yaml'), 'utf8')
   const examFile = path.join(examsDir, `${entry.slug}.json`)
   const existing = existsSync(examFile) ? JSON.parse(readFileSync(examFile, 'utf8')) : null
@@ -222,13 +268,14 @@ for (const entry of CERTS) {
   if (entry.keepCatalog && !existing) throw new Error(`누락된 공개 종목 설정: ${examFile}`)
 
   const okList = (entry.okStatuses || ['ok']).map((status) => `'${status}'`).join(', ')
+  const sourceList = (entry.sources || ['expected']).map((source) => `'${source}'`).join(', ')
   const units = query(dbPath, 'SELECT id, parent_id, subject, name, weight FROM units ORDER BY sort_order, id')
   const questions = query(dbPath, `
     SELECT q.id, q.unit_id, q.difficulty, q.stem,
            e.answer_basis, e.wrong_reasons, e.memory_point
     FROM questions q
     LEFT JOIN explanations e ON e.question_id = q.id
-    WHERE q.source = 'expected' AND q.review_status IN (${okList}) AND q.unit_id IS NOT NULL
+    WHERE q.source IN (${sourceList}) AND q.review_status IN (${okList}) AND q.unit_id IS NOT NULL
       ${entry.requireExplanation ? "AND length(trim(e.answer_basis)) > 0" : ''}
       AND NOT EXISTS (SELECT 1 FROM media m WHERE m.question_id = q.id)
       AND NOT EXISTS (SELECT 1 FROM choices c WHERE c.question_id = q.id
@@ -237,7 +284,7 @@ for (const entry of CERTS) {
   const choices = query(dbPath, `
     SELECT c.question_id, c.number, c.body, c.is_correct
     FROM choices c JOIN questions q ON q.id = c.question_id
-    WHERE q.source = 'expected' AND q.review_status IN (${okList})
+    WHERE q.source IN (${sourceList}) AND q.review_status IN (${okList})
     ORDER BY c.question_id, c.number`)
 
   const choicesByQuestion = new Map()
@@ -291,7 +338,7 @@ for (const entry of CERTS) {
 
   const withQuestions = exported.filter((unit) => unit.questions.length > 0)
   const questionCount = entry.mock ? Object.values(entry.mock.counts).reduce((sum, count) => sum + count, 0)
-    : Number(configValue(config, 'question_count')) || 0
+    : entry.examRules?.question_count || Number(configValue(config, 'question_count')) || 0
   const weightSum = topUnits.reduce((sum, unit) => sum + (unit.weight || 0), 0)
 
   const data = {
@@ -302,8 +349,8 @@ for (const entry of CERTS) {
     authority: entry.authority,
     exam: {
       question_count: questionCount,
-      time_limit_min: entry.mock?.minutes || Number(configValue(config, 'time_limit_min')) || 0,
-      pass_count: Number(configValue(config, 'pass_count')) || 0,
+      time_limit_min: entry.mock?.minutes || entry.examRules?.time_limit_min || Number(configValue(config, 'time_limit_min')) || 0,
+      pass_count: entry.examRules?.pass_count || Number(configValue(config, 'pass_count')) || 0,
     },
     // 단원 비중의 합이 문항 수와 같을 때만 "단원별 출제 문항 수"로 보여 준다.
     pass_rule: entry.passRule || (topUnits.some((unit) => unit.subject) && new Set(topUnits.map((unit) => unit.subject)).size > 1 ? 'per_subject' : 'total'),
