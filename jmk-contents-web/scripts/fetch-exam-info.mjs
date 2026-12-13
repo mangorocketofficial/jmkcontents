@@ -6,7 +6,7 @@
 // slug를 주면 그 종목만 다시 받는다.
 //
 // 일정이 바뀌거나 새해 일정이 등록되면 다시 돌려서 커밋한다.
-// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다. 사회복지사 1급(9738)은 코드는 있지만 일정이 0건이라 넣지 않는다.
+// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다. 사회복지사 1급(9738)·소방시설관리사(9658)는 코드는 있지만 일정이 0건이라 넣지 않는다.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'

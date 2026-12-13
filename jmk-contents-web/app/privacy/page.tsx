@@ -19,6 +19,13 @@ export default function PrivacyPage() {
           >
             Open The Sori / Inner Voice Privacy Policy
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">소방시설관리사 iOS 앱(App Store ID 6754192966)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sobangsiseolgwanrisa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            소방시설관리사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

@@ -83,6 +83,10 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/ea/da/e8eada10-19f8-7b6e-6c06-bbcbd7110ddc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'fire_elec_ind', slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기)', category: '산업기사', authority: QNET, passRule: 'per_subject',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/37/ea/da37eaf8-f914-c7ed-9c17-7d01a2f6be74/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg' },
+  { cert: 'fire_mgr', slug: 'sobangsiseolgwanrisa', name: '소방시설관리사', category: '기타전문자격증',
+    authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=9658' }, passRule: 'per_subject',
+    info: { outline_weights_note: '2027년(제27회)부터 바뀌는 1차 4과목 기준입니다. 과목별 문항 수는 아직 공고되지 않아 과목당 25문항으로 잡은 연습용 기준입니다.' },
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/55/9b/e4559bad-612c-98b0-c409-75954f838fc2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'hwahe', slug: 'hwahwejangsikgineungsa', name: '화훼장식기능사', category: '기능사', authority: QNET, passRule: 'total',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/38/98/fd389859-1b17-4a04-b240-dead4b4b1664/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg' },
   // ADsP: 새 앱이 심사 중이라 스토어 링크와 종목 기록(data/exams)은 출시 뒤에 storePending을 지우고 다시 만든다.
