@@ -226,12 +226,12 @@
     "sha256": "270d64a44b4a540fe5343840097fdd48f56f91ebcd0da8519a89c6b4130e1451"
   },
   "sobanggongmuwon": {
-    "bytes": 115532,
-    "edition": "2026-12-11",
-    "minutes": 50,
-    "questions": 50,
-    "scope": "소방학개론·소방관계법규 각 25문항",
-    "sha256": "6ff08123f32fcaa56807ff2589d4a81ccca33f5acda0ca88d29b9835100c338d"
+    "bytes": 144201,
+    "edition": "2026-12-13",
+    "minutes": 75,
+    "questions": 75,
+    "scope": "소방학개론·소방관계법규·행정법총론 각 25문항",
+    "sha256": "f76bbbfae049608a31035a15e453df8ddaead4fd4572b1c62c2e4147273fb411"
   },
   "sobangseolbigisa-jeongi": {
     "notice": "소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."

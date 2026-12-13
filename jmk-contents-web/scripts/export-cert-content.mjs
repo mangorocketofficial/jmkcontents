@@ -170,11 +170,11 @@ const CERTS = [
   { cert: 'fire_intro', slug: 'sobanggongmuwon', name: '소방공무원', category: '공무원 시험',
     authority: { name: '소방청', url: 'https://www.nfa.go.kr/nfa/news/notice/?cntId=729&mode=view&pageIdx=5' },
     keepCatalog: true, requireExplanation: true,
-    mock: { counts: { 소방학개론: 25, 소방관계법규: 25 }, scope: '소방학개론·소방관계법규 각 25문항', practiceTime: true, minutes: 50 },
+    mock: { counts: { 소방학개론: 25, 소방관계법규: 25, 행정법총론: 25 }, scope: '소방학개론·소방관계법규·행정법총론 각 25문항', practiceTime: true, minutes: 75 },
     info: {
-      question_count_text: '공개경쟁채용 필기는 소방학개론·소방관계법규·행정법총론으로 구성됩니다. 이 공부방의 모의고사는 앞의 두 과목 각 25문항으로 구성했습니다.',
-      time_text: '공부방의 두 과목 모의고사는 50분 풀이를 권장합니다. 실제 시험 시간은 소방청 채용 공고를 확인하세요.',
-      pass_text: '채용 필기 합격 결정 기준은 응시하는 시험의 소방청 공고를 확인하세요.',
+      question_count_text: '공개경쟁채용 필기는 소방학개론·소방관계법규·행정법총론 3과목, 과목당 25문항입니다. 이 공부방의 모의고사도 세 과목 각 25문항으로 구성했습니다.',
+      time_text: '세 과목 75문항을 75분에 풉니다. 응시하는 시험의 소방청 채용 공고를 함께 확인하세요.',
+      pass_text: '과목마다 40% 이상, 전 과목 총점 60% 이상인 사람 중 고득점 순으로 정합니다. 자세한 기준은 소방청 공고를 확인하세요.',
     },
   },
 ]
@@ -250,6 +250,12 @@ for (const entry of CERTS) {
   const expectedUnitIds = new Set(questions.map((question) => question.unit_id))
   const topUnits = units.filter((unit) => !unit.parent_id).filter((unit) => !entry.dropUnusedUnits || unit.weight > 0
     || expectedUnitIds.has(unit.id) || units.some((sub) => sub.parent_id === unit.id && expectedUnitIds.has(sub.id)))
+  // 모의고사 과목 순서(mock.counts)가 있으면 단원도 그 과목 순서로 놓는다.
+  const subjectOrder = Object.keys(entry.mock?.counts || {})
+  if (subjectOrder.length) {
+    const rank = (unit) => { const i = subjectOrder.indexOf(entry.subjectNames?.[unit.subject] || unit.subject); return i < 0 ? subjectOrder.length : i }
+    topUnits.sort((a, b) => rank(a) - rank(b))
+  }
   const exported = topUnits.map((unit) => ({
     id: unit.id,
     name: entry.keepCatalog ? unit.name.replace(/ 기출$/, '') : unit.name,
