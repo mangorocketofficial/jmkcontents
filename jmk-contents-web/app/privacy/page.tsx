@@ -33,6 +33,13 @@ export default function PrivacyPage() {
           >
             경비지도사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">위험물 기능사·산업기사·기능장 iOS 앱(App Store ID 6740760119)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/wiheommul"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            위험물 자격증 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

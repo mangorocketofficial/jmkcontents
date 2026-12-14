@@ -35,6 +35,11 @@ const BOKI = {
 const BOKI_FORMAT = '실제 시험은 4지선다가 아니라 서술·계산형(100점 만점)입니다. 이 공부방은 앱의 4지선다 연습문제로 같은 범위를 풀어 봅니다.'
 const BOKI_WEIGHTS_NOTE = '단원별 문항 수는 앱 모의고사(4지선다 25문항)의 배분이며 실제 시험의 배점과 다릅니다.'
 
+const HAZMAT = {
+  cert: 'hazmat', authority: QNET,
+  icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/95/9f/ba959f92-22f3-6a2a-60a3-e6f337002b8b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg',
+}
+
 const CIVIL_SERVICE = {
   name: '인사혁신처',
   url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
@@ -118,6 +123,16 @@ const CERTS = [
     authority: QNET, passRule: 'per_subject',
     mock: { counts: { 법학개론: 40, 민간경비론: 40 } },
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/03/ba/f703bafb-c12f-e572-b69a-6eb1ea6b486b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 위험물: 9.2.0에서 위험물산업기사 앱(6740760119)에 기능사·기능장을 과정(tracks)으로 합쳤다(2026-12-14).
+  // 과정마다 페이지 하나: 산업기사 content.db, 기능사 content_craft.db, 기능장 content_master.db. 예상문제만 올린다.
+  // 기능장은 사이트 분류에 따로 없어 기타전문자격증에 둔다. 구 기능사(6740766549)·기능장(6745768021) 앱은 당분간 판매 중.
+  // 아이콘은 구 앱(8.1.0) 것이다. 9.2.0이 출시되면 다시 받는다.
+  { ...HAZMAT, slug: 'wiheommulsaneobgisa', name: '위험물산업기사', category: '산업기사', db: 'content.db', passRule: 'per_subject',
+    examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
+  { ...HAZMAT, slug: 'wiheommulgineungsa', name: '위험물기능사', category: '기능사', db: 'content_craft.db', passRule: 'total',
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
+  { ...HAZMAT, slug: 'wiheommulgineungjang', name: '위험물기능장', category: '기타전문자격증', db: 'content_master.db', passRule: 'total',
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.

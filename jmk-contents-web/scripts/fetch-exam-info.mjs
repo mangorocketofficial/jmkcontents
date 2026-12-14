@@ -40,6 +40,10 @@ const CERTS = [
   { slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기분야)', jmCd: '2910', grdCd: '31' },
   { slug: 'yongjeopgineungsa', name: '피복아크용접기능사', jmCd: '6223', grdCd: '40' },
   { slug: 'imsangsimrisa2geup', name: '임상심리사2급', jmCd: '9540', grdCd: '30' },
+  // 2026-12-14 추가. 위험물 통합 앱(기능사·산업기사·기능장 과정). 기능장 등급코드는 20.
+  { slug: 'wiheommulgineungsa', name: '위험물기능사', jmCd: '6697', grdCd: '40' },
+  { slug: 'wiheommulsaneobgisa', name: '위험물산업기사', jmCd: '2121', grdCd: '31' },
+  { slug: 'wiheommulgineungjang', name: '위험물기능장', jmCd: '3360', grdCd: '20' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

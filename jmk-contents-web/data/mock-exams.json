@@ -260,6 +260,27 @@
     "questions": 120,
     "sha256": "a88f2553888c9d22829363cc26355b57c20f76b0f89fb7b8dc41cea62a3df116"
   },
+  "wiheommulgineungjang": {
+    "bytes": 136300,
+    "edition": "2026-12-14",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "9a3f2a8515a7f9b3a03ea73b4538a83cd4ee0c66325300ddd36e044ca0b711e3"
+  },
+  "wiheommulgineungsa": {
+    "bytes": 129661,
+    "edition": "2026-12-14",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "a2ae7ad9ec2fcad8ddff73b05f406cd823f7d95d157e06d936a38cc1849e89b8"
+  },
+  "wiheommulsaneobgisa": {
+    "bytes": 134654,
+    "edition": "2026-12-14",
+    "minutes": 90,
+    "questions": 60,
+    "sha256": "cffa97cbe4e8d23803b0d161ff1faa26c11cec86b7996b58049fba8c7e56a360"
+  },
   "wodeupeuroseseo": {
     "bytes": 150672,
     "edition": "2026-12-11",
