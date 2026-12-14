@@ -301,5 +301,12 @@
     "minutes": 60,
     "questions": 60,
     "sha256": "9a1706b8b55967119c823669de6c9a46a02800b29f0e4179b186059ec07effe4"
+  },
+  "yoyangbohosa": {
+    "bytes": 215629,
+    "edition": "2026-12-14",
+    "minutes": 110,
+    "questions": 80,
+    "sha256": "0d327fbfce5af9a7d00f7a4c1baa00aafc310d7a766712989d762c7d3bf524e6"
   }
 }

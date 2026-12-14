@@ -141,6 +141,19 @@ const CERTS = [
   // 빅데이터분석기사 필기: 새 앱이 심사 중(2026-12-09 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
   { cert: 'bigdata', slug: 'bigdata', name: '빅데이터분석기사 필기', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
+  // 요양보호사: 새 앱이 심사 중(2026-12-14 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  // 표준교재(공공누리 제4유형) 문장은 앱·사이트에 옮기지 않았다. 법령 대조 중(law_pending) 문항은 빠진다.
+  { cert: 'yoyang', slug: 'yoyangbohosa', name: '요양보호사', category: '기타전문자격증', storePending: true,
+    authority: { name: '한국보건의료인국가시험원', url: 'https://www.kuksiwon.or.kr' }, passRule: 'per_subject',
+    mock: { counts: { '요양보호론(필기)': 35, 실기: 45 }, minutes: 110, choiceCount: 5 },
+    info: {
+      exam_label: '필기·실기',
+      outline_weights_note: '단원별 문항 수는 국시원 시험 과목 배분(필기 35·실기 45)을 앱 문제은행 단원에 나눈 연습용 기준입니다.',
+      question_count_text: '필기(요양보호론) 35문항과 실기 45문항, 모두 80문항입니다. 5지선다형이고 CBT로 봅니다.',
+      time_text: '필기와 실기를 합쳐 110분',
+      pass_text: '필기와 실기 각각 60% 이상(필기 21문항, 실기 27문항 이상)을 맞히면 합격입니다.',
+    },
+  },
   { cert: 'graphics', slug: 'computer-graphics', name: '컴퓨터그래픽기능사', category: '기능사',
     authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7796' },
     keepCatalog: true, requireExplanation: true, passRule: 'total',
