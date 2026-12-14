@@ -26,6 +26,13 @@ export default function PrivacyPage() {
           >
             소방시설관리사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">경비지도사 1차·2차 iOS 앱(App Store ID 6753884712)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gyeongbijidosa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            경비지도사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

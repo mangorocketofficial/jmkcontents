@@ -82,6 +82,13 @@
     "questions": 60,
     "sha256": "07a6da90a5c9f1029697e68febd93b94fc4363795d360341737bbce77fdc3837"
   },
+  "gyeongbijidosa": {
+    "bytes": 169443,
+    "edition": "2026-12-14",
+    "minutes": 80,
+    "questions": 80,
+    "sha256": "eab9e1e14cf771beb0ea20158b7c44e491fc1860ef180211ff1f1ee0b68e4cf0"
+  },
   "hansigjorigineungsa": {
     "bytes": 152049,
     "edition": "2026-12-11",
