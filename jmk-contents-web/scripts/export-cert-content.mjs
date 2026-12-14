@@ -154,6 +154,17 @@ const CERTS = [
       pass_text: '필기와 실기 각각 60% 이상(필기 21문항, 실기 27문항 이상)을 맞히면 합격입니다.',
     },
   },
+  // 간호조무사: 새 앱이 심사 중(2026-12-14 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  // 법령 문항(law_pending)은 앱에서 현행 조문 대조를 마쳤지만, 다른 종목처럼 사이트에는 올리지 않는다.
+  { cert: 'ganjo', slug: 'ganhojomusa', name: '간호조무사', category: '기타전문자격증', passRule: 'per_subject', storePending: true,
+    authority: { name: '한국보건의료인국가시험원', url: 'https://www.kuksiwon.or.kr' },
+    info: {
+      exam_label: '',
+      question_count_text: '4과목 105문항, 5지선다형입니다. 기초간호학 개요 35, 보건간호학 개요 15, 공중보건학개론 20, 실기 35문항입니다.',
+      time_text: '105분 (1교시)',
+      pass_text: '과목마다 40% 이상이면서 전 과목 총점 60% 이상(63문항 이상)입니다.',
+    },
+  },
   { cert: 'graphics', slug: 'computer-graphics', name: '컴퓨터그래픽기능사', category: '기능사',
     authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7796' },
     keepCatalog: true, requireExplanation: true, passRule: 'total',
