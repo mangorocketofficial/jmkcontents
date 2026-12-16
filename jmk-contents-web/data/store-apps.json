@@ -24,7 +24,7 @@
   {"name": "The Sori - Inner Voice", "category": "기타", "ios": "6762250012"},
   {"name": "toeic パート5 対策アプリ", "category": "학습", "ios": "6547834971", "iosRegion": "jp"},
   {"name": "全民英檢聽力閱讀", "category": "학습", "ios": "6761038938", "exam": "gept-intermediate"},
-  {"name": "危険物乙4 合格対策", "category": "학습", "ios": "6760637063"},
+  {"name": "危険物乙4 合格対策", "category": "학습", "ios": "6760637063", "iosRegion": "jp", "exam": "kikenbutsu-otsu4"},
   {"name": "宅建士学習 - 過去問・音声学習", "category": "학습", "ios": "6759822324"},
   {"name": "日商簿記3級 合格アプリ", "category": "학습", "ios": "6759951651", "iosRegion": "jp", "exam": "nissho-boki-3kyu"},
   {"name": "日本運転免許試験", "category": "학습", "ios": "6761110633"},

@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "kikenbutsu-otsu4",
+    "app_category": "기타전문자격증",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [],
+    "marketing_url": "https://jmkcontents.com/exams/kikenbutsu-otsu4",
+    "created_at": "2026-12-16T00:00:00.000Z",
+    "app_name": "危険物取扱者 乙種第4類",
+    "app_name_full": "危険物取扱者 乙種第4類",
+    "description": "일본 위험물취급자 을종 제4류(危険物乙4) 예상문제와 해설(일본어)을 단원별로 정리했습니다.",
+    "description_full": "危険物取扱者 乙種第4類를 앱의 예상문제와 해설, 단원별 핵심요약, OX 퀴즈, 용어사전으로 준비할 수 있습니다. 회차별 모의고사와 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/e1/20/26e1203a-08dc-974c-0ad9-b1a04e3965f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/jp/app/id6760637063",
+    "updated_at": "2026-12-16T00:00:00.000Z"
+  },
+  "concepts": []
+}

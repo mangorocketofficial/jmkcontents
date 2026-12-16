@@ -268,6 +268,23 @@ const CERTS = [
       outline_weights_note: BOKI_WEIGHTS_NOTE,
     },
   },
+  // 危険物取扱者 乙種第4類(일본, 앱 6760637063): 9.2.0 (6) 심사 제출 2026-12-16. 문항은 앱용으로 새로 쓴
+  // 예상문제지만 회차형이라 source='past'로 저장돼 있다(日商簿記와 같은 예외). e-Gov 법령 대조를 마쳤다.
+  // 아이콘은 구 앱(1.0.2) 것이다. 9.2.0이 출시되면 새 아이콘(B)으로 다시 받는다.
+  { cert: 'kiken', slug: 'kikenbutsu-otsu4', name: '危険物取扱者 乙種第4類', category: '기타전문자격증', db: 'content.db',
+    authority: { name: '一般財団法人 消防試験研究センター', url: 'https://www.shoubo-shiken.or.jp/kikenbutsu/' },
+    sources: ['past'], keepCatalog: true, requireExplanation: true, includeReviewMaterials: true, okStatuses: ['ok', 'fixed'],
+    passRule: 'per_subject',
+    examRules: { question_count: 35, time_limit_min: 120, pass_count: 21 },
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/e1/20/26e1203a-08dc-974c-0ad9-b1a04e3965f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg',
+    info: {
+      exam_label: '',
+      question_count_text: '3과목 35문항, 5지선다형입니다. 危険物に関する法令 15, 基礎的な物理学及び基礎的な化学 10, 危険物の性質並びにその火災予防及び消火の方法 10문항입니다. 문제와 해설은 일본어입니다.',
+      time_text: '120분',
+      pass_text: '과목마다 60% 이상(법령 9문항, 물리·화학 6문항, 성질·소화 6문항 이상)을 맞히면 합격입니다.',
+      outline_weights_note: '단원별 문항 수는 앱 모의고사(35문항)의 배분이며 시험의 공식 출제 비율이 아닙니다.',
+    },
+  },
 ]
 
 const certAppsDir = process.argv[2]
