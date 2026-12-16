@@ -1,4 +1,8 @@
 [
+  {"name": "9급 공무원 일반행정-기출문제,모의고사,OX,해설", "category": "학습", "ios": "6845438224", "exam": "civil-service-grade-9"},
+  {"name": "간호조무사 시험 예상문제", "category": "학습", "ios": "6847020104", "exam": "ganhojomusa"},
+  {"name": "요양보호사 필기, 실기 시험 예상문제", "category": "학습", "ios": "6847011443", "exam": "yoyangbohosa"},
+  {"name": "미용사(피부) 실기 연습", "category": "학습", "ios": "6843273896", "exam": "miyongsa-pibu"},
   {"name": "소방공무원 필기 - 학개론·관계법규·행정법총론", "category": "학습", "ios": "6844893390", "exam": "sobanggongmuwon"},
   {"name": "빅데이터분석기사 필기", "category": "학습", "ios": "6844863851", "exam": "bigdata"},
   {"name": "미용사(일반)-실기시험 연습", "category": "학습", "ios": "6844473906", "exam": "miyongsa-ilban"},
@@ -26,7 +30,7 @@
   {"name": "全民英檢聽力閱讀", "category": "학습", "ios": "6761038938", "exam": "gept-intermediate"},
   {"name": "危険物乙4 合格対策", "category": "학습", "ios": "6760637063", "iosRegion": "jp", "exam": "kikenbutsu-otsu4"},
   {"name": "宅建士学習 - 過去問・音声学習", "category": "학습", "ios": "6759822324"},
-  {"name": "日商簿記3級 合格アプリ", "category": "학습", "ios": "6759951651", "iosRegion": "jp", "exam": "nissho-boki-3kyu"},
+  {"name": "日商簿記 3級・2級・1級", "category": "학습", "ios": "6759951651", "iosRegion": "jp", "exam": "nissho-boki-3kyu"},
   {"name": "日本運転免許試験", "category": "학습", "ios": "6761110633"},
   {"name": "烘焙食品丙級技術士 題庫", "category": "학습", "ios": "6761701721"},
   {"name": "第二種電気工事士 過去問・解説", "category": "학습", "ios": "6761765363"},

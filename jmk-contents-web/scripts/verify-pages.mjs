@@ -100,3 +100,14 @@ for (const file of files) {
 }
 assert(files.length <= 20000 && largest <= 25 * 1024 * 1024)
 console.log({ urls: urls.size, questions, concepts: conceptIds.size, files: files.length, largestBytes: largest })
+
+const papers = new Set()
+for (const exam of ['grade-9', 'english', 'education', 'labor', 'social-welfare']) {
+  const page = html('/exams/civil-service-' + exam)
+  assert(page.includes('id="past-papers"'), exam)
+  for (const [, file] of page.matchAll(/href="(\/past\/[^"]+\.pdf)"/g)) {
+    papers.add(file)
+    assert.equal(readFileSync(path.join(out, file)).subarray(0,5).toString(), '%PDF-', file)
+  }
+}
+assert.equal(papers.size, 121)

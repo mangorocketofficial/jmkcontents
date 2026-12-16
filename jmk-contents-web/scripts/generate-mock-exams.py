@@ -65,6 +65,7 @@ SUBJECT_OVERRIDES = {
     },
 }
 BLOCKED = {
+    'sobangsiseolgwanrisa': '소방 관계 법령 과목의 공개 문항이 없어 전 과목 모의고사를 준비 중입니다.',
     'geonchuggisa': '건축관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다.',
     'sahoebogjisa1geup': '사회복지법제론의 공개 문항이 시험 분량에 미치지 않아 전 과목 모의고사 준비 중입니다.',
     'sobangseolbigisa-jeongi': '소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다.',
@@ -371,6 +372,11 @@ def main():
         for name in args.only or sources:
             cert = json.loads(sources[name].read_text())
             slug = cert['slug']
+            if slug == 'ganhojomusa':
+                cert['mock_exam'] = {
+                    'counts': {'기초간호학 개요': 35, '보건간호학 개요': 15, '공중보건학개론': 20, '실기': 35},
+                    'choiceCount': 5, 'scope': '기초간호학 개요 35 · 보건간호학 개요 15 · 공중보건학개론 20 · 실기 35',
+                }
             if slug in BLOCKED or slug in NO_PDF or cert['category'] == '어학시험':
                 continue
             groups, time_limit = blueprint(cert)

@@ -72,6 +72,14 @@
     "questions": 60,
     "sha256": "75a9890e23f5d156749a6114c8167759c8cd87fe96fd737f198097275226ff81"
   },
+  "ganhojomusa": {
+    "bytes": 246909,
+    "edition": "2026-12-16",
+    "minutes": 105,
+    "questions": 105,
+    "scope": "기초간호학 개요 35 · 보건간호학 개요 15 · 공중보건학개론 20 · 실기 35",
+    "sha256": "08103dcdd4649d95dbe06c39139566384926bb5151d543ea8b269930af3a6b23"
+  },
   "geonchuggisa": {
     "notice": "건축관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
   },
@@ -274,6 +282,9 @@
   },
   "sobangseolbisaneobgisa-jeongi": {
     "notice": "소방관계법규 문항이 공개되면 전 과목 모의고사를 제공할 예정입니다."
+  },
+  "sobangsiseolgwanrisa": {
+    "notice": "소방 관계 법령 과목의 공개 문항이 없어 전 과목 모의고사를 준비 중입니다."
   },
   "sqld": {
     "bytes": 121419,

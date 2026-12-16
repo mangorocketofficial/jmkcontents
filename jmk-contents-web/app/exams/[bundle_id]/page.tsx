@@ -1,3 +1,4 @@
+import { PastPapers } from '@/components/PastPapers'
 import { getSiteExams } from '@/lib/site-menu'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
@@ -33,6 +34,7 @@ function certAsApp(cert: CertContent | null): App | null {
   return {
     bundle_id: cert.slug,
     app_name: cert.name,
+    app_category: cert.category === '공무원 시험' ? '공무원 시험' : undefined,
     status: 'published',
     app_store_url: cert.ios_url,
     created_at: now,
@@ -126,6 +128,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
         )}
       </div>
 
+      <PastPapers slug={bundle_id} />
       {cert ? (
         <>
           <CertTabs slug={bundle_id} active="questions" />

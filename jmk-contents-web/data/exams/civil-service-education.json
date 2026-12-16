@@ -1,0 +1,23 @@
+{
+  "app": {
+    "bundle_id": "civil-service-education",
+    "app_name": "9급 공무원 교육행정직",
+    "app_category": "공무원 시험",
+    "status": "published",
+    "description": "국가직·지방직 공통과목과 2026년 교육학개론 기출문제와 최종정답을 내려받으세요.",
+    "description_full": "시행 연도별 원본 시험지와 전 과목 정답표를 제공합니다. 한국사는 포함하지 않습니다.",
+    "categories": [
+      "국어",
+      "영어",
+      "행정법총론",
+      "교육학개론"
+    ],
+    "official_exam_guide": {
+      "name": "인사혁신처 2027년 9급 공채 개편 안내",
+      "url": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3"
+    },
+    "created_at": "2026-12-16T00:00:00.000Z",
+    "updated_at": "2026-12-16T00:00:00.000Z"
+  },
+  "concepts": []
+}
