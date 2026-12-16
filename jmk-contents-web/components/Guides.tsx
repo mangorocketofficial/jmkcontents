@@ -11,7 +11,7 @@ export function GuideShelf(){
  <div><h2 className="mb-3 text-lg font-bold">자격증 준비 가이드</h2>
  <div className="grid gap-3 sm:grid-cols-2">{courses.map((c,i)=>
  <Link key={c.slug} href={'/guides/'+c.slug} className={'rounded-xl border p-4 hover:border-emerald-600 '+(i===0?'sm:col-span-2 bg-emerald-50 dark:bg-emerald-950':'')}>
- <b>{c.name} ↗</b><span className="ml-2 inline-block text-xs text-emerald-700">합격률 · 학습 통계</span><p className="mt-1 text-sm leading-6 text-muted-foreground">{c.intro.split('. ')[0]}.</p></Link>)}</div></div>
+ <b>{c.name} ↗</b><span className="ml-2 inline-block text-xs text-emerald-700">{'cases' in c?'합격률 · 사례 풀이':'합격률 · 학습 통계'}</span><p className="mt-1 text-sm leading-6 text-muted-foreground">{c.intro.split('. ')[0]}.</p></Link>)}</div></div>
  <div><h2 className="mb-2 text-lg font-bold">공무원 시험 가이드</h2>
  {civil.map(c=><Link className="flex flex-wrap items-center justify-between gap-1 border-b py-3 text-sm hover:underline" href={'/guides/'+c.slug} key={c.slug}><b>{c.name}</b><span className="text-muted-foreground">{c.subject} →</span></Link>)}</div>
  </section>

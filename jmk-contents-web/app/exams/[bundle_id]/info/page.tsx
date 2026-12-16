@@ -1,3 +1,5 @@
+import {annualFor} from '@/lib/guide-annual'
+import {workshops} from '@/lib/workshops'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -107,6 +109,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
   if (!cert) notFound()
 
   const info = await getExamInfo(bundle_id)
+  const annual = annualFor(workshops.find(c=>c.slug===bundle_id)?.code??0)
   // 받은 날짜 이후에 필기시험이 끝나는 회차만 '남은 회차'로 본다(페이지는 배포할 때 만들어진다).
   const verifiedCode = verifiedPracticalCodes[bundle_id]
   const scheduleUrl = verifiedCode
@@ -256,7 +259,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                 </tr>
               </thead>
               <tbody>
-                {info.pass_rates.map((row) => (
+                {info.pass_rates.map(raw=>annual?.find(r=>r.year===raw.year)??raw).map((row) => (
                   <tr key={row.year} className="border-b tabular-nums">
                     <td className="px-2 py-2">{row.year}</td>
                     <td className="px-2 py-2 text-right">{row.written?.applicants.toLocaleString() ?? '-'}</td>
@@ -276,7 +279,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
             공단 공개 자료 기준입니다. 회차별 합산과 연간 검정현황은 집계 범위가 다를 수 있습니다.
-            {bundle_id === 'miyongsa-ilban' && ' 2026.12.16 정정 · 2021~2025년 수치를 큐넷 연간 검정현황으로 교체했습니다.'}
+            {(annual || bundle_id === 'miyongsa-ilban') && ' 2026.12.16 정정 · 2021~2025년 수치를 큐넷 연간 검정현황으로 교체했습니다.'}
           </p>
         </section>
       )}

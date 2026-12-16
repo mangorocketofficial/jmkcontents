@@ -3,6 +3,11 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 const sources={
+ jogyeonggineungsa:['jogyeong','cert-shared-01'],
+ jeongigineungsa:['elec','cert-shared-01'],
+ jeppanggineungsa:['bread','cert-shared-01'],
+ jegwagineungsa:['bakery','cert-shared-01'],
+ gulchakgiunjeongineungsa:['excavator','gulsakjongmin'],
  jigechaunjeongineungsa:['forklift','gigejongmin'],
  'miyongsa-pibu':['skin','skinjongmin-cert'],
  'miyongsa-ilban':['hair','hairjongmin-f76a4'],

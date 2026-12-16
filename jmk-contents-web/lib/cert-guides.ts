@@ -1,4 +1,6 @@
+import {workshops} from './workshops'
 export const courses = [
+ ...workshops,
  {
  slug:'jigechaunjeongineungsa',code:7875,name:'지게차운전기능사',time:'약 4분',units:['u2','u5','u3'],
  intro:'처음에는 작업 전 점검, 화물을 다루는 중, 작업을 마친 후로 종이를 나누세요. 장비 이름을 외우고도 틀리는 이유가 부품 자체인지, 그 부품이 등장하는 작업 시점인지 구분할 수 있습니다.',
