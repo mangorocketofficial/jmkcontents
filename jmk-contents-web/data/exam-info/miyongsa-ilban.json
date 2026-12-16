@@ -811,28 +811,28 @@
   {
    "year": 2025,
    "written": {
-    "applicants": 53716,
-    "passed": 15907,
+    "applicants": 53799,
+    "passed": 15920,
     "rate": 29.6,
     "rounds": 41
    },
    "practical": {
-    "applicants": 29054,
-    "passed": 10164,
-    "rate": 35,
+    "applicants": 29056,
+    "passed": 10165,
+    "rate": 35.0,
     "rounds": 23
    }
   },
   {
    "year": 2024,
    "written": {
-    "applicants": 53388,
-    "passed": 16011,
-    "rate": 30,
+    "applicants": 53456,
+    "passed": 16020,
+    "rate": 30.0,
     "rounds": 43
    },
    "practical": {
-    "applicants": 27690,
+    "applicants": 27691,
     "passed": 10263,
     "rate": 37.1,
     "rounds": 22
@@ -841,9 +841,9 @@
   {
    "year": 2023,
    "written": {
-    "applicants": 50443,
-    "passed": 14961,
-    "rate": 29.7,
+    "applicants": 50530,
+    "passed": 14969,
+    "rate": 29.6,
     "rounds": 33
    },
    "practical": {
@@ -856,14 +856,14 @@
   {
    "year": 2022,
    "written": {
-    "applicants": 45101,
-    "passed": 15215,
+    "applicants": 45168,
+    "passed": 15226,
     "rate": 33.7,
     "rounds": 35
    },
    "practical": {
-    "applicants": 29583,
-    "passed": 11494,
+    "applicants": 29585,
+    "passed": 11495,
     "rate": 38.9,
     "rounds": 24
    }
@@ -871,15 +871,15 @@
   {
    "year": 2021,
    "written": {
-    "applicants": 54930,
-    "passed": 19892,
+    "applicants": 55039,
+    "passed": 19907,
     "rate": 36.2,
     "rounds": 43
    },
    "practical": {
-    "applicants": 35798,
+    "applicants": 35799,
     "passed": 13613,
-    "rate": 38,
+    "rate": 38.0,
     "rounds": 24
    }
   }

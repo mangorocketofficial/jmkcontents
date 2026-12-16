@@ -1,0 +1,18 @@
+import Link from 'next/link'
+export const metadata = { title: '자료 출처와 편집·정정 정책 | JMK Contents', alternates: {canonical:'/editorial'} }
+export default function Editorial() {
+ return <article className="mx-auto max-w-2xl space-y-5 leading-7 break-keep">
+  <p className="text-sm text-emerald-700">JMK Contents · 2026년 12월 16일</p>
+  <h1 className="text-3xl font-bold">자료를 만들고 고치는 기준</h1>
+  <p>JMK Contents는 민간 학습 서비스입니다. 시행처와 수험생 사이에서 시험 정보를 정리하고 직접 연습할 수 있는 자료를 만듭니다. 접수일과 준비물은 응시 회차의 시행처 공고를 우선하세요.</p>
+  {[
+   ['자료의 구분','기출 PDF는 국가공무원 채용시스템에 공개된 시험지와 최종정답입니다. 연도와 책형을 맞춰 보세요. 예상문제·OX·모의고사는 JMK의 학습용 콘텐츠입니다. 실제 시험의 출제 예고나 복원본으로 해석하지 마세요.'],
+   ['제작과 점검','문항 초안, 문장 정리, 데이터 비교와 가이드 작성에 생성형 AI를 활용합니다. 사이트를 만들 때 문항 수, 정답·해설 영역과 파일 연결을 자동 검사합니다. 이 절차로 모든 정답의 정확성이나 전문가 감수를 보장할 수는 없습니다. 법령과 제도는 해당 시험의 적용 기준일을 확인하세요.'],
+   ['숫자를 읽는 법','자격증 합격률은 한국산업인력공단 공개 자료에 근거합니다. 필기와 실기 응시 집단은 다를 수 있습니다. 문제은행 문항 수는 종목별 수록 건수로, 공통과목이 여러 종목에 포함될 수 있습니다. 앱 통계는 사이트를 다시 배포할 때 문항별 누적 응답을 단원별로 합산합니다. 30회 이상 응답한 문항이 5개 이상일 때만 공개합니다. 동일인의 반복 풀이가 포함될 수 있어 실제 시험 합격률과 구분해야 합니다.'],
+   ['운영과 광고','JMK Contents는 자체 학습 앱을 운영합니다. 연결된 앱에는 광고와 유료 기능이 있을 수 있습니다. 학습 순서와 복습 기준은 편집 제안이며 공식 채점 기준은 각 시행처가 정합니다.'],
+   ['오류를 발견했다면','문의하기에서 페이지 주소, 문항 번호, 오류 내용과 참고 자료를 알려주세요. 이름이나 수험번호는 필요 없습니다. 공식 정답과 출처를 대조하고, 정답이나 수치가 바뀌면 해당 자료에 수정 내용과 날짜를 기록합니다.'],
+  ].map(([h,t])=><section key={h}><h2 className="mb-1 text-lg font-bold">{h}</h2><p>{t}</p></section>)}
+  <section><h2 className="mb-1 text-lg font-bold">정정 기록</h2><p>2026년 12월 16일 · <Link href="/exams/miyongsa-ilban/info" className="underline">미용사(일반) 2021~2025년 통계</Link>를 큐넷 연간 검정현황에 맞췄습니다. 2025년 필기 응시 53,716건을 53,799건으로 수정했습니다.</p></section>
+  <Link className="inline-block font-bold text-emerald-700 underline" href="/contact">오류 신고 및 문의</Link>
+ </article>
+}

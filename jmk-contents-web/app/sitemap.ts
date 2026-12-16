@@ -2,61 +2,54 @@ export const dynamic = 'force-static'
 import type { MetadataRoute } from 'next'
 import { getAppsWithConceptCounts } from '@/lib/content'
 import { getCertContent, getCertSlugs } from '@/lib/cert-content'
+import {guidePaths} from '@/components/Guides'
+import shared from '@/data/shared-units.json'
 import { SITE_URL } from '@/lib/site'
 
 
 
 function createStaticEntries(): MetadataRoute.Sitemap {
-  const now = new Date()
 
   return [
     {
       url: SITE_URL,
-      lastModified: now,
       changeFrequency: 'daily',
       priority: 1,
     },
     {
       url: `${SITE_URL}/exams`,
-      lastModified: now,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/concepts`,
-      lastModified: now,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/about`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.5,
     },
     {
       url: `${SITE_URL}/contact`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.5,
     },
-    { url: `${SITE_URL}/apps`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${SITE_URL}/privacy/the-sori`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${SITE_URL}/apps`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${SITE_URL}/privacy/the-sori`, changeFrequency: 'monthly', priority: 0.4 },
     {
       url: `${SITE_URL}/privacy`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.4,
     },
     {
       url: `${SITE_URL}/support`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.5,
     },
     {
       url: `${SITE_URL}/terms`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.4,
     },
@@ -67,19 +60,17 @@ function createStaticEntries(): MetadataRoute.Sitemap {
 async function createCertEntries(): Promise<MetadataRoute.Sitemap> {
   const slugs = await getCertSlugs()
   const certs = await Promise.all(slugs.map((slug) => getCertContent(slug)))
-  const lastModified = new Date()
 
   return certs.flatMap((cert) => {
     if (!cert) return []
     const base = `${SITE_URL}/exams/${cert.slug}`
 
     return [
-      { url: base, lastModified, changeFrequency: 'weekly' as const, priority: 0.8 },
-      { url: `${base}/summary`, lastModified, changeFrequency: 'monthly' as const, priority: 0.8 },
-      { url: `${base}/info`, lastModified, changeFrequency: 'monthly' as const, priority: 0.7 },
-      ...cert.units.map((unit) => ({
+      { url: base, changeFrequency: 'weekly' as const, priority: 0.8 },
+      { url: `${base}/summary`, changeFrequency: 'monthly' as const, priority: 0.8 },
+      { url: `${base}/info`, changeFrequency: 'monthly' as const, priority: 0.7 },
+      ...cert.units.filter(unit => !Object.hasOwn(shared, base.replace(SITE_URL, '') + '/questions/' + unit.id)).map((unit) => ({
         url: `${base}/questions/${unit.id}`,
-        lastModified,
         changeFrequency: 'monthly' as const,
         priority: 0.7,
       })),
@@ -88,23 +79,20 @@ async function createCertEntries(): Promise<MetadataRoute.Sitemap> {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const staticEntries = [...createStaticEntries(), ...(await createCertEntries())]
+  const staticEntries = [...createStaticEntries(), ...guidePaths.map(p=>({url:SITE_URL+p,lastModified:"2026-12-16"})), ...(await createCertEntries())]
 
   try {
     const apps = await getAppsWithConceptCounts()
     const examEntries = apps.flatMap((app) => {
-      const lastModified = app.updated_at || app.created_at || new Date()
 
       return [
         {
           url: `${SITE_URL}/exams/${app.bundle_id}`,
-          lastModified,
           changeFrequency: 'weekly' as const,
           priority: 0.8,
         },
         ...(app.app_category !== '공무원 시험' || app.conceptCount > 0 ? [{
           url: `${SITE_URL}/exams/${app.bundle_id}/concepts`,
-          lastModified,
           changeFrequency: 'weekly' as const,
           priority: 0.7,
         }] : []),

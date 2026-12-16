@@ -1,3 +1,4 @@
+import { GuideShelf } from '@/components/Guides'
 export const metadata = { alternates: { canonical: '/' } }
 
 import Link from 'next/link'
@@ -19,21 +20,20 @@ export default async function Home() {
 
   return (
     <div>
-      <h1 className="border-b border-foreground pb-2 text-lg font-bold">전체 자료</h1>
-
-      <ul className="border-b bg-muted/40 text-sm">
-        <li className="flex gap-3 border-b px-3 py-2 last:border-b-0">
-          <span className="shrink-0 font-bold text-emerald-700">공지</span>
-          <span>
-            {questionExams.length}개 종목 예상문제 {totalQuestions.toLocaleString()}문항을 단원별로 올렸습니다.
-            모든 문항에 정답과 해설이 있습니다.
-          </span>
-        </li>
-        <li className="flex gap-3 px-3 py-2">
-          <span className="shrink-0 font-bold text-emerald-700">안내</span>
-          <span>왼쪽 메뉴에서 종목을 고르면 예상문제, 핵심요약, 시험 정보를 볼 수 있습니다.</span>
-        </li>
-      </ul>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'Organization',name:'JMK Contents',url:'https://www.jmkcontents.com'})}}/>
+      <section className="rounded-2xl bg-emerald-950 p-5 text-white sm:p-8">
+        <p className="text-xs font-semibold tracking-widest text-emerald-200">JMK CONTENTS　/　시험 학습센터</p>
+        <h1 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">자격증·공무원 시험 공부방</h1>
+        <p className="mt-3 max-w-xl break-keep text-sm leading-6 text-emerald-50">처음이라면 시험 방식과 준비 순서를 확인하세요. 시험을 앞두고 있다면 시간을 재고 한 회를 푼 뒤, 틀린 단원으로 돌아가 보세요.</p>
+        <div className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
+          <Link className="rounded-lg bg-white px-4 py-3 text-emerald-950" href="/guides">시험별 가이드</Link>
+          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="/exams/civil-service-grade-9#past-papers">9급 기출·최종정답</Link>
+          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="#practice">단원별 문제</Link>
+        </div>
+      </section>
+      <GuideShelf />
+      <h2 id="practice" className="mt-9 border-b border-foreground pb-2 text-lg font-bold">전체 자료</h2>
+      <p className="mt-2 text-sm leading-6 text-muted-foreground">예상문제 {questionExams.length}개 종목 · 공통과목 포함 {totalQuestions.toLocaleString()}문항. 단원에서 정답과 해설을 펼칠 수 있습니다. <Link href="/editorial" className="underline">자료 출처와 편집 기준</Link></p>
 
       <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-8 lg:grid-cols-2">
         {boards.map(({ exam, cert }) =>

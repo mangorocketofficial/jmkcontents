@@ -1,3 +1,4 @@
+import shared from '@/data/shared-units.json'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -28,10 +29,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const unit = cert?.units.find((entry) => entry.id === unitId)
   if (!cert || !unit) return {}
 
+  const path = '/exams/' + bundle_id + '/questions/' + unit.id
   return {
     title: `${cert.name} ${unit.name} 예상문제 ${unit.questions.length}문항 - JMK Contents`,
     description: `${certTitle(cert)} 「${unit.name}」 단원 예상문제 ${unit.questions.length}문항과 해설입니다.`,
-    alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/questions/${unit.id}` },
+    alternates: { canonical: SITE_URL + ((shared as Record<string,string>)[path] || path) },
   }
 }
 

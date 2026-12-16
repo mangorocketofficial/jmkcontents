@@ -1,3 +1,4 @@
+import { GuideLink } from '@/components/Guides'
 import { PastPapers } from '@/components/PastPapers'
 import { getSiteExams } from '@/lib/site-menu'
 import { notFound } from 'next/navigation'
@@ -128,6 +129,8 @@ export default async function ExamPage({ params }: ExamPageProps) {
         )}
       </div>
 
+      <GuideLink slug={bundle_id} />
+      {bundle_id.startsWith('civil-service-') && <Link href="/insights" className="mb-4 block text-sm font-semibold underline">9급 국가직·지방직 10개년 기출 분석 →</Link>}
       <PastPapers slug={bundle_id} />
       {cert ? (
         <>
