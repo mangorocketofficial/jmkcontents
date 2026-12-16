@@ -275,8 +275,8 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </table>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            공단이 공개한 회차별 응시자·합격자 수를 연도별로 더한 값입니다. {info.fetched_on} 기준이며, 최근 연도는
-            아직 집계되지 않은 회차가 있을 수 있습니다.
+            공단 공개 자료 기준입니다. 회차별 합산과 연간 검정현황은 집계 범위가 다를 수 있습니다.
+            {bundle_id === 'miyongsa-ilban' && ' 2026.12.16 정정 · 2021~2025년 수치를 큐넷 연간 검정현황으로 교체했습니다.'}
           </p>
         </section>
       )}

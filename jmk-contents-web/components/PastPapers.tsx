@@ -22,7 +22,7 @@ export function PastPapers({ slug }: { slug: string }) {
           <summary className="cursor-pointer py-3 font-semibold">{year}년 기출문제</summary>
           {regions.map(region => {
             const name = region === 'local' ? '지방직' : '국가직'
-            const special = current[0] === 'education' ? (year === 2026 ? 'edu' : '') :
+            const special = current[0] === 'education' ? (region === 'national' || year >= 2023 ? 'edu' : '') :
               current[0] === 'labor' ? (year >= 2018 ? 'labor' : '') : current[0] === 'social-welfare' ? 'welfare' : 'admin'
             const ids = current[0] === 'english' ? ['english'] : ['korean','english','law',special].filter(Boolean)
             return <div key={region} className="mb-3 flex flex-wrap items-center gap-2">
@@ -32,7 +32,7 @@ export function PastPapers({ slug }: { slug: string }) {
             </div>
           })}
         </details>)}
-      <p className="mt-3 text-xs text-muted-foreground">출처 · <a className="underline" href="https://gongmuwon.gosi.kr/oprut/EvmArChcPrblmCransSbjctInqSbjctLst.do">국가공무원 채용시스템</a> / 교육학개론은 2026년, 노동법개론은 2018년부터 제공합니다.</p>
+      <p className="mt-3 text-xs text-muted-foreground">출처 · <a className="underline" href="https://gongmuwon.gosi.kr/oprut/EvmArChcPrblmCransSbjctInqSbjctLst.do">국가공무원 채용시스템</a> / 교육학개론은 국가직 2017년·지방직 2023년, 노동법개론은 2018년부터 제공합니다.</p>
     </section>
   )
 }

@@ -5,6 +5,7 @@ import path from 'node:path'
 if (process.env.FIREBASE_SERVICE_ACCOUNT_KEY) {
   execFileSync(process.execPath, ['scripts/snapshot-public.mjs'], { stdio: 'inherit' })
 }
+await import('./shared-units.mjs')
 const stage = path.resolve('.pages-build')
 await rm(stage, { recursive: true, force: true })
 await mkdir(stage)
@@ -16,6 +17,8 @@ for (const name of ['app', 'components', 'lib', 'data', 'public', 'postcss.confi
     filter: file => !excluded.has(file) && !file.split(path.sep).includes('__tests__'),
   })
 }
+const {collect} = await import('./study-stats.mjs')
+await collect(stage)
 const copy = (source, dest) => cp(source, path.join(stage, dest))
 await mkdir(path.join(stage, 'app/contact'))
 await copy('cloudflare/contact.tsx', 'app/contact/page.tsx')

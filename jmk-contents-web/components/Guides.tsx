@@ -1,0 +1,25 @@
+import Link from 'next/link'
+import { courses } from '@/lib/cert-guides'
+import { civil } from '@/lib/civil-guides'
+export const guides=[...courses,...civil]
+export const guidePaths=['/editorial','/guides','/insights',...guides.map(c=>'/guides/'+c.slug)]
+export function GuideShelf(){
+ return <section className="mt-6 space-y-6">
+ <Link href="/insights" className="block rounded-xl border-l-4 border-emerald-600 bg-muted px-5 py-4">
+ <span className="text-xs font-semibold text-emerald-700">기출 분석　2017 — 2026</span><strong className="mt-1 block text-lg">9급 기출 1,600문항에서 찾은 표현의 변화 →</strong>
+ <p className="mt-1 text-sm">국어 ‘추론’은 두 시험에서 모두 증가했습니다. 행정법 ‘취소소송’은 어땠을까요?</p></Link>
+ <div><h2 className="mb-3 text-lg font-bold">자격증 준비 가이드</h2>
+ <div className="grid gap-3 sm:grid-cols-2">{courses.map((c,i)=>
+ <Link key={c.slug} href={'/guides/'+c.slug} className={'rounded-xl border p-4 hover:border-emerald-600 '+(i===0?'sm:col-span-2 bg-emerald-50 dark:bg-emerald-950':'')}>
+ <b>{c.name} ↗</b><p className="mt-1 text-sm leading-6 text-muted-foreground">{c.intro.split('. ')[0]}.</p></Link>)}</div></div>
+ <div><h2 className="mb-2 text-lg font-bold">공무원 시험 가이드</h2>
+ {civil.map(c=><Link className="flex flex-wrap items-center justify-between gap-1 border-b py-3 text-sm hover:underline" href={'/guides/'+c.slug} key={c.slug}><b>{c.name}</b><span className="text-muted-foreground">{c.subject} →</span></Link>)}</div>
+ </section>
+}
+export function GuideLink({slug}:{slug:string}){
+ const item=guides.find(c=>c.slug===slug)
+ return item?<Link className="mb-4 block rounded-xl border border-emerald-700/30 bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-950 dark:bg-emerald-950 dark:text-emerald-100" href={'/guides/'+slug}>{item.name} 가이드 · {'plan' in item?'합격률과 7일·14일 계획':'과목별 학습법과 자료 활용'} →</Link>:null
+}
+export function FAQ({items}:{items:string[][]}){
+ return <div>{items.map(([q,a])=><details className="border-b py-3" key={q}><summary className="cursor-pointer font-semibold">{q}</summary><p className="pt-3">{a}</p></details>)}</div>
+}

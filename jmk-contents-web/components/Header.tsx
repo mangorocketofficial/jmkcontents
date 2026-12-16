@@ -6,9 +6,10 @@ export function Header() {
       <div className="mx-auto flex w-full max-w-[1120px] items-end justify-between px-4 py-3">
         <Link href="/" className="flex items-baseline gap-2">
           <span className="text-xl font-bold">JMK Contents</span>
-          <span className="hidden text-xs text-muted-foreground sm:inline">자격증 필기 공부방</span>
+          <span className="hidden text-xs text-muted-foreground sm:inline">시험 학습센터</span>
         </Link>
         <nav className="flex flex-wrap justify-end gap-x-3 gap-y-1 text-sm">
+          <Link href="/guides" className="hover:underline">가이드</Link>
           <Link href="/exams" className="hover:underline">종목 목록</Link>
           <Link href="/concepts" className="hover:underline">핵심개념</Link>
           <Link href="/apps" className="hover:underline">앱 다운로드</Link>

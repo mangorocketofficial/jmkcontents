@@ -1,3 +1,4 @@
+import { GuideLink } from '@/components/Guides'
 import { PastPapers } from '@/components/PastPapers'
 import { getSiteExams } from '@/lib/site-menu'
 import { notFound } from 'next/navigation'
@@ -128,6 +129,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
         )}
       </div>
 
+      <GuideLink slug={bundle_id} />
       <PastPapers slug={bundle_id} />
       {cert ? (
         <>

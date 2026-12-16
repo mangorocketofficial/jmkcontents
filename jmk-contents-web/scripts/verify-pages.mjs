@@ -45,6 +45,18 @@ for (const cert of jsonDir('data/cert')) {
     }
   }
 }
+const aliases = JSON.parse(read('data/shared-units.json'))
+for (const [from,to] of Object.entries(aliases)) {
+  assert(expected.has(to) && expected.delete(from) && !aliases[to])
+  assert(html(from).includes('rel="canonical" href="' + site + to + '"'))
+}
+for (const route of ['/editorial','/insights','/guides',...readdirSync(path.join(out,'guides')).filter(p=>p.endsWith('.html')).map(p=>'/guides/'+p.slice(0,-5))]) {
+  expected.add(route)
+  if (route.startsWith('/guides/')) {
+    const graph=JSON.parse(html(route).match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])
+    assert(graph['@graph'][2].mainEntity.every(q=>html(route).includes(q.name)))
+  }
+}
 const xml = read(path.join(out, 'sitemap.xml'))
 const urls = new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]))
 for (const route of expected) {
@@ -110,4 +122,4 @@ for (const exam of ['grade-9', 'english', 'education', 'labor', 'social-welfare'
     assert.equal(readFileSync(path.join(out, file)).subarray(0,5).toString(), '%PDF-', file)
   }
 }
-assert.equal(papers.size, 121)
+assert.equal(papers.size, 133)
