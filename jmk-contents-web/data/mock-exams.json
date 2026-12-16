@@ -180,6 +180,27 @@
     "questions": 120,
     "sha256": "31e8a830f0735cd88e0f73880e83e9c7e8dfb76a108589cf04de2da7c450d4e9"
   },
+  "konkeuriteugineungsa": {
+    "bytes": 152215,
+    "edition": "2026-12-16",
+    "minutes": 60,
+    "questions": 60,
+    "sha256": "95adcfaa118ff7fe28a1191b761b55f15388f04f8ca8e23c8eabfcbd2c0423d8"
+  },
+  "konkeuriteugisa": {
+    "bytes": 181558,
+    "edition": "2026-12-16",
+    "minutes": 120,
+    "questions": 80,
+    "sha256": "69e36dd906b70be549ee68b8c380c5644fa955b2e84d4b7a37c678042ec24606"
+  },
+  "konkeuriteusaneobgisa": {
+    "bytes": 170791,
+    "edition": "2026-12-16",
+    "minutes": 120,
+    "questions": 80,
+    "sha256": "75e0e9151a8f38fdec5b380ff992450b56bf07a647c52f9c3f30260e50d61386"
+  },
   "miyongsa": {
     "bytes": 148819,
     "edition": "2026-12-11",

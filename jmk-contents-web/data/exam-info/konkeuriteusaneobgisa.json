@@ -1,0 +1,178 @@
+{
+ "slug": "konkeuriteusaneobgisa",
+ "name": "콘크리트산업기사",
+ "jm_cd": "2048",
+ "fetched_on": "2026-12-16",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 469,
+    "passed": 156,
+    "rate": 33.3,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 166,
+    "passed": 110,
+    "rate": 66.3,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 478,
+    "passed": 151,
+    "rate": 31.6,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 180,
+    "passed": 114,
+    "rate": 63.3,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 561,
+    "passed": 162,
+    "rate": 28.9,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 173,
+    "passed": 115,
+    "rate": 66.5,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 466,
+    "passed": 162,
+    "rate": 34.8,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 160,
+    "passed": 94,
+    "rate": 58.8,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 536,
+    "passed": 188,
+    "rate": 35.1,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 195,
+    "passed": 141,
+    "rate": 72.3,
+    "rounds": 2
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학에 개설되어 있는 토목, 건축 관련학과 등",
+  "시험과목",
+  "- 필기 : 1. 콘크리트재료 및 배합 2. 콘크리트제조, 시험 및 품질관리 3. 콘크리트의 시공 4. 콘크리트 구조 및 유지관리",
+  "- 실기 :콘크리트 일반 작업",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 과목당 20문항(과목당 30분)",
+  "- 실기 : 복합형[필답형(1시간 30분, 60점) + 작업형 (4시간 정도, 40점)]",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 과목당 40점이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}

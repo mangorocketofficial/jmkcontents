@@ -44,6 +44,10 @@ const CERTS = [
   { slug: 'wiheommulgineungsa', name: '위험물기능사', jmCd: '6697', grdCd: '40' },
   { slug: 'wiheommulsaneobgisa', name: '위험물산업기사', jmCd: '2121', grdCd: '31' },
   { slug: 'wiheommulgineungjang', name: '위험물기능장', jmCd: '3360', grdCd: '20' },
+  // 2026-12-16 추가. 콘크리트 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'konkeuriteugisa', name: '콘크리트기사', jmCd: '1048', grdCd: '30' },
+  { slug: 'konkeuriteusaneobgisa', name: '콘크리트산업기사', jmCd: '2048', grdCd: '31' },
+  { slug: 'konkeuriteugineungsa', name: '콘크리트기능사', jmCd: '7020', grdCd: '40' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

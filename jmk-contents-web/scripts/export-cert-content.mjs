@@ -40,6 +40,11 @@ const HAZMAT = {
   icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/95/9f/ba959f92-22f3-6a2a-60a3-e6f337002b8b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg',
 }
 
+const CONCRETE = {
+  cert: 'concrete', authority: QNET,
+  icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/78/d0/0c78d042-4424-8f42-81a2-de418e32ed4d/AppIcon-0-0-1x_U007emarketing-0-8-0-P3-85-220.png/512x512bb.jpg',
+}
+
 const CIVIL_SERVICE = {
   name: '인사혁신처',
   url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
@@ -132,6 +137,15 @@ const CERTS = [
   { ...HAZMAT, slug: 'wiheommulgineungsa', name: '위험물기능사', category: '기능사', db: 'content_craft.db', passRule: 'total',
     examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
   { ...HAZMAT, slug: 'wiheommulgineungjang', name: '위험물기능장', category: '기타전문자격증', db: 'content_master.db', passRule: 'total',
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
+  // 콘크리트: 9.2.0에서 콘크리트기사 앱(6742433416)에 산업기사·기능사를 과정(tracks)으로 합쳤다(2026-12-16 심사 제출).
+  // 과정마다 페이지 하나: 기사 content.db, 산업기사 content_2.db, 기능사 content_3.db. 예상문제만 올린다.
+  // 아이콘은 구 앱(8.9.0) 것이다. 9.2.0이 출시되면 다시 받는다.
+  { ...CONCRETE, slug: 'konkeuriteugisa', name: '콘크리트기사', category: '기사', db: 'content.db', passRule: 'per_subject',
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  { ...CONCRETE, slug: 'konkeuriteusaneobgisa', name: '콘크리트산업기사', category: '산업기사', db: 'content_2.db', passRule: 'per_subject',
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  { ...CONCRETE, slug: 'konkeuriteugineungsa', name: '콘크리트기능사', category: '기능사', db: 'content_3.db', passRule: 'total',
     examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
