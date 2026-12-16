@@ -245,6 +245,18 @@ const CERTS = [
       pass_text: '필기 합격선은 지방자치단체와 모집 구분, 선발 인원에 따라 달라집니다. 해당 연도 시험 공고를 확인하세요.',
     },
   },
+  // 9급 고용노동직: GPT가 만든 앱, 2026-12-16 Claude 검수 후 9.2.1 심사 제출. 출시 뒤 storePending을 지우고 다시 만든다.
+  // 노동법개론 예상문제 75개는 모두 법령 문항(is_law)이고 review_status가 unreviewed다. 12/16 검수에서 현행 법령과
+  // 대조해 오류가 없었고, 과목 전체가 법령이라 빼면 노동법개론이 비므로 사회복지직과 달리 올린다.
+  { cert: 'civil_labor', slug: 'civil-service-labor', name: '9급 공무원 고용노동직', category: '공무원 시험',
+    authority: CIVIL_SERVICE, keepCatalog: true, storePending: true, requireExplanation: true, okStatuses: ['ok', 'unreviewed'],
+    mock: { counts: { 국어: 25, 영어: 25, 행정법총론: 25, 노동법개론: 25 },
+      scope: '2027년 고용노동직 필기 과목 기준 · 과목당 25문항' },
+    info: {
+      question_count_text: '2027년부터 국어·영어·행정법총론·노동법개론 각 25문항, 총 100문항. 한국사는 한국사능력검정시험 3급 이상으로 대체됩니다.',
+      pass_text: '필기 합격선은 모집 구분과 선발 인원에 따라 달라집니다. 해당 연도 시험 공고를 확인하세요.',
+    },
+  },
   { cert: 'civil_english', slug: 'civil-service-english', name: '9급 공무원 영어', category: '공무원 시험',
     authority: CIVIL_SERVICE, keepCatalog: true, requireExplanation: true,
     mock: { counts: { 영어: 25 }, scope: '2027년 기준 영어 과목 25문항', practiceTime: true },
