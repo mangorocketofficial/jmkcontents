@@ -26,6 +26,7 @@ const KCA = { name: '한국커피협회', url: 'https://www.kcoffee.or.kr' }
 //   db: 과정의 콘텐츠 DB 파일(기본 content.db, 나머지 과정은 content_<과정 id>.db).
 //   examRules: 그 과정의 앱 모의고사 규칙(tracks[].exam). config.yaml 맨 위 exam은 첫 과정 것이다.
 //   sources: 올릴 문항의 source(기본 ['expected']). 위 머리 주석의 예외 참고.
+//   excludeLaw: questions.is_law = 1인 문항(법령·제도 문항)을 빼고 올린다.
 const JCCI = { name: '日本商工会議所 · 各地商工会議所', url: 'https://www.kentei.ne.jp/bookkeeping' }
 const BOKI = {
   cert: 'boki', category: '기타전문자격증', authority: JCCI, sources: ['past'],
@@ -232,6 +233,18 @@ const CERTS = [
       pass_text: '필기 합격선은 모집 구분과 선발 인원에 따라 달라집니다. 해당 연도 시험 공고를 확인하세요.',
     },
   },
+  // 9급 사회복지직: 새 앱이 심사 중(2026-12-16 준비). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
+  { cert: 'civil_welfare', slug: 'civil-service-social-welfare', name: '9급 공무원 사회복지직', category: '공무원 시험',
+    // 사회복지학개론 예상문제는 GPT가 만든 DB라 review_status가 unreviewed로 남아 있다. 2026-12-16 Claude 검수(전 문항)를 마쳤다.
+    // 법령·제도 문항(is_law)은 다른 종목처럼 사이트에 올리지 않는다.
+    authority: CIVIL_SERVICE, storePending: true, requireExplanation: true, okStatuses: ['ok', 'unreviewed'], excludeLaw: true,
+    mock: { counts: { 국어: 25, 영어: 25, 행정법총론: 25, 사회복지학개론: 25 },
+      scope: '2027년 사회복지직 필기 과목 기준 · 과목당 25문항' },
+    info: {
+      question_count_text: '2027년부터 국어·영어·행정법총론·사회복지학개론 각 25문항, 총 100문항. 한국사는 한국사능력검정시험 3급 이상으로 대체됩니다.',
+      pass_text: '필기 합격선은 지방자치단체와 모집 구분, 선발 인원에 따라 달라집니다. 해당 연도 시험 공고를 확인하세요.',
+    },
+  },
   { cert: 'civil_english', slug: 'civil-service-english', name: '9급 공무원 영어', category: '공무원 시험',
     authority: CIVIL_SERVICE, keepCatalog: true, requireExplanation: true,
     mock: { counts: { 영어: 25 }, scope: '2027년 기준 영어 과목 25문항', practiceTime: true },
@@ -352,6 +365,7 @@ for (const entry of CERTS) {
     FROM questions q
     LEFT JOIN explanations e ON e.question_id = q.id
     WHERE q.source IN (${sourceList}) AND q.review_status IN (${okList}) AND q.unit_id IS NOT NULL
+      ${entry.excludeLaw ? 'AND q.is_law = 0' : ''}
       ${entry.requireExplanation ? "AND length(trim(e.answer_basis)) > 0" : ''}
       AND NOT EXISTS (SELECT 1 FROM media m WHERE m.question_id = q.id)
       AND NOT EXISTS (SELECT 1 FROM choices c WHERE c.question_id = q.id

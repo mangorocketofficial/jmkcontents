@@ -36,6 +36,14 @@
     "scope": "2027년 일반행정 필기 과목 기준 · 과목당 25문항",
     "sha256": "d1ab5fdcc948c312a0afa4a55a26efab67190a48fda733924397d5026b120de7"
   },
+  "civil-service-social-welfare": {
+    "bytes": 146681,
+    "edition": "2026-12-16",
+    "minutes": 110,
+    "questions": 100,
+    "scope": "2027년 사회복지직 필기 과목 기준 · 과목당 25문항",
+    "sha256": "78f0e271cd364c6d544876dc56bf81cdc8e06ea3c6b19a375cbad1caf0b1c23c"
+  },
   "comactiv1": {
     "bytes": 138133,
     "edition": "2026-12-11",
