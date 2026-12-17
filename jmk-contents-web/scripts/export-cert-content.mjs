@@ -52,8 +52,8 @@ const CIVIL_SERVICE = {
 }
 
 const CERTS = [
-  { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true,
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/e8/f3/8ee8f32c-e1db-95bd-0653-06369648b17e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 필기와 실기 3D를 함께 안내하는 data/exams의 앱 소개를 유지한다.
+  { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true, keepCatalog: true },
   { cert: 'excavator', slug: 'gulchakgiunjeongineungsa', name: '굴착기운전기능사', category: '기능사', authority: QNET,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/e0/15/23e0157f-3bbb-87b7-50b5-5a52e3629033/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'hair', slug: 'miyongsa-ilban', name: '미용사(일반)', category: '기능사', authority: QNET,

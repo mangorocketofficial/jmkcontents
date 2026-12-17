@@ -26,6 +26,7 @@ export async function generateStaticParams() {
 }
 
 export const revalidate = 3600
+const forkliftSlug = 'jigechaunjeongineungsa'
 
 // 종목 정보(Firestore)를 못 읽어도 콘텐츠 DB에 있는 종목은 게시판을 연다.
 function certAsApp(cert: CertContent | null): App | null {
@@ -54,17 +55,18 @@ export async function generateMetadata({ params }: ExamPageProps) {
 
   const civilExam = app.app_category === '공무원 시험'
   const generalRoom = civilExam || Boolean(app.official_exam_guide)
+  const forkliftDescription = bundle_id === forkliftSlug ? app.description : undefined
   return {
     title: cert
       ? `${certTitle(cert)} 예상문제·핵심요약·시험 정보 - JMK Contents`
       : `${app.app_name} - ${generalRoom ? '필기 공부방' : '핵심개념'} - JMK Contents`,
-    description: cert
+    description: forkliftDescription ?? (cert
       ? `${certTitle(cert)} 예상문제 ${countQuestions(cert).toLocaleString()}문항과 해설, 단원별 핵심요약, 시험 정보`
-      : generalRoom ? app.description : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`,
+      : generalRoom ? app.description : `${app.app_name_full || app.app_name} 자격증 시험 핵심개념`),
     alternates: { canonical: `/exams/${bundle_id}` },
     openGraph: {
       title: `${app.app_name} ${civilExam ? '시험 학습' : '자격증 시험 학습'}`,
-      description: generalRoom ? app.description : `${app.app_name_full || app.app_name} 핵심개념`,
+      description: forkliftDescription ?? (generalRoom ? app.description : `${app.app_name_full || app.app_name} 핵심개념`),
       url: `https://www.jmkcontents.com/exams/${bundle_id}`,
       type: 'website',
       ...(app.icon_url ? { images: [{ url: app.icon_url }] } : {}),
@@ -104,7 +106,8 @@ export default async function ExamPage({ params }: ExamPageProps) {
     return ios || android ? [{ name: entry.name, ios, android }] : []
   })
   const hasAppDownloads = storeLinks.length > 0 || relatedStoreApps.length > 0
-  const tossSearchOnly = bundle_id === 'jigechaunjeongineungsa'
+  const isForklift = bundle_id === forkliftSlug
+  const tossSearchOnly = isForklift
     && !storeLinks.some((link) => link.platform === 'toss')
   const descriptionInfo = extractAppLegalInfo(app.description)
   const fullDescriptionInfo = extractAppLegalInfo(app.description_full)
@@ -239,7 +242,9 @@ export default async function ExamPage({ params }: ExamPageProps) {
         <Card className="bg-muted/30">
           <CardHeader>
             <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
-            {!civilExam && <CardDescription>{app.app_name} 시험을 앱으로 준비하세요</CardDescription>}
+            {!civilExam && <CardDescription>
+              {isForklift ? '필기 기출문제 풀이와 실기 3D 연습을 한 앱에서 할 수 있습니다.' : `${app.app_name} 시험을 앱으로 준비하세요`}
+            </CardDescription>}
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex flex-wrap items-center gap-4">
@@ -266,6 +271,10 @@ export default async function ExamPage({ params }: ExamPageProps) {
                 </span>
               )}
             </div>
+
+            {isForklift && fullDescriptionInfo.cleanedText && (
+              <p className="whitespace-pre-line text-sm leading-relaxed">{fullDescriptionInfo.cleanedText}</p>
+            )}
 
             {relatedStoreApps.length > 0 && (
               <ul className="divide-y text-sm">

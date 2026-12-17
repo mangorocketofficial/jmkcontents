@@ -92,6 +92,13 @@ for (const app of storeApps) {
 for (const [slug, id] of [['adsp', '6843931183'], ['sqld', '6844384610'], ['bigdata', '6844863851']]) {
   assert(html('/exams/' + slug).includes('https://apps.apple.com/kr/app/id' + id), slug + ' App Store link')
 }
+const forkliftPath = '/exams/jigechaunjeongineungsa'
+const forkliftDownload = html(forkliftPath).match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
+assert(forkliftDownload?.includes('실기 3D') && forkliftDownload.includes('합격 패스'), '지게차 통합 앱 안내')
+const forkliftIos = forkliftDownload.match(/<a\b[^>]*data-store="ios"[^>]*>/)?.[0]
+assert(forkliftIos?.includes('href="https://apps.apple.com/kr/app/id6657958756"'), '지게차 통합 앱 기본 링크')
+assert(forkliftDownload.includes('href="https://apps.apple.com/kr/app/id6826761191"'), '지게차 별도 실기 앱 링크')
+assert(html('/guides/jigechaunjeongineungsa').includes('href="' + forkliftPath + '#app-download"'), '지게차 가이드 앱 안내 링크')
 const practiceExams = JSON.parse(read('data/mock-exams.json'))
 for (const [slug, practice] of Object.entries(practiceExams)) {
   const page = html('/exams/' + slug)
