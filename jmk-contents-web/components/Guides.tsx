@@ -5,6 +5,11 @@ export const guides=[...courses,...civil]
 export const guidePaths=['/editorial','/guides','/insights',...guides.map(c=>'/guides/'+c.slug)]
 export function GuideShelf(){
  return <section className="mt-6 space-y-6">
+ <Link href="/insights/forklift-top20" className="block rounded-xl border border-emerald-700/40 bg-emerald-50 p-5 dark:bg-emerald-950">
+  <span className="text-xs font-semibold">JMK 학습 분석 · 2026.12.17</span>
+  <strong className="mt-1 block text-lg">지게차 예상문제 오답률 TOP 20 →</strong>
+  <p className="mt-1 text-sm">60,660건의 풀이를 분석했습니다. 상위 20문항 중 13개가 장비구조에 속합니다. 어떤 보기에 답이 몰렸을까요?</p>
+ </Link>
  <Link href="/insights" className="block rounded-xl border-l-4 border-emerald-600 bg-muted px-5 py-4">
  <span className="text-xs font-semibold text-emerald-700">기출 분석　2017 — 2026</span><strong className="mt-1 block text-lg">9급 기출 1,600문항에서 찾은 표현의 변화 →</strong>
  <p className="mt-1 text-sm">국어 ‘추론’은 두 시험에서 모두 증가했습니다. 행정법 ‘취소소송’은 어땠을까요?</p></Link>

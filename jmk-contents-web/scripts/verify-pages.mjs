@@ -50,7 +50,7 @@ for (const [from,to] of Object.entries(aliases)) {
   assert(expected.has(to) && expected.delete(from) && !aliases[to])
   assert(html(from).includes('rel="canonical" href="' + site + to + '"'))
 }
-for (const route of ['/editorial','/insights','/guides',...readdirSync(path.join(out,'guides')).filter(p=>p.endsWith('.html')).map(p=>'/guides/'+p.slice(0,-5))]) {
+for (const route of ['/editorial','/insights','/insights/forklift-top20','/guides',...readdirSync(path.join(out,'guides')).filter(p=>p.endsWith('.html')).map(p=>'/guides/'+p.slice(0,-5))]) {
   expected.add(route)
   if (route.startsWith('/guides/')) {
     const graph=JSON.parse(html(route).match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])
@@ -132,3 +132,15 @@ for (const exam of ['grade-9', 'english', 'education', 'labor', 'social-welfare'
   }
 }
 assert.equal(papers.size, 133)
+
+const report=html('/insights/forklift-top20')
+const ranked=JSON.parse(read('data/forklift-top20.json'))
+assert.equal(new Set(ranked.map(r=>r.id)).size,20)
+let previous=1
+for(const [i,r] of ranked.entries()){
+ const n=r.counts.reduce((a,b)=>a+b,0)
+ const rate=(n-r.counts[r.answer-1])/n
+ assert(n>=30 && rate<=previous && report.includes('id="q'+(i+1)+'"'))
+ assert(html('/exams/jigechaunjeongineungsa/questions/'+r.unit).includes('id="'+r.id+'"'))
+ previous=rate
+}
