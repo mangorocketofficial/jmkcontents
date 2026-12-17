@@ -99,6 +99,9 @@ const forkliftIos = forkliftDownload.match(/<a\b[^>]*data-store="ios"[^>]*>/)?.[
 assert(forkliftIos?.includes('href="https://apps.apple.com/kr/app/id6657958756"'), '지게차 통합 앱 기본 링크')
 assert(forkliftDownload.includes('href="https://apps.apple.com/kr/app/id6826761191"'), '지게차 별도 실기 앱 링크')
 assert(html('/guides/jigechaunjeongineungsa').includes('href="' + forkliftPath + '#app-download"'), '지게차 가이드 앱 안내 링크')
+const excavatorDownload = html('/exams/gulchakgiunjeongineungsa').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
+assert(excavatorDownload?.includes('실기 3D') && excavatorDownload.includes('합격 패스'), '굴착기 통합 앱 안내')
+assert(excavatorDownload.includes('href="https://apps.apple.com/kr/app/id6677008911"'), '굴착기 통합 앱 링크')
 const practiceExams = JSON.parse(read('data/mock-exams.json'))
 for (const [slug, practice] of Object.entries(practiceExams)) {
   const page = html('/exams/' + slug)
