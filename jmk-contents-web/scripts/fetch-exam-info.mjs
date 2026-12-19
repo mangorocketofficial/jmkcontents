@@ -48,6 +48,10 @@ const CERTS = [
   { slug: 'konkeuriteugisa', name: '콘크리트기사', jmCd: '1048', grdCd: '30' },
   { slug: 'konkeuriteusaneobgisa', name: '콘크리트산업기사', jmCd: '2048', grdCd: '31' },
   { slug: 'konkeuriteugineungsa', name: '콘크리트기능사', jmCd: '7020', grdCd: '40' },
+  // 2026-12-19 추가. 철도신호 통합 앱(기사·산업기사·철도전기신호기능사 과정).
+  { slug: 'cheoldosinhogisa', name: '철도신호기사', jmCd: '1740', grdCd: '30' },
+  { slug: 'cheoldosinhosaneobgisa', name: '철도신호산업기사', jmCd: '2160', grdCd: '31' },
+  { slug: 'cheoldojeongisinhogineungsa', name: '철도전기신호기능사', jmCd: '6772', grdCd: '40' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
