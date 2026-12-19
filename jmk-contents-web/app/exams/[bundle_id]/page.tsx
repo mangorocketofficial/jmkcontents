@@ -28,7 +28,9 @@ export async function generateStaticParams() {
 export const revalidate = 3600
 const forkliftSlug = 'jigechaunjeongineungsa'
 // 필기 앱 안에 실기 3D가 들어간 통합 앱 (9.3)
-const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa'])
+const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa', 'hansigjorigineungsa'])
+// 실기가 3D가 아니라 과제 카드·암기·순서 플래너인 통합 앱
+const practicalCoachSlugs = new Set(['hansigjorigineungsa'])
 
 // 종목 정보(Firestore)를 못 읽어도 콘텐츠 DB에 있는 종목은 게시판을 연다.
 function certAsApp(cert: CertContent | null): App | null {
@@ -246,7 +248,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
           <CardHeader>
             <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
             {!civilExam && <CardDescription>
-              {isWrittenPractical ? '필기 기출문제 풀이와 실기 3D 연습을 한 앱에서 할 수 있습니다.' : `${app.app_name} 시험을 앱으로 준비하세요`}
+              {isWrittenPractical ? (practicalCoachSlugs.has(bundle_id) ? '필기 기출문제 풀이와 실기 코치(과제 카드·암기 훈련·순서 플래너·주방 타이머)를 한 앱에서 할 수 있습니다.' : '필기 기출문제 풀이와 실기 3D 연습을 한 앱에서 할 수 있습니다.') : `${app.app_name} 시험을 앱으로 준비하세요`}
             </CardDescription>}
           </CardHeader>
           <CardContent className="space-y-4">

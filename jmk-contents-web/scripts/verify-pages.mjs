@@ -102,6 +102,9 @@ assert(html('/guides/jigechaunjeongineungsa').includes('href="' + forkliftPath +
 const excavatorDownload = html('/exams/gulchakgiunjeongineungsa').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
 assert(excavatorDownload?.includes('실기 3D') && excavatorDownload.includes('합격 패스'), '굴착기 통합 앱 안내')
 assert(excavatorDownload.includes('href="https://apps.apple.com/kr/app/id6677008911"'), '굴착기 통합 앱 링크')
+const hansikDownload = html('/exams/hansigjorigineungsa').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
+assert(hansikDownload?.includes('실기 코치') && hansikDownload.includes('합격 패스'), '한식 통합 앱 안내')
+assert(hansikDownload.includes('href="https://apps.apple.com/kr/app/id6578423826"'), '한식 통합 앱 링크')
 const practiceExams = JSON.parse(read('data/mock-exams.json'))
 for (const [slug, practice] of Object.entries(practiceExams)) {
   const page = html('/exams/' + slug)

@@ -68,8 +68,8 @@ const CERTS = [
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/92/8b/c4928b96-b50b-e924-500c-4a4d5a453e61/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'safety_ind', slug: 'saneobanjeonsaneobgisa', name: '산업안전산업기사', category: '산업기사', authority: QNET, existing: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/2c/ff/392cff1b-4cd8-e973-1223-984a39476a9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
-  { cert: 'hansik', slug: 'hansigjorigineungsa', name: '한식조리기능사', category: '기능사', authority: QNET, existing: true,
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/14/d9/a314d917-c23a-9377-6e06-436af28e809f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 필기와 실기 코치를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3).
+  { cert: 'hansik', slug: 'hansigjorigineungsa', name: '한식조리기능사', category: '기능사', authority: QNET, existing: true, keepCatalog: true },
   { cert: 'yangsik', slug: 'yangsigjorigineungsa', name: '양식조리기능사', category: '기능사', includeReviewMaterials: true,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/00/8f/d8008f3d-7b2b-5d3a-dcf3-b26ddc5de5ca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg',
     authority: { ...QNET, url: 'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7911' } },
