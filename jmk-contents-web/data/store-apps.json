@@ -53,7 +53,7 @@
   {"name": "공인중개사 1차·2차 기출문제, 음성듣기", "category": "학습", "ios": "6746108245", "exam": "gonginjunggaesa"},
   {"name": "공인중개사 기출 - 문제풀이, 오답노트, 즐겨찾기", "category": "학습", "ios": "6504501130"},
   {"name": "공조냉동기계기능사-기출문제,해설강의,음성듣기", "category": "학습", "ios": "6743389573"},
-  {"name": "공조냉동기계기사-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745732899"},
+  {"name": "공조냉동기계기사-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745732899", "exam": "gongjonaengdonggigyegisa"},
   {"name": "공조냉동기계산업기사-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745935195"},
   {"name": "굴착기운전기능사 필기 기출문제 + 실기 3D 연습", "category": "학습", "ios": "6677008911", "android": "com.onepunch.gulchakgi", "exam": "gulchakgiunjeongineungsa"},
   {"name": "금속재료기능장-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6749433536"},

@@ -52,6 +52,10 @@ const CERTS = [
   { slug: 'cheoldosinhogisa', name: '철도신호기사', jmCd: '1740', grdCd: '30' },
   { slug: 'cheoldosinhosaneobgisa', name: '철도신호산업기사', jmCd: '2160', grdCd: '31' },
   { slug: 'cheoldojeongisinhogineungsa', name: '철도전기신호기능사', jmCd: '6772', grdCd: '40' },
+  // 2026-12-19 추가. 공조냉동 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'gongjonaengdonggigyegisa', name: '공조냉동기계기사', jmCd: '1730', grdCd: '30' },
+  { slug: 'gongjonaengdonggigyesaneobgisa', name: '공조냉동기계산업기사', jmCd: '2590', grdCd: '31' },
+  { slug: 'gongjonaengdonggigyegineungsa', name: '공조냉동기계기능사', jmCd: '6320', grdCd: '40' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
