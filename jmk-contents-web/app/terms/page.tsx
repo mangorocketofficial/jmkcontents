@@ -1,3 +1,5 @@
+export const metadata = { alternates: { canonical: '/terms' } }
+
 export default function TermsPage() {
   return (
     <div className="max-w-3xl text-[15px]">

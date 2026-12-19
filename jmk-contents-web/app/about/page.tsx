@@ -1,3 +1,6 @@
+import Link from 'next/link'
+export const metadata = { title: 'JMK Contents 소개 | 시험 학습센터', alternates: { canonical: '/about' } }
+
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 
 export default function AboutPage() {
@@ -6,7 +9,7 @@ export default function AboutPage() {
       <div className="mb-6">
         <h1 className="mb-4 border-b border-foreground pb-2 text-lg font-bold">JMK Contents 소개</h1>
         <p className="text-sm text-muted-foreground">
-          한국 자격증 시험 준비를 위한 최고의 파트너
+          자격증과 공무원 시험을 준비하는 분을 위한 민간 학습 서비스
         </p>
       </div>
 
@@ -16,7 +19,8 @@ export default function AboutPage() {
           <p className="text-lg text-muted-foreground">
             JMK Contents는 자격증 시험을 준비하는 모든 분들이 언제 어디서나
             효과적으로 학습할 수 있도록 돕는 것을 목표로 합니다.
-            30개 이상의 전문 학습 앱을 통해 최상의 학습 경험을 제공합니다.
+            모바일 앱과 웹 공부방을 운영하며 시험 자료를 정리합니다. 공공기관과 별도로 운영하며, 자체 예상문제와 시행처가 공개한 시험지를 구분해 제공합니다.
+            <Link href="/editorial" className="block mt-3 text-emerald-700 underline">제작 방법·AI 활용·통계 출처와 오류 정정 절차</Link>
           </p>
         </section>
 
@@ -42,12 +46,12 @@ export default function AboutPage() {
               <CardHeader>
                 <CardTitle>📝 기출문제</CardTitle>
                 <CardDescription>
-                  실제 시험 기출문제와 상세한 해설
+                  9급 국가직·지방직 원본 시험지
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
-                  최신 기출문제와 함께 상세한 해설을 제공하여
+                  연도별 시험지와 최종정답을 함께 제공하여
                   효과적인 학습이 가능합니다.
                 </p>
               </CardContent>

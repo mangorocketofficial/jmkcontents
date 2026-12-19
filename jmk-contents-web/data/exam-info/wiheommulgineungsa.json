@@ -1,0 +1,253 @@
+{
+ "slug": "wiheommulgineungsa",
+ "name": "위험물기능사",
+ "jm_cd": "6697",
+ "fetched_on": "2026-12-14",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-14",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-09-10",
+    "apply_end": "2026-09-11",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-08-24",
+    "apply_end": "2026-08-27",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 17438,
+    "passed": 6848,
+    "rate": 39.3,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 8400,
+    "passed": 3914,
+    "rate": 46.6,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 16981,
+    "passed": 6396,
+    "rate": 37.7,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 7864,
+    "passed": 3599,
+    "rate": 45.8,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 16542,
+    "passed": 6668,
+    "rate": 40.3,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 8735,
+    "passed": 3249,
+    "rate": 37.2,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 14100,
+    "passed": 5932,
+    "rate": 42.1,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 8238,
+    "passed": 3415,
+    "rate": 41.5,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 16322,
+    "passed": 7150,
+    "rate": 43.8,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 9188,
+    "passed": 4070,
+    "rate": 44.3,
+    "rounds": 4
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 : 화재예방과 소화방법, 위험물의 화학적 성질 및 취급",
+  "- 실기 :위험물 취급 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 60문항(60분)",
+  "- 실기 : 필답형(1시간 30분, 100점)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}

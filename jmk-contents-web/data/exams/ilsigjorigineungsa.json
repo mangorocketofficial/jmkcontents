@@ -1,0 +1,18 @@
+{
+  "app": {
+    "bundle_id": "ilsigjorigineungsa",
+    "app_name": "일식조리기능사",
+    "app_category": "기능사",
+    "status": "published",
+    "description": "일식조리기능사 필기 시험 정보와 학습 앱을 안내합니다.",
+    "created_at": "2026-12-11T00:00:00.000Z",
+    "updated_at": "2026-12-11T00:00:00.000Z",
+    "app_store_url": "https://apps.apple.com/kr/app/id6842769441",
+    "description_full": "필기는 일식 재료관리, 음식조리 및 위생관리 영역으로 객관식 60문항을 60분 동안 풉니다. 공부방의 예상문제와 모의고사 PDF는 준비 중입니다.",
+    "official_exam_guide": {
+      "name": "큐넷 일식조리기능사 시험 정보",
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=7912"
+    }
+  },
+  "concepts": []
+}

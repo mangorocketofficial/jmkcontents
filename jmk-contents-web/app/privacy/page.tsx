@@ -1,3 +1,5 @@
+export const metadata = { alternates: { canonical: '/privacy' } }
+
 import Link from 'next/link'
 
 export default function PrivacyPage() {
@@ -16,6 +18,27 @@ export default function PrivacyPage() {
             className="font-medium text-primary underline underline-offset-4"
           >
             Open The Sori / Inner Voice Privacy Policy
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">소방시설관리사 iOS 앱(App Store ID 6754192966)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sobangsiseolgwanrisa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            소방시설관리사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">경비지도사 1차·2차 iOS 앱(App Store ID 6753884712)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gyeongbijidosa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            경비지도사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">위험물 기능사·산업기사·기능장 iOS 앱(App Store ID 6740760119)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/wiheommul"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            위험물 자격증 앱 개인정보처리방침
           </Link>
         </section>
 

@@ -1,0 +1,25 @@
+{
+  "app": {
+    "bundle_id": "civil-service-english",
+    "app_name": "9급 공무원 영어",
+    "app_category": "공무원 시험",
+    "status": "published",
+    "description": "국가직 9급 공무원 영어 예상문제와 정답·해설입니다.",
+    "description_full": "9급 공채의 공통과목인 영어는 2027년부터 25문항으로 바뀝니다. 스토어에서 공개 중인 기존 영어 앱은 미국 App Store에서 확인할 수 있습니다.",
+    "categories": [
+      "어휘",
+      "문법·영작",
+      "대화",
+      "독해",
+      "실용문"
+    ],
+    "official_exam_guide": {
+      "name": "인사혁신처 2027년 9급 공채 개편 안내",
+      "url": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3"
+    },
+    "created_at": "2026-12-11T00:00:00.000Z",
+    "updated_at": "2026-12-11T00:00:00.000Z",
+    "app_store_url": "https://apps.apple.com/us/app/id6746146383"
+  },
+  "concepts": []
+}
