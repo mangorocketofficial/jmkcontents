@@ -1,3 +1,4 @@
+import {hasPractical} from '@/lib/practical'
 import {annualFor} from '@/lib/guide-annual'
 import {StudyStats} from './StudyStats'
 import {courses} from '@/lib/cert-guides'
@@ -44,7 +45,8 @@ export async function CertGuide({c}:{c:typeof courses[number]}) {
   {c.units.map(id=>{const q=cert.units.find(u=>u.id===id)!.questions[0];return <details key={id} className="rounded-lg border p-4"><summary className="cursor-pointer">{q.stem}<span className="mt-2 block text-sm">{q.choices.map((v,i)=><span className="block" key={i}>{i+1}. {v}</span>)}</span></summary><p className="mt-3 border-t pt-3"><b>정답 {q.answer}번</b> · {q.basis}</p><Link href={path+'/questions/'+id+'#'+q.id}>단원에서 보기</Link></details>})}</>}
   <h2 id="part5">{topics[5]}</h2><p>아래는 연습용 자기 점검표입니다. 시험 당일의 과제와 준비물은 <a href={'https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd='+c.code}>큐넷 종목 안내</a>와 공개문제를 확인하세요.</p>
   {c.practical.map((s,i)=><p key={i}><b>{['준비','수행','복기'][i]}</b>　{s}</p>)}
-  {c.slug==='jigechaunjeongineungsa' && <><Link className="block text-sm font-semibold" href={path+'/practical'}>움직이는 약도로 실기 코스 순서와 실격 기준 보기 →</Link><Link className="block text-sm font-semibold" href={path+'#app-download'}>실기 3D 무료 연습 범위와 합격 패스 확인하기 →</Link></>}
+  {hasPractical(c.slug) && <Link className="block text-sm font-semibold" href={path+'/practical'}>움직이는 약도로 실기 순서와 실격 기준 보기 →</Link>}
+  {c.slug==='jigechaunjeongineungsa' && <Link className="block text-sm font-semibold" href={path+'#app-download'}>실기 3D 무료 연습 범위와 합격 패스 확인하기 →</Link>}
   <h2 id="part6">{c.name} · {c.compare} 중 무엇을 먼저 준비할까?</h2><p>{c.diff}</p><Link href={'/exams/'+c.other}>{c.compare} 문제 살펴보기 →</Link>
   <h2 id="part7">{topics[7]}</h2><FAQ items={questionsFor(c)}/>
   <p className="border-t pt-4 text-sm">통계 기준 2021~2025년 · 2026년 12월 16일 연간 자료 대조. 학습 일정은 JMK의 제안입니다. {cert && <><Link href={path+'/info'}>시험 일정과 접수 정보</Link> · <a download href={'/mock-exams/'+c.slug+'.pdf'}>무료 모의고사 PDF</a></>}</p>

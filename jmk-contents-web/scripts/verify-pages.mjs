@@ -57,11 +57,14 @@ for (const route of ['/editorial','/insights','/insights/forklift-top20','/guide
     assert(graph['@graph'][2].mainEntity.every(q=>html(route).includes(q.name)))
   }
 }
-const practicalRoute = '/exams/jigechaunjeongineungsa/practical'
-expected.add(practicalRoute)
-const practicalPage = html(practicalRoute)
-for (const text of ['코스와 작업 순서', '실격 기준', '년 합격률', '실격 판단 연습', '고용24에서 과정 찾기']) assert(practicalPage.includes(text), '지게차 실기: ' + text)
-assert(html('/exams/jigechaunjeongineungsa').includes('href="' + practicalRoute + '"'), '지게차 실기 탭 링크')
+for (const [slug, text] of [['jigechaunjeongineungsa', '드럼통 위 화물 싣기'], ['gulchakgiunjeongineungsa', 'B지점 사이로 선회하기']]) {
+  const route = '/exams/' + slug + '/practical'
+  expected.add(route)
+  const page = html(route)
+  for (const part of [text, '코스와 작업 순서', '실격 기준', '년 합격률', '실격 판단 연습', '고용24에서 과정 찾기']) assert(page.includes(part), route + ': ' + part)
+  assert(html('/exams/' + slug).includes('href="' + route + '"'), route + ' 탭 링크')
+  assert(html('/guides/' + slug).includes('href="' + route + '"'), route + ' 가이드 링크')
+}
 const publishedStats = JSON.parse(read('.pages-build/data/study-stats.json'))
 for(const [slug,report] of Object.entries(publishedStats)){
  const rendered=html('/guides/'+slug)
