@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import { hasPractical } from '@/lib/practical'
 
 export interface SidebarExam {
   slug: string
@@ -80,6 +81,11 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
                         {exam.hasConcepts && (
                           <li>
                             <Link href={`${base}/concepts`} className="block px-2 py-0.5 hover:underline">핵심개념</Link>
+                          </li>
+                        )}
+                        {hasPractical(exam.slug) && (
+                          <li>
+                            <Link href={`${base}/practical`} className="block px-2 py-0.5 hover:underline">실기</Link>
                           </li>
                         )}
                       </ul>
