@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "eps-topik",
+    "app_category": "어학시험",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [],
+    "marketing_url": "https://jmkcontents.com/exams/eps-topik",
+    "created_at": "2026-12-19T00:00:00.000Z",
+    "app_name": "EPS-TOPIK 고용허가제 한국어능력시험",
+    "app_name_full": "EPS-TOPIK 고용허가제 한국어능력시험",
+    "description": "고용허가제 한국어능력시험(EPS-TOPIK) 읽기 예상문제와 영어 해설을 단원별로 정리했습니다.",
+    "description_full": "EPS-TOPIK을 앱의 읽기 예상문제와 영어 해설, 단원별 핵심요약, OX 퀴즈, 단어장으로 준비할 수 있습니다. 듣기 문제, 한국산업인력공단 공개문제 1,880문항, 모의고사와 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e6/25/b8e6258b-f99d-d795-99a5-7de681a9da7b/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6502868639",
+    "updated_at": "2026-12-19T00:00:00.000Z"
+  },
+  "concepts": []
+}
