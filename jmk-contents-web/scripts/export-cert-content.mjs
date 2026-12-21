@@ -69,8 +69,8 @@ const CERTS = [
   { cert: 'hair', slug: 'miyongsa-ilban', name: '미용사(일반)', category: '기능사', authority: QNET,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/d5/e8/ffd5e8a0-161a-f1d2-d4ae-2e13eb8a04ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   // 사이트의 기존 '미용사' 종목(miyongsa)은 네일 콘텐츠다(핵심개념이 네일 개론·네일미용 기술).
-  { cert: 'nail', slug: 'miyongsa', name: '미용사(네일)', category: '기능사', authority: QNET, existing: true,
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/b1/7a/91b17ad5-7e31-d480-a7b3-70458a85fc9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 필기와 실기 코치를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3).
+  { cert: 'nail', slug: 'miyongsa', name: '미용사(네일)', category: '기능사', authority: QNET, existing: true, keepCatalog: true },
   { cert: 'skin', slug: 'miyongsa-pibu', name: '미용사(피부)', category: '기능사', authority: QNET,
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/31/25/2a312543-5937-90d3-bc3a-f4994e99e7c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
   { cert: 'makeup', slug: 'miyongsa-makeup', name: '미용사(메이크업)', category: '기능사', authority: QNET,
