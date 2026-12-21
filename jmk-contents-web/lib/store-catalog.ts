@@ -7,6 +7,8 @@ export type StoreApp = {
   iosRegion?: 'jp' | 'us'
   android?: string
   exam?: string
+  /** 같은 앱을 함께 보여 줄 다른 시험 페이지 */
+  alsoExams?: string[]
 }
 
 export const storeApps: StoreApp[] = entries as StoreApp[]

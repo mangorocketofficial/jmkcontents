@@ -104,7 +104,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
     if (link.platform === 'android') return [url.searchParams.get('id')]
     return []
   }))
-  const relatedStoreApps = storeApps.filter(entry => entry.exam === bundle_id).flatMap(entry => {
+  const relatedStoreApps = storeApps.filter(entry => entry.exam === bundle_id || entry.alsoExams?.includes(bundle_id)).flatMap(entry => {
     const ios = entry.ios && !featuredStoreIds.has(entry.ios) ? appStoreUrl(entry.ios, entry.iosRegion) : null
     const android = entry.android && !featuredStoreIds.has(entry.android) ? googlePlayUrl(entry.android) : null
     return ios || android ? [{ name: entry.name, ios, android }] : []

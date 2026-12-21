@@ -16,7 +16,7 @@
   {"name": "산업안전기사·산업기사 실기 작업형 필답형", "category": "학습", "ios": "6837254514"},
   {"name": "조선해왕", "category": "게임", "ios": "6834735503", "android": "com.jmkcontents.joseonhaewang"},
   {"name": "정리정돈 · 자취방", "category": "게임", "ios": "6833919261"},
-  {"name": "전기기능사 실기 연습", "category": "학습", "ios": "6829219615", "android": "com.greak.electricalpractice", "exam": "jeongigineungsa"},
+  {"name": "전기 실기 연습 - 기능사·산업기사·기사", "category": "학습", "ios": "6829219615", "android": "com.greak.electricalpractice", "exam": "jeongigineungsa", "alsoExams": ["jeongigisa"]},
   {"name": "한식조리기능사 실기 연습 (별도 앱)", "category": "학습", "ios": "6829392247", "android": "com.greak.hansikpractice", "exam": "hansigjorigineungsa"},
   {"name": "지게차운전기능사 실기 (별도 앱)", "category": "학습", "ios": "6826761191", "exam": "jigechaunjeongineungsa"},
   {"name": "9급국가직공무원영어-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6746146383", "iosRegion": "us", "exam": "civil-service-english"},
