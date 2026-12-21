@@ -66,8 +66,8 @@ const CERTS = [
   // 필기와 실기 3D를 함께 안내하는 data/exams의 앱 소개를 유지한다.
   { cert: 'forklift', slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', category: '기능사', authority: QNET, existing: true, keepCatalog: true },
   { cert: 'excavator', slug: 'gulchakgiunjeongineungsa', name: '굴착기운전기능사', category: '기능사', authority: QNET, keepCatalog: true },
-  { cert: 'hair', slug: 'miyongsa-ilban', name: '미용사(일반)', category: '기능사', authority: QNET,
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/d5/e8/ffd5e8a0-161a-f1d2-d4ae-2e13eb8a04ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg' },
+  // 필기와 실기 코치를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3).
+  { cert: 'hair', slug: 'miyongsa-ilban', name: '미용사(일반)', category: '기능사', authority: QNET, keepCatalog: true },
   // 사이트의 기존 '미용사' 종목(miyongsa)은 네일 콘텐츠다(핵심개념이 네일 개론·네일미용 기술).
   // 필기와 실기 코치를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3).
   { cert: 'nail', slug: 'miyongsa', name: '미용사(네일)', category: '기능사', authority: QNET, existing: true, keepCatalog: true },

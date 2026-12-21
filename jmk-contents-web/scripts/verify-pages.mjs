@@ -116,6 +116,9 @@ assert(hansikDownload.includes('href="https://apps.apple.com/kr/app/id6578423826
 const nailDownload = html('/exams/miyongsa').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
 assert(nailDownload?.includes('실기 코치') && nailDownload.includes('합격 패스'), '네일 통합 앱 안내')
 assert(nailDownload.includes('href="https://apps.apple.com/kr/app/id6736583151"'), '네일 통합 앱 링크')
+const hairDownload = html('/exams/miyongsa-ilban').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
+assert(hairDownload?.includes('실기 코치') && hairDownload.includes('합격 패스'), '미용사(일반) 통합 앱 안내')
+assert(hairDownload.includes('href="https://apps.apple.com/kr/app/id6736617472"'), '미용사(일반) 통합 앱 링크')
 const practiceExams = JSON.parse(read('data/mock-exams.json'))
 for (const [slug, practice] of Object.entries(practiceExams)) {
   const page = html('/exams/' + slug)
