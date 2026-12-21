@@ -355,18 +355,19 @@ const CERTS = [
   // EPS-TOPIK(고용허가제 한국어능력시험, 앱 6502868639): 9.2.0 (18) 심사 제출 2026-12-19. 공단 공개문제은행
   // 1,880문항은 기출(source='past')이라 올리지 않는다. 예상문제 740개 중 듣기 300개(음성 필요)는 빼고
   // 읽기형 440개만 올린다. 예상문제는 review_status가 unreviewed로 남아 있지만 2026-12-19 Claude 검수(전 문항)를 마쳤다.
-  // 아이콘은 구 앱(1.15) 것이다. 9.2.0이 출시되면 새 아이콘으로 다시 받는다.
+  // 2026-12-21: 앱 이름 EPS TOPIK : SELA KOREAN(9.3.0, 한글 기초 과정), 물개 아이콘. 9.3.0 출시 전이라 App Store 아이콘이 아직 옛것이어서
+  // 아이콘은 사이트에 둔 public/app-icons/eps-topik.png를 쓴다.
   { cert: 'eps_topik', slug: 'eps-topik', name: 'EPS-TOPIK 고용허가제 한국어능력시험', category: '어학시험',
     authority: { name: '한국산업인력공단 EPS', url: 'https://www.eps.go.kr' },
     keepCatalog: true, requireExplanation: true, includeReviewMaterials: true, okStatuses: ['ok', 'unreviewed'],
     excludeListening: true, passRule: 'total',
     examRules: { question_count: 40, time_limit_min: 50, pass_count: 24 },
-    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e6/25/b8e6258b-f99d-d795-99a5-7de681a9da7b/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg',
+    icon: 'https://jmkcontents.com/app-icons/eps-topik.png',
     info: {
       exam_label: '',
       question_count_text: '읽기 20문항과 듣기 20문항, 모두 40문항 4지선다형입니다. 사이트에는 글로 풀 수 있는 읽기 예상문제만 올렸고, 듣기 문제는 앱에서 음성으로 풉니다. 해설은 영어입니다.',
       time_text: '읽기 25분, 듣기 25분 (모두 50분)',
-      pass_text: '읽기·듣기 각 100점, 모두 200점입니다. 업종별 최저 점수 이상인 사람 가운데 선발 인원만큼 성적순으로 합격합니다. 앱 모의고사는 40문항 중 24문항(60%) 이상을 연습용 합격선으로 잡습니다.',
+      pass_text: '읽기 50점, 듣기 50점, 모두 100점입니다(문항당 2.5점). 업종별 최저 점수 이상인 사람 가운데 선발 인원만큼 성적순으로 합격합니다. 앱 모의고사는 40문항 중 24문항(60%) 이상을 연습용 합격선으로 잡습니다.',
       outline_weights_note: '단원별 배분은 앱 문제은행의 연습용 기준이며 시험의 공식 출제 비율이 아닙니다.',
     },
   },
