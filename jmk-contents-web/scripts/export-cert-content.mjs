@@ -176,6 +176,9 @@ const CERTS = [
     examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
   { ...HVAC, slug: 'gongjonaengdonggigyegineungsa', name: '공조냉동기계기능사', category: '기능사', db: 'content_3.db', passRule: 'total',
     examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
+  // 필기와 실기를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3, 2026-12-22 제출).
+  { cert: 'joju', slug: 'jojugineungsa', name: '조주기능사', category: '기능사', authority: QNET, passRule: 'total', keepCatalog: true },
+  { cert: 'jigeop', slug: 'jigeopsangdamsa2geup', name: '직업상담사 2급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject', keepCatalog: true },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.

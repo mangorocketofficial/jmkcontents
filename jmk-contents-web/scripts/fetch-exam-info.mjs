@@ -56,6 +56,9 @@ const CERTS = [
   { slug: 'gongjonaengdonggigyegisa', name: '공조냉동기계기사', jmCd: '1730', grdCd: '30' },
   { slug: 'gongjonaengdonggigyesaneobgisa', name: '공조냉동기계산업기사', jmCd: '2590', grdCd: '31' },
   { slug: 'gongjonaengdonggigyegineungsa', name: '공조냉동기계기능사', jmCd: '6320', grdCd: '40' },
+  // 2026-12-22 추가.
+  { slug: 'jojugineungsa', name: '조주기능사', jmCd: '7916', grdCd: '40' },
+  { slug: 'jigeopsangdamsa2geup', name: '직업상담사2급', jmCd: '9511', grdCd: '30' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

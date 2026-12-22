@@ -28,7 +28,11 @@ export async function generateStaticParams() {
 export const revalidate = 3600
 const forkliftSlug = 'jigechaunjeongineungsa'
 // 필기 앱 안에 실기 3D가 들어간 통합 앱 (9.3)
-const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa', 'hansigjorigineungsa', 'miyongsa', 'miyongsa-ilban'])
+const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa', 'hansigjorigineungsa', 'miyongsa', 'miyongsa-ilban', 'jojugineungsa', 'jigeopsangdamsa2geup'])
+const writtenPracticalIntro: Record<string, string> = {
+  jojugineungsa: '필기 기출문제 풀이와 실기 시뮬레이터(레시피 40종 암기·3D 조주·모의시험)를 한 앱에서 할 수 있습니다.',
+  jigeopsangdamsa2geup: '필기 기출문제 풀이와 실기 필답형(직접 쓰기·자가채점·모의시험)을 한 앱에서 할 수 있습니다.',
+}
 // 실기가 3D가 아니라 과제 카드·암기·순서 플래너인 통합 앱
 const practicalCoachSlugs = new Set(['hansigjorigineungsa'])
 
@@ -248,7 +252,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
           <CardHeader>
             <CardTitle>{hasAppDownloads || tossSearchOnly ? "앱 다운로드" : "앱 정보"}</CardTitle>
             {!civilExam && <CardDescription>
-              {isWrittenPractical ? (bundle_id === 'miyongsa' || bundle_id === 'miyongsa-ilban' ? '필기 기출문제 풀이와 실기 코치(과제 카드·실전 타이머·자가 점검·암기 드릴)를 한 앱에서 할 수 있습니다.' : practicalCoachSlugs.has(bundle_id) ? '필기 기출문제 풀이와 실기 코치(과제 카드·암기 훈련·순서 플래너·주방 타이머)를 한 앱에서 할 수 있습니다.' : '필기 기출문제 풀이와 실기 3D 연습을 한 앱에서 할 수 있습니다.') : `${app.app_name} 시험을 앱으로 준비하세요`}
+              {isWrittenPractical ? (writtenPracticalIntro[bundle_id] ?? (bundle_id === 'miyongsa' || bundle_id === 'miyongsa-ilban' ? '필기 기출문제 풀이와 실기 코치(과제 카드·실전 타이머·자가 점검·암기 드릴)를 한 앱에서 할 수 있습니다.' : practicalCoachSlugs.has(bundle_id) ? '필기 기출문제 풀이와 실기 코치(과제 카드·암기 훈련·순서 플래너·주방 타이머)를 한 앱에서 할 수 있습니다.' : '필기 기출문제 풀이와 실기 3D 연습을 한 앱에서 할 수 있습니다.')) : `${app.app_name} 시험을 앱으로 준비하세요`}
             </CardDescription>}
           </CardHeader>
           <CardContent className="space-y-4">
