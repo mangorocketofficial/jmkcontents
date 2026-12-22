@@ -119,7 +119,7 @@ assert(nailDownload.includes('href="https://apps.apple.com/kr/app/id6736583151"'
 const hairDownload = html('/exams/miyongsa-ilban').match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
 assert(hairDownload?.includes('실기 코치') && hairDownload.includes('합격 패스'), '미용사(일반) 통합 앱 안내')
 assert(hairDownload.includes('href="https://apps.apple.com/kr/app/id6736617472"'), '미용사(일반) 통합 앱 링크')
-for (const [slug, name, id, word] of [['jojugineungsa', '조주기능사', '6733245418', '실기 시뮬레이터'], ['jigeopsangdamsa2geup', '직업상담사 2급', '6740855320', '실기 필답형']]) {
+for (const [slug, name, id, word] of [['jojugineungsa', '조주기능사', '6733245418', '실기 시뮬레이터'], ['jigeopsangdamsa2geup', '직업상담사 2급', '6740855320', '실기 필답형'], ['sikpumanjeongisa', '식품안전기사', '6748732949', '실기 필답형'], ['sikpumsaneobgisa', '식품산업기사', '6748732949', '실기 작업형']]) {
   const download = html('/exams/' + slug).match(/<section\b[^>]*id="app-download"[^>]*>([\s\S]*?)<\/section>/)?.[1]
   assert(download?.includes(word) && download.includes('합격 패스'), name + ' 통합 앱 안내')
   assert(download.includes('href="https://apps.apple.com/kr/app/id' + id + '"'), name + ' 통합 앱 링크')

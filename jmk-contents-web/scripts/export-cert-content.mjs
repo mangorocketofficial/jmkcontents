@@ -179,6 +179,14 @@ const CERTS = [
   // 필기와 실기를 함께 안내하는 data/exams의 앱 소개를 유지한다 (9.3, 2026-12-22 제출).
   { cert: 'joju', slug: 'jojugineungsa', name: '조주기능사', category: '기능사', authority: QNET, passRule: 'total', keepCatalog: true },
   { cert: 'jigeop', slug: 'jigeopsangdamsa2geup', name: '직업상담사 2급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject', keepCatalog: true },
+  // 식품: 9.3.0에서 식품안전기사 앱(6748732949)에 산업기사·가공기능사를 과정(tracks)으로 합쳤다. 예상문제만 올린다.
+  // 앱 소개(data/exams)에 실기 안내가 있어 유지한다. 아이콘은 구 앱(8.4.0) 것이다. 9.3.0이 출시되면 다시 받는다.
+  { cert: 'food', slug: 'sikpumanjeongisa', name: '식품안전기사', category: '기사', authority: QNET, db: 'content.db', passRule: 'per_subject', keepCatalog: true,
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  { cert: 'food', slug: 'sikpumsaneobgisa', name: '식품산업기사', category: '산업기사', authority: QNET, db: 'content_ind.db', passRule: 'per_subject', keepCatalog: true,
+    examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
+  { cert: 'food', slug: 'sikpumgagonggineungsa', name: '식품가공기능사', category: '기능사', authority: QNET, db: 'content_craft.db', passRule: 'total', keepCatalog: true,
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.

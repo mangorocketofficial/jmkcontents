@@ -54,6 +54,13 @@ export default function PrivacyPage() {
           >
             직업상담사 2급 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">식품안전기사·식품산업기사 iOS 앱(App Store ID 6748732949)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sikpum"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            식품안전기사·식품산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

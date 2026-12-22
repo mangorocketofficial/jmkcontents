@@ -28,8 +28,10 @@ export async function generateStaticParams() {
 export const revalidate = 3600
 const forkliftSlug = 'jigechaunjeongineungsa'
 // 필기 앱 안에 실기 3D가 들어간 통합 앱 (9.3)
-const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa', 'hansigjorigineungsa', 'miyongsa', 'miyongsa-ilban', 'jojugineungsa', 'jigeopsangdamsa2geup'])
+const writtenPracticalSlugs = new Set([forkliftSlug, 'gulchakgiunjeongineungsa', 'hansigjorigineungsa', 'miyongsa', 'miyongsa-ilban', 'jojugineungsa', 'jigeopsangdamsa2geup', 'sikpumanjeongisa', 'sikpumsaneobgisa'])
 const writtenPracticalIntro: Record<string, string> = {
+  sikpumanjeongisa: '필기 기출문제 풀이와 실기 필답형(직접 쓰기·자가채점·모의시험)을 한 앱에서 할 수 있습니다.',
+  sikpumsaneobgisa: '필기 기출문제 풀이와 실기 작업형(순서·계산·답안 쓰기)을 한 앱에서 할 수 있습니다.',
   jojugineungsa: '필기 기출문제 풀이와 실기 시뮬레이터(레시피 40종 암기·3D 조주·모의시험)를 한 앱에서 할 수 있습니다.',
   jigeopsangdamsa2geup: '필기 기출문제 풀이와 실기 필답형(직접 쓰기·자가채점·모의시험)을 한 앱에서 할 수 있습니다.',
 }

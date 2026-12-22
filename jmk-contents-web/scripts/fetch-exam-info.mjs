@@ -59,6 +59,9 @@ const CERTS = [
   // 2026-12-22 추가.
   { slug: 'jojugineungsa', name: '조주기능사', jmCd: '7916', grdCd: '40' },
   { slug: 'jigeopsangdamsa2geup', name: '직업상담사2급', jmCd: '9511', grdCd: '30' },
+  { slug: 'sikpumanjeongisa', name: '식품안전기사', jmCd: '1530', grdCd: '30' },
+  { slug: 'sikpumsaneobgisa', name: '식품산업기사', jmCd: '2450', grdCd: '31' },
+  { slug: 'sikpumgagonggineungsa', name: '식품가공기능사', jmCd: '7591', grdCd: '40' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

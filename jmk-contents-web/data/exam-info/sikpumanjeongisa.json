@@ -1,0 +1,216 @@
+{
+ "slug": "sikpumanjeongisa",
+ "name": "식품안전기사",
+ "jm_cd": "1530",
+ "fetched_on": "2026-12-22",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-24",
+    "apply_end": "2026-01-25",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-12",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-30",
+    "exam_end": "2026-03-03",
+    "result": "2026-03-11"
+   },
+   "practical": {
+    "apply_start": "2026-03-23",
+    "apply_end": "2026-04-13",
+    "exam_start": "2026-04-18",
+    "exam_end": "2026-05-06",
+    "result": "2026-06-05"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 9130,
+    "passed": 3730,
+    "rate": 40.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 6143,
+    "passed": 1604,
+    "rate": 26.1,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 9379,
+    "passed": 3742,
+    "rate": 39.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 6869,
+    "passed": 1255,
+    "rate": 18.3,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 9022,
+    "passed": 3776,
+    "rate": 41.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 5517,
+    "passed": 1469,
+    "rate": 26.6,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 6811,
+    "passed": 2864,
+    "rate": 42,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 5661,
+    "passed": 1919,
+    "rate": 33.9,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 7519,
+    "passed": 3673,
+    "rate": 48.8,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 7032,
+    "passed": 1264,
+    "rate": 18,
+    "rounds": 3
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 전문대학 및 대학의 식품공학, 식품가공학 관련학과",
+  "시험과목(2025년부터 식품안전기사로 개편)",
+  "- 필기 1. 식품안전 2. 식품화학 3. 식품가공·공정공학 4. 식품 미생물 및 생화학",
+  "- 실기 : 식품안전관리 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 과목당 20문항(과목당 30분)",
+  "- 실기 : 필답형(2시간 30분)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}
