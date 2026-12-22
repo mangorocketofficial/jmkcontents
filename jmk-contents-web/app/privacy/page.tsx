@@ -40,6 +40,20 @@ export default function PrivacyPage() {
           >
             위험물 자격증 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">조주기능사 iOS 앱(App Store ID 6733245418)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/jojugineungsa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            조주기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">직업상담사 2급 iOS 앱(App Store ID 6740855320)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/jigeopsangdamsa2geup"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            직업상담사 2급 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
