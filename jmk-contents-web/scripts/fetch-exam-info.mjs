@@ -62,6 +62,10 @@ const CERTS = [
   { slug: 'sikpumanjeongisa', name: '식품안전기사', jmCd: '1530', grdCd: '30' },
   { slug: 'sikpumsaneobgisa', name: '식품산업기사', jmCd: '2450', grdCd: '31' },
   { slug: 'sikpumgagonggineungsa', name: '식품가공기능사', jmCd: '7591', grdCd: '40' },
+  // 2026-12-23 추가. 산림 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'sanrimgisa', name: '산림기사', jmCd: '1564', grdCd: '30' },
+  { slug: 'sanrimsaneobgisa', name: '산림산업기사', jmCd: '2481', grdCd: '31' },
+  { slug: 'sanrimgineungsa', name: '산림기능사', jmCd: '7632', grdCd: '40' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

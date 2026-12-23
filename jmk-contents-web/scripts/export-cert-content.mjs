@@ -57,6 +57,11 @@ const HVAC = {
   icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/da/c3/1bdac3ef-ab56-0473-ecee-a38c3506a1b8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg',
 }
 
+const SANRIM = {
+  cert: 'sanrim', authority: QNET,
+  icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/ff/a0/d7ffa060-6256-d2df-3a98-061e68053d35/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg',
+}
+
 const CIVIL_SERVICE = {
   name: '인사혁신처',
   url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
@@ -186,6 +191,15 @@ const CERTS = [
   { cert: 'food', slug: 'sikpumsaneobgisa', name: '식품산업기사', category: '산업기사', authority: QNET, db: 'content_ind.db', passRule: 'per_subject', keepCatalog: true,
     examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
   { cert: 'food', slug: 'sikpumgagonggineungsa', name: '식품가공기능사', category: '기능사', authority: QNET, db: 'content_craft.db', passRule: 'total', keepCatalog: true,
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
+  // 산림: 9.2.0에서 산림기사 앱(6742226297)에 산업기사·기능사를 과정(tracks)으로 합쳤다(2026-12-23).
+  // 과정마다 페이지 하나: 기사 content.db, 산업기사 content_2.db, 기능사 content_3.db. 예상문제만 올린다.
+  // 아이콘은 구 기사 앱(8.0.0) 것이다. 9.2.0이 출시되면 다시 받는다.
+  { ...SANRIM, slug: 'sanrimgisa', name: '산림기사', category: '기사', db: 'content.db', passRule: 'per_subject',
+    examRules: { question_count: 100, time_limit_min: 150, pass_count: 60 } },
+  { ...SANRIM, slug: 'sanrimsaneobgisa', name: '산림산업기사', category: '산업기사', db: 'content_2.db', passRule: 'per_subject',
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  { ...SANRIM, slug: 'sanrimgineungsa', name: '산림기능사', category: '기능사', db: 'content_3.db', passRule: 'total',
     examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },

@@ -61,6 +61,13 @@ export default function PrivacyPage() {
           >
             식품안전기사·식품산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">산림기사·산림산업기사·산림기능사 iOS 앱(App Store ID 6742226297)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sanrim"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            산림기사·산림산업기사·산림기능사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
