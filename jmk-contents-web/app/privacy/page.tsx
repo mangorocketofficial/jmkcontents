@@ -75,6 +75,13 @@ export default function PrivacyPage() {
           >
             건설안전기사·건설안전산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">소방설비기사(기계)·소방설비산업기사(기계) iOS 앱(App Store ID 6740234058)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/fire-mech"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            소방설비기사(기계)·소방설비산업기사(기계) 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

@@ -69,6 +69,9 @@ const CERTS = [
   // 2026-12-24 추가. 건설안전 통합 앱(기사·산업기사 과정).
   { slug: 'geonseolanjeongisa', name: '건설안전기사', jmCd: '1440', grdCd: '30' },
   { slug: 'geonseolanjeonsaneobgisa', name: '건설안전산업기사', jmCd: '2390', grdCd: '31' },
+  // 2026-12-24 추가. 소방설비(기계) 통합 앱(기사·산업기사 과정).
+  { slug: 'sobangseolbigisa-gigye', name: '소방설비기사(기계분야)', jmCd: '1900', grdCd: '30' },
+  { slug: 'sobangseolbisaneobgisa-gigye', name: '소방설비산업기사(기계분야)', jmCd: '2900', grdCd: '31' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'

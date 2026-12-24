@@ -113,7 +113,7 @@
   {"name": "설비보전기사-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6748638497"},
   {"name": "설비보전산업기사-기출문제,음성듣기,강의해설", "category": "학습", "ios": "6745171096"},
   {"name": "세탁기능사-기출문제,오답노트,해설풀이", "category": "학습", "ios": "6742634799"},
-  {"name": "소방설비기사(기계)-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6740234058"},
+  {"name": "소방설비기사(기계)-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6740234058", "exam": "sobangseolbigisa-gigye", "alsoExams": ["sobangseolbisaneobgisa-gigye"]},
   {"name": "소방설비기사(전기)-기출문제,음성듣기,예상문제", "category": "학습", "ios": "6740189210", "exam": "sobangseolbigisa-jeongi"},
   {"name": "소방설비산업기사(기계)-기출문제,음성듣기", "category": "학습", "ios": "6745502970"},
   {"name": "소방설비산업기사(전기)-기출문제,오답노트,해설풀이", "category": "학습", "ios": "6742191067", "exam": "sobangseolbisaneobgisa-jeongi"},
