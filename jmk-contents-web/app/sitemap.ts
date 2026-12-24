@@ -80,7 +80,7 @@ async function createCertEntries(): Promise<MetadataRoute.Sitemap> {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const staticEntries = [...createStaticEntries(), {url:SITE_URL+'/insights/forklift-top20',lastModified:"2026-12-17"}, ...guidePaths.map(p=>({url:SITE_URL+p,lastModified:"2026-12-16"})), ...practicalSlugs.map(slug=>({url:`${SITE_URL}/exams/${slug}/practical`,lastModified:'2026-12-19'})), ...(await createCertEntries())]
+  const staticEntries = [...createStaticEntries(), {url:SITE_URL+'/insights/forklift-top20',lastModified:"2026-12-17"}, {url:SITE_URL+'/insights/nail-wrong-answers',lastModified:"2026-12-24"}, ...guidePaths.map(p=>({url:SITE_URL+p,lastModified:"2026-12-16"})), ...practicalSlugs.map(slug=>({url:`${SITE_URL}/exams/${slug}/practical`,lastModified:'2026-12-19'})), ...(await createCertEntries())]
 
   try {
     const apps = await getAppsWithConceptCounts()

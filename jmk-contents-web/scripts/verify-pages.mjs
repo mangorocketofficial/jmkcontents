@@ -50,7 +50,7 @@ for (const [from,to] of Object.entries(aliases)) {
   assert(expected.has(to) && expected.delete(from) && !aliases[to])
   assert(html(from).includes('rel="canonical" href="' + site + to + '"'))
 }
-for (const route of ['/editorial','/insights','/insights/forklift-top20','/guides',...readdirSync(path.join(out,'guides')).filter(p=>p.endsWith('.html')).map(p=>'/guides/'+p.slice(0,-5))]) {
+for (const route of ['/editorial','/insights','/insights/forklift-top20','/insights/nail-wrong-answers','/guides',...readdirSync(path.join(out,'guides')).filter(p=>p.endsWith('.html')).map(p=>'/guides/'+p.slice(0,-5))]) {
   expected.add(route)
   if (route.startsWith('/guides/')) {
     const graph=JSON.parse(html(route).match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])
@@ -175,4 +175,16 @@ for(const [i,r] of ranked.entries()){
  assert(n>=30 && rate<=previous && report.includes('id="q'+(i+1)+'"'))
  assert(html('/exams/jigechaunjeongineungsa/questions/'+r.unit).includes('id="'+r.id+'"'))
  previous=rate
+}
+
+const nailRoute='/insights/nail-wrong-answers'
+const nailReport=html(nailRoute)
+assert(html('/guides').includes('href="'+nailRoute+'"'))
+assert(html('/guides/miyongsa').includes('href="'+nailRoute+'"'))
+for(const phrase of ['106,120','19.3%p','43.6%','10,040회','보기별 선택 횟수','15분만']) assert(nailReport.includes(phrase),phrase)
+assert.equal((nailReport.match(/<details>/g)??[]).length,3)
+for(const [unit,id] of [['u1','E-u1-8-026'],['u3','E-u3-2-002'],['u2','E-u2-1-004']]){
+ const source='/exams/miyongsa/questions/'+unit
+ assert(nailReport.includes(source+'#'+id))
+ assert(html(source).includes('id="'+id+'"'))
 }

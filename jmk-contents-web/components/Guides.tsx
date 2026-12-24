@@ -5,6 +5,11 @@ export const guides=[...courses,...civil]
 export const guidePaths=['/editorial','/guides','/insights',...guides.map(c=>'/guides/'+c.slug)]
 export function GuideShelf(){
  return <section className="mt-6 space-y-6">
+ <Link href="/insights/nail-wrong-answers" className="block rounded-xl border border-emerald-700/40 bg-emerald-50 p-5 dark:bg-emerald-950">
+  <span className="text-xs font-semibold">JMK 학습 분석 · 2026.12.24</span>
+  <strong className="mt-1 block text-lg">미용사(네일) 필기, 어디서 가장 많이 틀릴까? →</strong>
+  <p className="mt-1 text-sm">앱 풀이 106,120회로 본 단원별 오답률, 실제로 많이 고른 오답 보기와 15분 복습법.</p>
+ </Link>
  <Link href="/insights/forklift-top20" className="block rounded-xl border border-emerald-700/40 bg-emerald-50 p-5 dark:bg-emerald-950">
   <span className="text-xs font-semibold">JMK 학습 분석 · 2026.12.17</span>
   <strong className="mt-1 block text-lg">지게차 예상문제 오답률 TOP 20 →</strong>

@@ -25,6 +25,7 @@ export async function CertGuide({c}:{c:typeof courses[number]}) {
  return <>
   <p className="text-lg">{c.intro}</p>
   {c.slug==='jigechaunjeongineungsa' && <Link className="block rounded-xl bg-muted p-4 font-bold" href="/insights/forklift-top20">앱 풀이 60,660건으로 본 오답률 TOP 20 풀어 보기 →</Link>}
+  {c.slug==='miyongsa' && <Link className="block rounded-xl bg-muted p-4 font-bold" href="/insights/nail-wrong-answers">앱 풀이 106,120회로 본 네일 필기 오답 분석 →</Link>}
   <nav className="grid grid-cols-2 gap-1 rounded-xl bg-muted p-3 text-sm sm:grid-cols-4" aria-label="학습 순서">{topics.map((t,i)=><a key={t} href={'#part'+i} className="p-2 hover:underline">{i+1}. {t}</a>)}</nav>
   <h2 id="part0">{topics[0]}</h2>
   <p>필기는 4지선다 60문항을 60분 안에 풉니다. 실기는 작업형으로 {c.time}입니다. 필기와 실기 각각 100점 만점에 60점 이상이 합격 기준입니다.</p>
