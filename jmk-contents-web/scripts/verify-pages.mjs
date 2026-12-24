@@ -182,7 +182,7 @@ const nailReport=html(nailRoute)
 assert(html('/guides').includes('href="'+nailRoute+'"'))
 assert(html('/guides/miyongsa').includes('href="'+nailRoute+'"'))
 for(const phrase of ['106,120','19.3%p','43.6%','10,040회','보기별 선택 횟수','15분만']) assert(nailReport.includes(phrase),phrase)
-assert.equal((nailReport.match(/<details\b[^>]*>/g)??[]).length,3, 'Nail answer disclosures must render')
+assert.equal((nailReport.match(/<details\b[^>]*>\s*<summary\b[^>]*>정답과 보기별 선택 횟수 확인<\/summary>/g)??[]).length,3, 'Nail answer disclosures must render')
 for(const [unit,id] of [['u1','E-u1-8-026'],['u3','E-u3-2-002'],['u2','E-u2-1-004']]){
  const source='/exams/miyongsa/questions/'+unit
  assert(nailReport.includes(source+'#'+id))
