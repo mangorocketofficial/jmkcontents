@@ -37,6 +37,16 @@ const BOKI = {
 const BOKI_FORMAT = '실제 시험은 4지선다가 아니라 서술·계산형(100점 만점)입니다. 이 공부방은 앱의 4지선다 연습문제로 같은 범위를 풀어 봅니다.'
 const BOKI_WEIGHTS_NOTE = '단원별 문항 수는 앱 모의고사(4지선다 25문항)의 배분이며 실제 시험의 배점과 다릅니다.'
 
+// 일본 새 앱 3개(2026-12-24 준비, 9.2.0): 손보대학과정·드론·소방설비사 4류. 문항은 앱용으로 새로 쓴 예상문제이고
+// 회차형이라 source='past'로 저장돼 있다(日商簿記와 같은 예외). 출시 뒤 storePending을 지우고 스토어 링크와 아이콘을 넣는다.
+const JP_NEW = {
+  category: '기타전문자격증', sources: ['past'], storePending: true, requireExplanation: true, includeReviewMaterials: true,
+}
+const SONPO = { ...JP_NEW, cert: 'sonpo', passRule: 'total', authority: { name: '一般社団法人 日本損害保険協会', url: 'https://www.sonpo.or.jp/' } }
+const DRONE = { ...JP_NEW, cert: 'drone', passRule: 'total', authority: { name: '国土交通省 無人航空機操縦者技能証明', url: 'https://www.mlit.go.jp/koku/license.html' } }
+const SHOUBOU4 = { ...JP_NEW, cert: 'shoubou4', passRule: 'per_subject', authority: { name: '一般財団法人 消防試験研究センター', url: 'https://www.shoubo-shiken.or.jp/' } }
+const JP_WEIGHTS_NOTE = '단원별 문항 수는 앱 모의고사의 배분이며 시험의 공식 출제 비율이 아닙니다.'
+
 const HAZMAT = {
   cert: 'hazmat', authority: QNET,
   icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/95/9f/ba959f92-22f3-6a2a-60a3-e6f337002b8b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg',
@@ -399,6 +409,77 @@ const CERTS = [
       time_text: '120분',
       pass_text: '과목마다 60% 이상(법령 9문항, 물리·화학 6문항, 성질·소화 6문항 이상)을 맞히면 합격입니다.',
       outline_weights_note: '단원별 문항 수는 앱 모의고사(35문항)의 배분이며 시험의 공식 출제 비율이 아닙니다.',
+    },
+  },
+  // 일본 새 앱 3개: 과정마다 한 쪽. 위 JP_NEW 주석 참고.
+  { ...SONPO, slug: 'sonpo-daigaku-houritsu', name: '損害保険大学課程 専門コース 法律', db: 'content.db',
+    examRules: { question_count: 30, time_limit_min: 80, pass_count: 21 },
+    info: {
+      exam_label: '',
+      question_count_text: '30문항입니다. 채점 대상 문항 기준입니다(실제 시험에는 채점하지 않는 문항이 더 나옵니다). 4지선다 형식과 과목별 문항 수는 앱이 정한 것입니다. 문제와 해설은 일본어입니다.',
+      time_text: '80분',
+      pass_text: '정답률 70%(30문항 중 21문항) 이상이면 합격입니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...SONPO, slug: 'sonpo-daigaku-zeimu', name: '損害保険大学課程 専門コース 税務', db: 'content_zeimu.db',
+    examRules: { question_count: 20, time_limit_min: 60, pass_count: 14 },
+    info: {
+      exam_label: '',
+      question_count_text: '20문항입니다. 채점 대상 문항 기준입니다(실제 시험에는 채점하지 않는 문항이 더 나옵니다). 4지선다 형식과 과목별 문항 수는 앱이 정한 것입니다. 문제와 해설은 일본어입니다.',
+      time_text: '60분',
+      pass_text: '정답률 70%(20문항 중 14문항) 이상이면 합격입니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...SONPO, slug: 'sonpo-daigaku-consulting', name: '損害保険大学課程 コンサルティングコース', db: 'content_consul.db',
+    examRules: { question_count: 40, time_limit_min: 80, pass_count: 28 },
+    info: {
+      exam_label: '',
+      question_count_text: '40문항입니다. 채점 대상 문항 기준입니다(실제 시험에는 채점하지 않는 문항이 더 나옵니다). 4지선다 형식과 과목별 문항 수는 앱이 정한 것입니다. 문제와 해설은 일본어입니다.',
+      time_text: '80분',
+      pass_text: '정답률 70%(40문항 중 28문항) 이상이면 합격입니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...DRONE, slug: 'drone-2tou', name: '無人航空機操縦士 二等 学科試験', db: 'content.db',
+    examRules: { question_count: 50, time_limit_min: 30, pass_count: 40 },
+    info: {
+      exam_label: '',
+      question_count_text: '50문항, 3지선다형입니다. 과목별 문항 수는 공표되지 않아 앱이 정했습니다. 문제와 해설은 일본어입니다.',
+      time_text: '30분',
+      pass_text: '공식 안내의 합격선은 정답률 80% 정도입니다. 앱 모의고사는 50문항 중 40문항을 합격선으로 씁니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...DRONE, slug: 'drone-1tou', name: '無人航空機操縦士 一等 学科試験', db: 'content_1.db',
+    examRules: { question_count: 70, time_limit_min: 75, pass_count: 63 },
+    info: {
+      exam_label: '',
+      question_count_text: '70문항, 3지선다형입니다. 과목별 문항 수는 공표되지 않아 앱이 정했습니다. 문제와 해설은 일본어입니다.',
+      time_text: '75분',
+      pass_text: '공식 안내의 합격선은 정답률 90% 정도입니다. 앱 모의고사는 70문항 중 63문항을 합격선으로 씁니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...SHOUBOU4, slug: 'shoubou-setsubishi-4-kou', name: '消防設備士 甲種第4類 筆記', db: 'content.db',
+    examRules: { question_count: 45, time_limit_min: 120, pass_count: 27 },
+    info: {
+      exam_label: '',
+      question_count_text: '필기 3과목 45문항, 4지선다형입니다. 法令 15, 基礎知識 10, 構造・機能・工事・整備 20문항입니다. 문제와 해설은 일본어입니다.',
+      time_text: '앱 모의고사 120분. 실제 시험 시간(3시간 15분)은 실기를 합친 시간이고 필기만의 시간은 공표되지 않습니다.',
+      pass_text: '필기는 과목마다 40% 이상, 전체 60% 이상이 기준입니다. 최종 합격에는 실기 60% 이상도 필요합니다. 이 공부방은 필기만 다룹니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  { ...SHOUBOU4, slug: 'shoubou-setsubishi-4-otsu', name: '消防設備士 乙種第4類 筆記', db: 'content_otsu.db',
+    examRules: { question_count: 30, time_limit_min: 75, pass_count: 18 },
+    info: {
+      exam_label: '',
+      question_count_text: '필기 3과목 30문항, 4지선다형입니다. 法令 10, 基礎知識 5, 構造・機能・整備 15문항입니다. 문제와 해설은 일본어입니다.',
+      time_text: '앱 모의고사 75분. 실제 시험 시간(1시간 45분)은 실기를 합친 시간이고 필기만의 시간은 공표되지 않습니다.',
+      pass_text: '필기는 과목마다 40% 이상, 전체 60% 이상이 기준입니다. 최종 합격에는 실기 60% 이상도 필요합니다. 이 공부방은 필기만 다룹니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
     },
   },
   // EPS-TOPIK(고용허가제 한국어능력시험, 앱 6502868639): 9.2.0 (18) 심사 제출 2026-12-19. 공단 공개문제은행

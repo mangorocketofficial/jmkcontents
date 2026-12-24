@@ -73,7 +73,9 @@ BLOCKED = {
 }
 # No PDF yet: Japanese shinjitai kanji (訳, 価, 払 ...) are missing from NotoSansKR.
 # Remove these once a Japanese TrueType font (e.g. NotoSansJP) is added to the font folder.
-NO_PDF = {'nissho-boki-3kyu', 'nissho-boki-2kyu', 'nissho-boki-1kyu', 'kikenbutsu-otsu4'}
+NO_PDF = {'nissho-boki-3kyu', 'nissho-boki-2kyu', 'nissho-boki-1kyu', 'kikenbutsu-otsu4',
+          'sonpo-daigaku-houritsu', 'sonpo-daigaku-zeimu', 'sonpo-daigaku-consulting', 'drone-2tou', 'drone-1tou',
+          'shoubou-setsubishi-4-kou', 'shoubou-setsubishi-4-otsu'}
 
 INK = colors.HexColor('#15232d')
 ACCENT = colors.HexColor('#17644e')
