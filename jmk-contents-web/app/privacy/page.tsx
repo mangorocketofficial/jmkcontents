@@ -68,6 +68,13 @@ export default function PrivacyPage() {
           >
             산림기사·산림산업기사·산림기능사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건설안전기사·건설안전산업기사 iOS 앱(App Store ID 6740552255)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gunan"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건설안전기사·건설안전산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

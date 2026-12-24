@@ -66,6 +66,9 @@ const CERTS = [
   { slug: 'sanrimgisa', name: '산림기사', jmCd: '1564', grdCd: '30' },
   { slug: 'sanrimsaneobgisa', name: '산림산업기사', jmCd: '2481', grdCd: '31' },
   { slug: 'sanrimgineungsa', name: '산림기능사', jmCd: '7632', grdCd: '40' },
+  // 2026-12-24 추가. 건설안전 통합 앱(기사·산업기사 과정).
+  { slug: 'geonseolanjeongisa', name: '건설안전기사', jmCd: '1440', grdCd: '30' },
+  { slug: 'geonseolanjeonsaneobgisa', name: '건설안전산업기사', jmCd: '2390', grdCd: '31' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
