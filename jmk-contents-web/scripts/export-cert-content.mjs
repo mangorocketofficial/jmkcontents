@@ -235,6 +235,11 @@ const CERTS = [
     examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
   { ...FIRE_MECH, slug: 'sobangseolbisaneobgisa-gigye', name: '소방설비산업기사(기계)', category: '산업기사', db: 'content_2.db', passRule: 'per_subject',
     examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  // 사무자동화산업기사: 구 앱(6741784502)의 9.2.0 업데이트(2026-12-25 심사 제출). 예상문제만 올린다.
+  // 아이콘은 구 앱 것이다. 9.2.0이 출시되면 다시 받는다.
+  { cert: 'oa', slug: 'samujadonghwasaneobgisa', name: '사무자동화산업기사', category: '산업기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/63/a8/2b63a8d7-9b0b-e528-13a9-6e3e96139ae3/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg',
+    examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.
