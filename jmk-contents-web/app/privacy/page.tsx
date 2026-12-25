@@ -89,6 +89,13 @@ export default function PrivacyPage() {
           >
             사무자동화산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">사회조사분석사 2급 iOS 앱(App Store ID 6743985406)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/survey"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            사회조사분석사 2급 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>

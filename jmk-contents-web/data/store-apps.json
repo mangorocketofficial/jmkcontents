@@ -98,7 +98,7 @@
   {"name": "사회복지사 1급 - 1·2·3교시 기출·모의고사", "category": "학습", "ios": "6737246942", "exam": "sahoebogjisa1geup"},
   {"name": "사회복지사1급(2교시)-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745814789"},
   {"name": "사회복지사1급(3교시)-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745996578"},
-  {"name": "사회조사분석사 2급-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6743985406"},
+  {"name": "사회조사분석사 2급-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6743985406", "exam": "sahoejosabunseogsa2geup"},
   {"name": "산림기능사-기출문제,오답노트,해설풀이", "category": "학습", "ios": "6742399191"},
   {"name": "산림기사-기출문제,오답노트,해설풀이", "category": "학습", "ios": "6742226297", "exam": "sanrimgisa", "alsoExams": ["sanrimsaneobgisa", "sanrimgineungsa"]},
   {"name": "산림산업기사-기출문제,음성듣기,해설강의", "category": "학습", "ios": "6745251490"},

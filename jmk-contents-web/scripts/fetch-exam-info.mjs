@@ -73,6 +73,8 @@ const CERTS = [
   { slug: 'sobangseolbigisa-gigye', name: '소방설비기사(기계분야)', jmCd: '1900', grdCd: '30' },
   { slug: 'sobangseolbisaneobgisa-gigye', name: '소방설비산업기사(기계분야)', jmCd: '2900', grdCd: '31' },
   { slug: 'samujadonghwasaneobgisa', name: '사무자동화산업기사', jmCd: '2193', grdCd: '31' }, // 2026-12-25 추가
+  { slug: 'sahoejosabunseogsa2geup', name: '사회조사분석사2급', jmCd: '9521', grdCd: '30', // 2026-12-25 추가. 공단 안내가 2027년 기준으로 바뀌면 howToNote를 지운다
+    howToNote: '※ 아래 공단 안내는 2026년 시험 기준입니다. 2027년 1월 1일부터 필기는 3과목 80문항(25·25·30문항), 2시간입니다(큐넷 2027~2030년 출제기준).' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
@@ -238,7 +240,7 @@ for (const cert of CERTS) {
     source: { name: '한국산업인력공단 공개 API (공공데이터포털)', url: 'https://www.q-net.or.kr' },
     schedules,
     pass_rates,
-    how_to,
+    how_to: cert.howToNote ? [cert.howToNote, ...how_to] : how_to,
   }
   writeFileSync(path.join(outDir, `${cert.slug}.json`), `${JSON.stringify(data, null, 1)}\n`)
   console.log(
