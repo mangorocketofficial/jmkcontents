@@ -1,6 +1,6 @@
 import { CertAppBanner } from '@/components/CertAppBanner'
 import { getAppsWithConceptCounts } from '@/lib/content'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { getAppByBundleId, getConceptsByAppId } from '@/lib/content'
 import { ConceptBoard } from '@/components/ConceptBoard'

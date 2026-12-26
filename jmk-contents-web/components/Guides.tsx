@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { courses } from '@/lib/cert-guides'
 import { civil } from '@/lib/civil-guides'
 export const guides=[...courses,...civil]

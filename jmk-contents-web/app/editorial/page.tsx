@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 export const metadata = { title: '자료 출처와 편집·정정 정책 | JMK Contents', alternates: {canonical:'/editorial'} }
 export default function Editorial() {
  return <article className="mx-auto max-w-2xl space-y-5 leading-7 break-keep">

@@ -1,4 +1,4 @@
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { execFileSync } from 'node:child_process'
 import path from 'node:path'
 
@@ -37,4 +37,10 @@ await writeFile(path.join(stage, 'next.config.mjs'), "export default { output: '
 execFileSync(process.execPath, [path.resolve('node_modules/next/dist/bin/next'), 'build', '--webpack'], {
   cwd: stage, stdio: 'inherit', env: { ...process.env, NEXT_TELEMETRY_DISABLED: '1' },
 })
+// Next는 페이지마다 링크 미리 불러오기용 조각(__next.*.txt)을 7~9개 만든다. Cloudflare Pages 파일 한도(20,000개)를
+// 아끼려고 지운다. 페이지 이동은 <경로>.txt를 쓰므로 그대로 된다. 링크는 components/SiteLink로 prefetch를 끈다.
+const out = path.join(stage, 'out')
+const fragments = (await readdir(out, { recursive: true })).filter(name => /^__next\..*\.txt$/.test(path.basename(name)))
+for (const name of fragments) await rm(path.join(out, name))
+console.log('Removed prefetch fragments: ' + fragments.length)
 execFileSync(process.execPath, ['scripts/verify-pages.mjs'], { stdio: 'inherit' })

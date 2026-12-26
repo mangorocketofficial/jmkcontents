@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { getSiteExams } from '@/lib/site-menu'
 
 export const metadata: Metadata = {

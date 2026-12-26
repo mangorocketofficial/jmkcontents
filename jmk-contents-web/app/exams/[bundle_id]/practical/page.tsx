@@ -1,7 +1,7 @@
 import { CertAppBanner } from '@/components/CertAppBanner'
 import type { ComponentType } from 'react'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { ExcavatorCourse } from '@/components/ExcavatorCourse'

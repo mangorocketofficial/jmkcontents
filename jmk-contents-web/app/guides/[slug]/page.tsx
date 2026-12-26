@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import {notFound} from 'next/navigation'
 import {SITE_URL} from '@/lib/site'
 import {guides,FAQ} from '@/components/Guides'

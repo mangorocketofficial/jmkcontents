@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import {SITE_URL} from '@/lib/site'
 import {getCertContent} from '@/lib/cert-content'
 import top from '@/data/forklift-top20.json'

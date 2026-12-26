@@ -166,7 +166,11 @@ for (const file of files) {
   largest = Math.max(largest, statSync(file).size)
   if (/\.(html|js|txt|json)$/.test(file)) assert(!/-----BEGIN (?:RSA |EC )?PRIVATE KEY-----|FIREBASE_SERVICE_ACCOUNT_KEY|firebase-adminsdk-[^@ ]+@/.test(read(file)), 'Private material: ' + file)
 }
-assert(files.length <= 20000 && largest <= 25 * 1024 * 1024)
+assert(!files.some(file => /^__next\..*\.txt$/.test(path.basename(file))), 'Prefetch fragments must be removed (scripts/build-pages.mjs)')
+// Cloudflare Pages 한도는 20,000개. 넘으면 배포 전체가 막히므로 미리 알리고 멈춘다.
+if (files.length > 15000) console.warn('WARNING: ' + files.length + ' files; the Cloudflare Pages limit is 20,000')
+assert(files.length <= 19000, 'Too many files for Cloudflare Pages: ' + files.length)
+assert(largest <= 25 * 1024 * 1024, 'Largest file is over 25 MiB: ' + largest)
 console.log({ urls: urls.size, questions, concepts: conceptIds.size, files: files.length, largestBytes: largest })
 
 const papers = new Set()

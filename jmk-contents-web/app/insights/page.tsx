@@ -1,5 +1,5 @@
 import {SITE_URL} from '@/lib/site'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import rows from '@/data/past-analysis.json'
 export const metadata={title:'9급 기출 1,600문항 분석 | 국가직·지방직 10년 비교',description:'2017~2026년 국어·영어·행정법총론·행정학개론 기출에서 표현과 개념명이 나타난 문항 수를 비교했습니다.',alternates:{canonical:'/insights'}}
 const lessons=[

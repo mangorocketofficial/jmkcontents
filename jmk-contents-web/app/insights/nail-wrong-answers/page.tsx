@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import {SITE_URL} from '@/lib/site'
 
 const path='/insights/nail-wrong-answers'

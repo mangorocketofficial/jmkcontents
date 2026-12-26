@@ -4,7 +4,7 @@ import {StudyStats} from './StudyStats'
 import {courses} from '@/lib/cert-guides'
 import {getExamInfo} from '@/lib/exam-info'
 import {getCertContent} from '@/lib/cert-content'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import {FAQ} from './Guides'
 
 export const questionsFor=(c:typeof courses[number])=>[

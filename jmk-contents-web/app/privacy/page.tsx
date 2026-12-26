@@ -1,6 +1,6 @@
 export const metadata = { alternates: { canonical: '/privacy' } }
 
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 
 export default function PrivacyPage() {
   return (

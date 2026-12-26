@@ -1,7 +1,7 @@
 import {annualFor} from '@/lib/guide-annual'
 import {workshops} from '@/lib/workshops'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'

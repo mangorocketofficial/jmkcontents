@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { hasPractical } from '@/lib/practical'
 import { getSiteExams } from '@/lib/site-menu'
 

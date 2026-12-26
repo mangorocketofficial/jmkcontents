@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 export const metadata = { title: 'JMK Contents 소개 | 시험 학습센터', alternates: { canonical: '/about' } }
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'

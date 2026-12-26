@@ -1,5 +1,5 @@
 import stats from '@/data/study-stats.json'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 type Row={id:string;name:string;questions:number;attempts:number;miss:number}
 export function StudyStats({slug}:{slug:string}){
  const report=(stats as Record<string,{date:string;rows:Row[]}>)[slug]
