@@ -140,6 +140,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
       <CertTabs slug={bundle_id} active="info" />
 
       <h1 className="mb-6 border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 시험 정보</h1>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
@@ -350,7 +351,6 @@ export default async function ExamInfoPage({ params }: PageProps) {
         )}
       </section>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

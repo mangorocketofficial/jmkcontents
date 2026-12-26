@@ -1,3 +1,4 @@
+import { CertAppBanner } from '@/components/CertAppBanner'
 import type { ComponentType } from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -68,6 +69,7 @@ export default async function PracticalPage({ params }: PageProps) {
       <h1 className="text-xl font-bold">{cert.name} 실기 공부방</h1>
       <p className="mt-1 text-sm text-muted-foreground">{content.intro}</p>
 
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
       <dl className="mt-4 grid grid-cols-2 gap-y-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 sm:grid-cols-4">
         {facts.map(([label, value]) => (
           <div key={label}>

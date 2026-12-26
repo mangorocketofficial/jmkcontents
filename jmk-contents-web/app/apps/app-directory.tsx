@@ -2,9 +2,8 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import { appStoreUrl, googlePlayUrl, type StoreApp } from '@/lib/store-catalog'
+import { appStoreUrl, googlePlayUrl, iosLabels, type StoreApp } from '@/lib/store-catalog'
 
-const iosLabels = { jp: 'App Store (일본)', us: 'App Store (미국)' }
 const categories = ['학습', '게임', '기타'] as const
 const normalize = (text: string) => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '')
 

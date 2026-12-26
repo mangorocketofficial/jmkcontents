@@ -95,7 +95,22 @@ for (const app of storeApps) {
   assert(app.ios || app.android, app.name)
   if (app.ios) assert(appDirectory.includes('https://apps.apple.com/' + (app.iosRegion || 'kr') + '/app/id' + app.ios), app.name)
   if (app.android) assert(appDirectory.includes('https://play.google.com/store/apps/details?id=' + app.android), app.name)
-  if (app.exam) assert(existsSync(path.join(out, 'exams', app.exam + '.html')), app.name)
+  for (const slug of [app.exam, ...(app.alsoExams || [])].filter(Boolean)) {
+    const base = '/exams/' + slug
+    const routes = [base, ...['/concepts', '/practical']
+      .filter(suffix => existsSync(path.join(out, base + suffix + '.html')))
+      .map(suffix => base + suffix)]
+    const certFile = 'data/cert/' + slug + '.json'
+    if (existsSync(certFile)) {
+      const cert = JSON.parse(read(certFile))
+      routes.push(base + '/info', base + '/summary', ...cert.units.map(unit => base + '/questions/' + unit.id))
+    }
+    for (const route of routes) {
+      const page = html(route)
+      if (app.ios) assert(page.includes('/app/id' + app.ios), route + ': ' + app.name + ' App Store link')
+      if (app.android) assert(page.includes('https://play.google.com/store/apps/details?id=' + app.android), route + ': ' + app.name + ' Google Play link')
+    }
+  }
 }
 for (const [slug, id] of [['adsp', '6843931183'], ['sqld', '6844384610'], ['bigdata', '6844863851']]) {
   assert(html('/exams/' + slug).includes('https://apps.apple.com/kr/app/id' + id), slug + ' App Store link')
