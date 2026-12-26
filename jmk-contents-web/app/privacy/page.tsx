@@ -131,6 +131,13 @@ export default function PrivacyPage() {
           >
             식물보호기사·식물보호산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">자동차정비산업기사·자동차정비기사 iOS 앱(App Store ID 6747326062)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/carmaint"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            자동차정비산업기사·자동차정비기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
