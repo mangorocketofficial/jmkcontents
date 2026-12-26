@@ -110,6 +110,13 @@ export default function PrivacyPage() {
           >
             실내건축기사·실내건축산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">미용사(메이크업) 필기·실기 Android 앱(com.jmkcontents.makeupjongmin)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/makeup"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            미용사(메이크업) 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
