@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "jojugineungsa",
+    "app_category": "기능사",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [],
+    "marketing_url": "https://jmkcontents.com/exams/jojugineungsa",
+    "created_at": "2026-11-25T00:00:00.000Z",
+    "app_name": "조주기능사",
+    "app_name_full": "조주기능사 필기 + 실기 시뮬레이터",
+    "description": "조주기능사 필기 문제를 풀고 실기 표준레시피 40종을 도감과 플래시카드, 3D 조주 연습으로 익힐 수 있는 앱입니다. 공부방에서는 필기 예상문제와 해설, 단원별 핵심요약을 볼 수 있습니다.",
+    "description_full": "앱 홈에서 ‘실기 시뮬레이터’를 열어 보세요. 도감과 플래시카드 40종, 시험 준비, 첫 묶음 암기, 블랙 러시안 3D 학습과 연습은 무료입니다. 실기에는 광고가 없습니다.\n\n합격 패스 하나로 필기 광고를 없애고 모든 회차와 약점 분석을 이용할 수 있습니다. 실기 8묶음 전체와 가림 암기표, 듣기 암기, 3D 조주 40종, 7분 3잔 모의시험, 실물 연습 코치도 포함됩니다. 채점은 학습용 자체 기준이며 실제 시험 결과와 다를 수 있습니다.\n\n이 앱에서 합격 패스나 기존 광고 제거 상품을 구매했다면 추가 결제 없이 이용할 수 있습니다. 기능이 잠겨 있다면 같은 스토어 계정으로 설정에서 ‘구매 복원’을 눌러 주세요.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/9e/bb/ce9ebbc1-2c20-d3a7-7254-4d3b2e10b0a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6733245418",
+    "updated_at": "2026-12-22T00:00:00.000Z"
+  },
+  "concepts": []
+}

@@ -1,0 +1,4110 @@
+{
+ "slug": "civil-service-english",
+ "cert": "civil_english",
+ "name": "9급 공무원 영어",
+ "category": "공무원 시험",
+ "authority": {
+  "name": "인사혁신처",
+  "url": "https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3"
+ },
+ "exam": {
+  "question_count": 25,
+  "time_limit_min": 28,
+  "pass_count": 20
+ },
+ "pass_rule": "total",
+ "weights_are_question_counts": false,
+ "ios_url": "https://apps.apple.com/us/app/id6746146383",
+ "subjects": [
+  "영어"
+ ],
+ "outline": [
+  {
+   "id": "v",
+   "name": "어휘",
+   "subject": "영어",
+   "weight": 0
+  },
+  {
+   "id": "g",
+   "name": "문법·영작",
+   "subject": "영어",
+   "weight": 0
+  },
+  {
+   "id": "c",
+   "name": "대화",
+   "subject": "영어",
+   "weight": 0
+  },
+  {
+   "id": "r",
+   "name": "독해",
+   "subject": "영어",
+   "weight": 0
+  },
+  {
+   "id": "p",
+   "name": "실용문",
+   "subject": "영어",
+   "weight": 0
+  }
+ ],
+ "units": [
+  {
+   "id": "v",
+   "name": "어휘",
+   "subject": "영어",
+   "weight": 0,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "E01",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nTo avoid duplicate payments, please _____ that your first payment has failed before trying again.",
+     "choices": [
+      "predict",
+      "confirm",
+      "conceal",
+      "interrupt"
+     ],
+     "answer": 2,
+     "basis": "재결제 전에 첫 결제의 실패 여부를 ‘확인하라’는 안내이므로 confirm이 맞다. predict는 앞으로 일어날 일을 예측한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E02",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 waive의 뜻과 가장 가까운 것은?\nThe city will waive the replacement fee for cards damaged in the flood. Residents can request a new card at no cost.",
+     "choices": [
+      "collect",
+      "double",
+      "postpone",
+      "cancel"
+     ],
+     "answer": 4,
+     "basis": "at no cost는 무료라는 뜻이다. 수수료를 나중에 받겠다는 것이 아니라 면제한다는 의미이므로 cancel이 가깝다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E09",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "put off 대신 사용할 말로 가장 적절한 것은?\nWe had to put off the inspection because the access road was closed. It will take place next Monday instead.",
+     "choices": [
+      "postpone",
+      "record",
+      "approve",
+      "repeat"
+     ],
+     "answer": 1,
+     "basis": "다른 날에 실시한다는 둘째 문장이 단서다. put off는 예정된 일을 연기한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E101",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 decline의 의미와 가장 가까운 것은?\nWe appreciate the invitation but must decline it because our team will be inspecting a site that day.",
+     "choices": [
+      "hand over",
+      "put forward",
+      "turn down",
+      "fill out"
+     ],
+     "answer": 3,
+     "basis": "초대받은 날 다른 일정이 있어 응할 수 없다는 뜻이다. decline an invitation은 초대를 거절하는 것이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E104",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe online calendar updates every minute to _____ changes such as a cancellation or a room swap.",
+     "choices": [
+      "resist",
+      "predict",
+      "conceal",
+      "reflect"
+     ],
+     "answer": 4,
+     "basis": "취소나 장소 교체를 달력에 반영하려고 자주 갱신한다. 미래를 예측한다는 의미는 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E107",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 dispute의 의미와 가장 가까운 것은?\nTwo contractors dispute the measurement: each says the reported length of the wall is incorrect.",
+     "choices": [
+      "convert",
+      "repeat",
+      "challenge",
+      "approve"
+     ],
+     "answer": 3,
+     "basis": "둘 다 측정값이 틀렸다고 이의를 제기한다. challenge는 타당성에 의문을 제기한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E121",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe coach fare is _____: it covers transport, lunch, and admission, so participants pay no separate charge for those items.",
+     "choices": [
+      "inclusive",
+      "overdue",
+      "optional",
+      "refundable"
+     ],
+     "answer": 1,
+     "basis": "교통비와 점심, 입장료가 모두 요금에 포함되어 있으므로 inclusive가 알맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E124",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 brief의 의미와 가장 가까운 것은?\nKeep your opening remarks brief; the panel has set aside only two minutes before the discussion.",
+     "choices": [
+      "unrehearsed",
+      "private",
+      "concise",
+      "informal"
+     ],
+     "answer": 3,
+     "basis": "도입 시간은 2분뿐이므로 brief는 간결한이라는 뜻이다. 격식이나 연습 여부는 언급되지 않았다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E128",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nDuring the power cut, the supervisor used a paper log as a _____ measure until the electronic system returned.",
+     "choices": [
+      "permanent",
+      "temporary",
+      "preventive",
+      "seasonal"
+     ],
+     "answer": 2,
+     "basis": "전자 시스템이 복구될 때까지만 쓰는 대체책이므로 일시적이라는 temporary가 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E138",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 account for의 의미와 가장 가까운 것은?\nMissing labels account for most delays at this desk. Once a label is attached, the parcel usually moves on within minutes.",
+     "choices": [
+      "summarize",
+      "charge for",
+      "explain",
+      "take place after"
+     ],
+     "answer": 3,
+     "basis": "라벨이 없어서 지연이 생긴다는 뜻이다. 여기서 account for는 원인을 설명한다는 의미다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E141",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 notify의 의미와 가장 가까운 것은?\nPlease notify the desk if your bicycle is still in the yard after closing, so the guard knows why it is there.",
+     "choices": [
+      "locate",
+      "inform",
+      "assist",
+      "replace"
+     ],
+     "answer": 2,
+     "basis": "경비원이 사정을 알도록 창구에 알려 달라는 말이다. notify는 inform과 가깝다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E144",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe form asks for a daytime number and an _____ number in case the first line is busy.",
+     "choices": [
+      "international",
+      "identical",
+      "alternative",
+      "unlisted"
+     ],
+     "answer": 3,
+     "basis": "첫 회선이 통화 중일 때 대신 쓸 연락처이므로 alternative가 알맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E148",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 substantial의 의미와 가장 가까운 것은?\nReplacing the entire roof would require a substantial sum, well beyond this year's small maintenance budget.",
+     "choices": [
+      "remaining",
+      "borrowed",
+      "fixed",
+      "considerable"
+     ],
+     "answer": 4,
+     "basis": "작은 유지보수 예산을 크게 초과할 금액이라는 설명에서 substantial은 상당한이라는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E16",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nApplications must include a recent photograph. _____ applications will be returned with a list of the missing documents.",
+     "choices": [
+      "Annual",
+      "Confidential",
+      "Incomplete",
+      "Duplicate"
+     ],
+     "answer": 3,
+     "basis": "누락 서류 목록과 함께 돌려보낸다는 후속 내용으로 보아 ‘미비한’ 신청서를 가리킨다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E161",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nWe have checked the parcel against the packing list and found a _____: the list says twelve mugs, but the box contains ten.",
+     "choices": [
+      "discrepancy",
+      "delivery date",
+      "surplus of two mugs",
+      "discount"
+     ],
+     "answer": 1,
+     "basis": "목록의 수량과 실제 수량이 일치하지 않는다. discrepancy는 이런 차이 또는 불일치를 가리킨다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E164",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 withdraw의 의미와 가장 가까운 것은?\nA speaker had to withdraw from the panel after her flight was canceled, so the organizer invited a substitute.",
+     "choices": [
+      "preside over",
+      "speak for",
+      "pull out of",
+      "sign up for"
+     ],
+     "answer": 3,
+     "basis": "대체 발표자를 초청해야 했으므로 withdraw from은 참가를 철회한다는 의미다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E168",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nBefore publishing a resident's letter, the editor removed the name and other details that might _____ the writer's identity.",
+     "choices": [
+      "doubt",
+      "reveal",
+      "assign",
+      "renew"
+     ],
+     "answer": 2,
+     "basis": "필자의 신원을 드러낼 수 있는 정보를 삭제했다. reveal은 알려지게 한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E181",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 resume의 의미와 가장 가까운 것은?\nWork on the riverside path will resume on Monday. The crew stopped last week while nesting birds were moved out of danger.",
+     "choices": [
+      "move to a different river",
+      "begin for the first time",
+      "continue after a pause",
+      "finish ahead of schedule"
+     ],
+     "answer": 3,
+     "basis": "지난주 중단한 작업을 월요일에 다시 시작한다는 뜻이다. resume은 중단 뒤 재개한다는 말이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E184",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe guide describes two paths that _____ at the old well and continue as a single trail to the village.",
+     "choices": [
+      "end separately",
+      "diverge",
+      "run parallel",
+      "converge"
+     ],
+     "answer": 4,
+     "basis": "두 길이 우물에서 만나 하나의 길이 된다는 설명이다. converge는 한곳으로 모인다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E188",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 acknowledge의 의미와 가장 가까운 것은?\nThe reply merely acknowledged receipt of my request. It did not say whether the request had been approved.",
+     "choices": [
+      "confirmed",
+      "denied",
+      "questioned",
+      "delayed"
+     ],
+     "answer": 1,
+     "basis": "접수 사실을 확인했다는 뜻이다. 요청을 승인했다는 의미까지 포함하지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E201",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nBefore joining two survey files, the analyst checked whether the column labels were _____. In one file “arrival” meant arrival at the gate; in the other it meant arrival at the desk.",
+     "choices": [
+      "optional",
+      "confidential",
+      "consistent",
+      "alphabetical"
+     ],
+     "answer": 3,
+     "basis": "같은 이름의 열이 두 파일에서 같은 사건을 뜻하는지 점검한다. 정의가 일관된다는 뜻의 consistent가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E206",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 offset의 의미와 가장 가까운 것은?\nCollecting rainwater did not eliminate the cost of watering the square, but it helped offset that cost by reducing the amount of tap water needed.",
+     "choices": [
+      "calculate",
+      "counterbalance",
+      "itemize",
+      "predict"
+     ],
+     "answer": 2,
+     "basis": "수돗물 사용량이 감소해 비용의 일부를 상쇄했다. 비용을 계산하거나 항목별로 나눈 것이 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E21",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "다음 지침에서 immediately의 의미와 가장 가까운 것은?\nIf you smell gas, leave the building immediately. Call the emergency number only after you are outside.",
+     "choices": [
+      "eventually",
+      "at once",
+      "repeatedly",
+      "in secret"
+     ],
+     "answer": 2,
+     "basis": "밖으로 나간 뒤 연락하라는 지침에서 대피를 지체해서는 안 된다. immediately는 at once와 같다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E212",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nPlease _____ between a broken streetlight and one deliberately switched off for observation. The repair crews handle the former; the survey team records the latter.",
+     "choices": [
+      "negotiate",
+      "distinguish",
+      "alternate",
+      "intervene"
+     ],
+     "answer": 2,
+     "basis": "고장과 의도적 소등은 담당 부서가 달라 구별해야 한다. distinguish between A and B가 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E217",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 initial의 의미와 가장 가까운 것은?\nOur initial estimate covered only the roof. The revised estimate, prepared after the cellar inspection, also includes repairs below ground.",
+     "choices": [
+      "first",
+      "binding",
+      "full",
+      "annual"
+     ],
+     "answer": 1,
+     "basis": "지하실 점검 전에 작성한 견적과 이후 수정 견적을 대비한다. 이 문맥의 initial은 최초의라는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E222",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nAfter finding a second copy of the same bill, the clerk marked it as a _____ so that the office would not pay twice.",
+     "choices": [
+      "duplicate",
+      "discount",
+      "deposit",
+      "balance"
+     ],
+     "answer": 1,
+     "basis": "같은 청구서가 두 장 있으므로 두 번째 것을 중복본으로 표시한다. duplicate가 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E228",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 address의 의미와 가장 가까운 것은?\nThe revised drainage plan addresses the problem of water pooling at the market entrance. It adds a shallow channel leading away from the stalls.",
+     "choices": [
+      "names the location of",
+      "speaks to an audience about",
+      "deals with",
+      "sends mail about"
+     ],
+     "answer": 3,
+     "basis": "고인 물을 빼는 수로를 설치한다는 구체적 조치가 이어지므로 address는 문제를 다룬다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E231",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nA handwriting expert could not _____ the signature from the blurred scan. She asked to see the original before giving an opinion on whether it was genuine.",
+     "choices": [
+      "enlarge by hand",
+      "withdraw",
+      "deliver",
+      "authenticate"
+     ],
+     "answer": 4,
+     "basis": "서명의 진위를 판단하려면 흐릿한 스캔본만으로는 부족했다. authenticate는 진품인지 검증한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E238",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 monitor의 의미와 가장 가까운 것은?\nGardeners will monitor the new hedge through its first winter, measuring height and checking leaf color every two weeks.",
+     "choices": [
+      "observe regularly",
+      "cut to a fixed height",
+      "replace immediately",
+      "approve formally"
+     ],
+     "answer": 1,
+     "basis": "높이와 잎 색을 2주마다 확인하는 일이므로 monitor는 정기적으로 관찰한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E243",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 reserve의 의미와 가장 가까운 것은?\nWe reserve the last ten minutes of each session for questions, so speakers should finish their prepared remarks before that time.",
+     "choices": [
+      "set aside",
+      "make up",
+      "call off",
+      "cut short"
+     ],
+     "answer": 1,
+     "basis": "마지막 10분을 질의 시간으로 따로 배정한다. 여기서 reserve는 set aside와 같은 의미다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E249",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe garden path was widened to _____ wheelchairs and strollers; previously, two users could not pass each other safely.",
+     "choices": [
+      "accommodate",
+      "deliver",
+      "assemble",
+      "inspect"
+     ],
+     "answer": 1,
+     "basis": "서로 안전하게 지나갈 공간을 확보하기 위해 길을 넓혔다. accommodate는 필요한 공간을 제공한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E26",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 allocate의 의미와 가장 가까운 것은?\nWith only two interpreters available, the coordinator must allocate their time among three service desks.",
+     "choices": [
+      "record",
+      "extend",
+      "distribute",
+      "estimate"
+     ],
+     "answer": 3,
+     "basis": "세 창구에 두 통역사의 시간을 나누어 배정해야 하므로 distribute가 가깝다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E31",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nPlease _____ the parcel number in any correspondence so that staff can identify the shipment without asking for your address again.",
+     "choices": [
+      "invent",
+      "erase",
+      "quote",
+      "translate"
+     ],
+     "answer": 3,
+     "basis": "배송 건을 특정하려면 서신에 소포 번호를 명시해야 한다. 여기서 quote는 번호를 그대로 적는다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E41",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nWe have a _____ supply of spare keys: once the last three are issued, tenants must wait for another delivery.",
+     "choices": [
+      "steady",
+      "renewable",
+      "limited",
+      "generous"
+     ],
+     "answer": 3,
+     "basis": "세 개가 소진되면 다음 배송을 기다려야 하므로 수량이 제한적이라는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E42",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 retain의 의미와 가장 가까운 것은?\nVisitors may retain the blue copy of the form. The white original goes to the records office.",
+     "choices": [
+      "stamp",
+      "revise",
+      "keep",
+      "mail"
+     ],
+     "answer": 3,
+     "basis": "흰 원본은 제출하지만 파란 사본은 방문자가 보관한다. retain은 keep에 해당한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E46",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 prompt의 의미와 가장 가까운 것은?\nThe team sent a prompt reply, reaching the caller less than ten minutes after the inquiry.",
+     "choices": [
+      "detailed",
+      "swift",
+      "automatic",
+      "formal"
+     ],
+     "answer": 2,
+     "basis": "문의 후 10분도 지나지 않아 답했다는 시간 단서가 있으므로 prompt는 신속한이라는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E52",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nThe footpath is _____ to wheelchair users because its only entrance has steps and no ramp.",
+     "choices": [
+      "inaccessible",
+      "unfamiliar",
+      "irrelevant",
+      "invisible"
+     ],
+     "answer": 1,
+     "basis": "계단만 있고 경사로가 없어 접근할 수 없다는 뜻이므로 inaccessible가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E61",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 tentative의 의미와 가장 가까운 것은?\nThe timetable is tentative. The venue will confirm the exact starting times after its inspection.",
+     "choices": [
+      "provisional",
+      "overdue",
+      "urgent",
+      "public"
+     ],
+     "answer": 1,
+     "basis": "점검 뒤 시각을 확정하므로 현재 일정은 잠정적인 provisional이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E64",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nRepeated noise complaints led the caretaker to _____ delivery times to the hours between nine and four.",
+     "choices": [
+      "trace",
+      "restrict",
+      "restore",
+      "donate"
+     ],
+     "answer": 2,
+     "basis": "소음 때문에 배송 가능 시간을 특정 시간대로 제한한다. restrict A to B의 쓰임이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E68",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 consecutive의 의미와 가장 가까운 것은?\nTo earn the attendance award, attend three consecutive sessions. Missing the middle one starts your count again.",
+     "choices": [
+      "lengthy",
+      "successive",
+      "optional",
+      "identical"
+     ],
+     "answer": 2,
+     "basis": "중간에 빠지면 처음부터 다시 센다는 규칙은 연속된 세 번을 뜻한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E81",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 어휘로 가장 적절한 것은?\nTo keep the original documents safe, staff will _____ them in a locked drawer overnight.",
+     "choices": [
+      "circulate",
+      "secure",
+      "display",
+      "distribute"
+     ],
+     "answer": 2,
+     "basis": "밤사이 잠금 서랍에 넣는 목적은 서류의 안전한 보관이다. secure가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E82",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 outcome의 의미와 가장 가까운 것은?\nWe cannot judge the outcome of the trial until we know how many households actually separated their waste.",
+     "choices": [
+      "result",
+      "expense",
+      "location",
+      "duration"
+     ],
+     "answer": 1,
+     "basis": "분리배출을 실천한 가구 수로 시범 사업의 결과를 평가한다. outcome은 result다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E89",
+     "unit_id": "v",
+     "difficulty": 0,
+     "stem": "문맥상 accompany의 의미와 가장 가까운 것은?\nOne adult must accompany each group of children through the kitchens; the adult stays with the group from entrance to exit.",
+     "choices": [
+      "go with",
+      "register after",
+      "wait outside for",
+      "cook for"
+     ],
+     "answer": 1,
+     "basis": "입구부터 출구까지 함께 있어야 한다는 설명에 따라 accompany는 동행한다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "name": "문법·영작",
+   "subject": "영어",
+   "weight": 0,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "E03",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nThe licensing desk accepts applications until five. Any forms received _____ that deadline will be processed the following day.",
+     "choices": [
+      "after",
+      "along",
+      "beneath",
+      "among"
+     ],
+     "answer": 1,
+     "basis": "마감 시각을 지난 서류는 다음 날 처리한다. 시간적 선후 관계를 나타내는 전치사 after가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E06",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nEach of the two service counters _____ a separate queue for visitors with appointments.",
+     "choices": [
+      "have",
+      "having",
+      "are having",
+      "has"
+     ],
+     "answer": 4,
+     "basis": "주어의 핵심은 단수인 Each이다. of 뒤의 복수 명사 counters에 이끌리지 않고 단수 동사 has를 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E102",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe list of materials that the volunteers need _____ on the noticeboard beside the kitchen.",
+     "choices": [
+      "posting",
+      "is posted",
+      "are posted",
+      "have posted"
+     ],
+     "answer": 2,
+     "basis": "관계절 안의 volunteers가 아니라 주절의 단수 주어 The list에 동사를 맞춘다. 목록은 게시되는 대상이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E106",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nIt is essential that each copy _____ the same reference number as the original.",
+     "choices": [
+      "bears it",
+      "bearing",
+      "to bear",
+      "bear"
+     ],
+     "answer": 4,
+     "basis": "필요성을 나타내는 It is essential that절에는 동사원형을 쓸 수 있다. bear a reference number는 식별 번호를 지닌다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E112",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\n_____ the parcel twice, the clerk noticed that the recorded weight included the empty tray.",
+     "choices": [
+      "Having weighed",
+      "Had weighed",
+      "Being weigh",
+      "To weighing"
+     ],
+     "answer": 1,
+     "basis": "직원이 직접 무게를 두 번 잰 뒤 오류를 발견했다. 주절보다 앞서 끝난 능동 행위는 Having weighed로 나타낸다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E122",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe number of complaints about the new signs _____ fallen since the arrows were enlarged.",
+     "choices": [
+      "has",
+      "being",
+      "are",
+      "have"
+     ],
+     "answer": 1,
+     "basis": "주어의 핵심은 complaints가 아니라 단수 The number이다. fallen과 결합하는 현재완료 조동사는 has다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E126",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nHad the notice been posted at the side entrance too, fewer visitors _____ the closed stairway yesterday.",
+     "choices": [
+      "are using",
+      "will use",
+      "would have used",
+      "have to use"
+     ],
+     "answer": 3,
+     "basis": "Had the notice been posted는 과거완료 가정절의 도치다. 과거의 다른 결과는 would have used로 표현한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E13",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "다음 문장의 빈칸에 들어갈 말은?\nThe permit will be issued as soon as the final safety check _____.",
+     "choices": [
+      "completed",
+      "is completed",
+      "completing",
+      "to complete"
+     ],
+     "answer": 2,
+     "basis": "점검은 완료되는 대상이므로 수동태가 필요하다. as soon as가 이끄는 시간 부사절에서는 미래의 일에도 현재형 is completed를 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E132",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nA sample of the tiles was sent to the architect so that she _____ compare the color with the original floor.",
+     "choices": [
+      "must have",
+      "would have to have",
+      "ought",
+      "could"
+     ],
+     "answer": 4,
+     "basis": "과거에 샘플을 보낸 목적은 건축가가 색을 비교할 수 있게 하는 것이었다. so that she could compare가 자연스럽다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E142",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThere are fewer desks in the new room than there _____ in the old one last week.",
+     "choices": [
+      "is",
+      "was",
+      "has",
+      "were"
+     ],
+     "answer": 4,
+     "basis": "비교절에서는 복수 desks를 대신하는 there were가 필요하다. last week는 과거 시점을 나타낸다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E146",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nEach speaker was asked to send a title and _____ whether an interpreter would be needed.",
+     "choices": [
+      "indicating",
+      "indicate",
+      "indicated",
+      "indicates"
+     ],
+     "answer": 2,
+     "basis": "to send와 병렬인 두 번째 동사에는 같은 to가 생략된다. 동사원형 indicate가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E152",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nBy the time the evening crew arrives tomorrow, the painters _____ the final coat.",
+     "choices": [
+      "will have applied",
+      "had applied",
+      "have been apply",
+      "would applying"
+     ],
+     "answer": 1,
+     "basis": "내일 저녁이라는 미래 기준 시점 이전의 완료를 나타내므로 미래완료 will have applied가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E162",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nAnyone wishing to use the darkroom after six _____ to book a time slot in advance.",
+     "choices": [
+      "need",
+      "needs",
+      "have needed",
+      "needing"
+     ],
+     "answer": 2,
+     "basis": "주어는 단수 취급하는 Anyone이고 wishing 이하는 이를 꾸민다. 따라서 needs가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E166",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe engineer described the route so clearly that even those who _____ the site before could follow it.",
+     "choices": [
+      "had never visited",
+      "will never visit",
+      "never were visit",
+      "have never visiting"
+     ],
+     "answer": 1,
+     "basis": "과거 설명을 들은 시점 이전까지 방문 경험이 없었다는 뜻이다. had never visited가 그 시간 관계를 나타낸다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E172",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe librarian recommended _____ a small section of the book before deciding whether to buy it.",
+     "choices": [
+      "to read it",
+      "reading",
+      "read",
+      "to reading"
+     ],
+     "answer": 2,
+     "basis": "recommend 다음에 행위를 바로 목적어로 쓸 때는 동명사를 쓴다. reading a small section이 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E182",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nIt was the missing page, not the faded pictures, that _____ the manual difficult to follow during yesterday's repair.",
+     "choices": [
+      "make",
+      "have made",
+      "making",
+      "made"
+     ],
+     "answer": 4,
+     "basis": "어제 수리 때 설명서를 따라가기 어려웠던 원인을 강조한 문장이다. 과거형 made 뒤에 목적어와 보어가 온다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E186",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe parcel is too wide to fit through the slot unless its outer box _____ .",
+     "choices": [
+      "is removing",
+      "is removed",
+      "has removing",
+      "removes it"
+     ],
+     "answer": 2,
+     "basis": "상자는 누군가가 제거하는 대상이다. 조건절에서 현재형 수동태 is removed를 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E192",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe editor allowed a further day for comments, thereby _____ residents who had missed the meeting a chance to respond.",
+     "choices": [
+      "given",
+      "to give",
+      "gave",
+      "giving"
+     ],
+     "answer": 4,
+     "basis": "thereby 뒤의 현재분사는 앞의 기한 연장이 가져온 결과를 나타낸다. giving A a chance의 구조다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E203",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe two conservation teams shared their field notes, neither of _____ contained a complete count of the birds.",
+     "choices": [
+      "whom",
+      "which",
+      "them",
+      "whose"
+     ],
+     "answer": 2,
+     "basis": "쉼표 뒤 절이 앞의 사물인 field notes를 부연한다. 전치사 of 뒤에서 사물을 받는 관계대명사 which가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E207",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe mayor asked whether the recommendation _____ to all departments or just to the three that took part in the trial.",
+     "choices": [
+      "applying",
+      "to apply",
+      "applied",
+      "was apply"
+     ],
+     "answer": 3,
+     "basis": "whether절의 주어는 the recommendation이고 본동사가 필요하다. apply to는 어떤 대상에 적용된다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E214",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nWhat surprised the inspectors most _____ the difference between the temperature at the door and that at the center of the store.",
+     "choices": [
+      "have been",
+      "were",
+      "was",
+      "being"
+     ],
+     "answer": 3,
+     "basis": "What으로 이끈 주어절 전체를 하나로 보며 뒤의 보어도 단수 the difference다. 연결 동사 was가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E216",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe committee requested that the old photographs _____ flat until the new frames arrived.",
+     "choices": [
+      "were keeping",
+      "keeping",
+      "had kept them",
+      "be kept"
+     ],
+     "answer": 4,
+     "basis": "요청을 나타내는 that절에는 동사원형을 쓴다. 사진이 보관되는 대상이므로 수동형 be kept가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E22",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nThe brochures _____ on the counter yesterday are available in three languages.",
+     "choices": [
+      "placing",
+      "place",
+      "were placing",
+      "placed"
+     ],
+     "answer": 4,
+     "basis": "문장의 본동사는 are이다. brochures와 place가 수동 관계이므로 과거분사 placed가 뒤에서 brochures를 꾸민다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E224",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe hall, the windows of _____ face west, becomes warm on sunny afternoons.",
+     "choices": [
+      "what",
+      "that",
+      "which",
+      "where"
+     ],
+     "answer": 3,
+     "basis": "the windows of which는 그 홀의 창문이라는 소유 관계를 나타낸다. 전치사 뒤에는 관계대명사 that을 쓰지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E230",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nNot until both copies had been signed _____ a receipt for the loan.",
+     "choices": [
+      "the clerk had issuing",
+      "did the clerk issue",
+      "issued the clerk to",
+      "the clerk did issued"
+     ],
+     "answer": 2,
+     "basis": "문두의 Not until절 뒤 주절에는 도치가 일어난다. 과거의 행위는 did + 주어 + 동사원형으로 나타낸다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E233",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe records from the northern office differ from _____ held in the southern branch.",
+     "choices": [
+      "those",
+      "which",
+      "that",
+      "whose"
+     ],
+     "answer": 1,
+     "basis": "비교되는 대상은 두 곳의 복수 records다. 남부 지점의 기록을 대신하는 복수 대명사 those가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E239",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe application can be saved midway, _____ applicants to look up missing details before they submit it.",
+     "choices": [
+      "allowed",
+      "allowing",
+      "allows",
+      "to allowing"
+     ],
+     "answer": 2,
+     "basis": "앞 절 전체가 가져오는 결과를 현재분사 allowing으로 잇는다. allow + 목적어 + to부정사 구조다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E242",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nA form without a signature is no more valid _____ one submitted after the deadline. The office rejects both.",
+     "choices": [
+      "than",
+      "to",
+      "from",
+      "as"
+     ],
+     "answer": 1,
+     "basis": "no more A than B는 B가 A하지 않은 것과 마찬가지로 주어도 A하지 않다는 비교다. 두 양식을 모두 거절한다는 문장이 단서다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E246",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 어법상 가장 적절한 것은?\nThe parcel appears to _____ to the wrong branch yesterday; the tracking log shows it was accepted there at noon.",
+     "choices": [
+      "have sent",
+      "be sending",
+      "send",
+      "have been sent"
+     ],
+     "answer": 4,
+     "basis": "어제 소포가 잘못 발송된 것으로 현재 보인다는 뜻이다. 앞선 사건이자 수동이므로 완료 수동부정사 have been sent를 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E27",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nNeither the district maps nor the street index _____ the old name of the bridge.",
+     "choices": [
+      "have listed",
+      "lists",
+      "list",
+      "listing"
+     ],
+     "answer": 2,
+     "basis": "neither A nor B가 주어일 때 가까운 주어인 단수 index에 맞춰 lists를 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E32",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe booklet, together with two pocket maps, _____ available at the information desk.",
+     "choices": [
+      "is",
+      "are",
+      "being",
+      "have been"
+     ],
+     "answer": 1,
+     "basis": "together with 이하를 빼면 주어는 단수 The booklet이다. 주어와 호응하는 본동사는 is다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E38",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe clerk explained how the missing record _____ during the office move last year.",
+     "choices": [
+      "has damaging",
+      "had been damaged",
+      "has been damage",
+      "was damaging it"
+     ],
+     "answer": 2,
+     "basis": "기록은 손상을 입은 대상이고 손상은 설명보다 앞선 일이다. 과거완료 수동태 had been damaged가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E43",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\n_____ the heavy rain, both mobile libraries reached their stops on time.",
+     "choices": [
+      "Despite",
+      "Unless",
+      "Although",
+      "Because"
+     ],
+     "answer": 1,
+     "basis": "빈칸 뒤에는 절이 아니라 명사구 the heavy rain이 온다. 비에도 정시 도착했다는 양보 전치사 Despite가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E47",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe researcher interviewed three librarians, all of _____ had worked at branch libraries.",
+     "choices": [
+      "whom",
+      "which",
+      "them",
+      "whose"
+     ],
+     "answer": 1,
+     "basis": "쉼표 뒤 절을 앞의 세 사람에 연결해야 한다. 전치사 of 뒤에 사람을 받는 관계대명사 whom을 쓴다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E53",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nIf the crew had found the leak earlier, it _____ less time repairing the floor yesterday.",
+     "choices": [
+      "will spend",
+      "has spent",
+      "would spend tomorrow",
+      "would have spent"
+     ],
+     "answer": 4,
+     "basis": "과거에 실현되지 않은 조건과 그 결과다. if절의 had found에 would have spent가 대응한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E62",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nNo sooner had the committee published the draft _____ residents began sending suggestions.",
+     "choices": [
+      "when",
+      "while",
+      "until",
+      "than"
+     ],
+     "answer": 4,
+     "basis": "no sooner had A than B는 A하자마자 B했다는 구문이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E66",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nWe need a cabinet in _____ the original drawings can lie flat.",
+     "choices": [
+      "that",
+      "which",
+      "where",
+      "what"
+     ],
+     "answer": 2,
+     "basis": "전치사 in 뒤에서 선행사 cabinet을 받는 관계대명사가 필요하다. in which는 where와 같은 역할을 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E72",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe training room must be left as clean as it _____ when the group arrived.",
+     "choices": [
+      "being",
+      "does",
+      "was",
+      "has"
+     ],
+     "answer": 3,
+     "basis": "비교 대상은 도착 당시 방의 상태다. 과거의 상태를 나타내는 be동사 was가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E83",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nOnly after the second inspection _____ the bridge to cyclists.",
+     "choices": [
+      "the city did reopen",
+      "had reopened the city",
+      "did the city reopen",
+      "the city reopening"
+     ],
+     "answer": 3,
+     "basis": "Only after가 문두에 오면 주절에 도치가 일어난다. 과거 사건이므로 did와 주어, 동사원형이 차례로 온다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E86",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nThe director had the technician _____ the backup system before the office closed.",
+     "choices": [
+      "testing it",
+      "tested",
+      "test",
+      "to test"
+     ],
+     "answer": 3,
+     "basis": "사역동사 have 뒤에 일을 수행할 사람과 동사원형을 쓴다. technician이 직접 작동을 시험한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E92",
+     "unit_id": "g",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 표현으로 어법상 가장 적절한 것은?\nNot one of the returned parcels _____ a readable house number when we examined them.",
+     "choices": [
+      "were having",
+      "having",
+      "had",
+      "have"
+     ],
+     "answer": 3,
+     "basis": "조사한 때가 과거이고 주어는 Not one이다. 주소가 적혀 있었다는 상태를 과거형 had로 나타낸다.",
+     "wrong": {},
+     "point": ""
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "name": "대화",
+   "subject": "영어",
+   "weight": 0,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "E07",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "다음 대화에서 이어질 말로 가장 적절한 것은?\nA: I uploaded my proof of address, but the portal still says “missing.” B: Did you press “Submit” after choosing the file? A: I only selected the file. B: _____",
+     "choices": [
+      "Press Submit to finish sending it.",
+      "Your address has changed.",
+      "I submitted my own application.",
+      "No documents are accepted online."
+     ],
+     "answer": 1,
+     "basis": "파일 선택과 실제 제출을 구분하는 상황이다. 아직 하지 않은 제출 단계를 알려 주는 답이 자연스럽다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E103",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Can I change my delivery address? B: Has the package left our office? A: No, the status says “awaiting dispatch.” B: _____",
+     "choices": [
+      "Then you must collect it from the driver now.",
+      "The address can be changed only after delivery.",
+      "Then we can update the label before it leaves.",
+      "It was delivered to the new address yesterday."
+     ],
+     "answer": 3,
+     "basis": "awaiting dispatch는 발송 대기 상태다. 출발 전이므로 라벨 주소를 수정한다는 답이 가능하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E108",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I reserved the projector for Thursday. B: Which Thursday? There are two events this month. A: _____ B: Great, now I can match it to the booking.",
+     "choices": [
+      "It projects in color and black and white.",
+      "The one on the eighteenth, for the staff forum.",
+      "Yes, we have two projectors.",
+      "The reservation has a screen attached."
+     ],
+     "answer": 2,
+     "basis": "어느 목요일인지 묻고 있으므로 구체적인 날짜와 행사명을 제시해야 예약을 구별할 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E123",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The library has two books with the same title. B: Do you know who wrote the one you need? A: _____. B: That will help us tell them apart.",
+     "choices": [
+      "Yes, both titles are the same.",
+      "It is in a library building.",
+      "Yes, the author's surname is Bell.",
+      "I can return the books on Friday."
+     ],
+     "answer": 3,
+     "basis": "같은 제목의 책을 구별하려고 저자를 물었으므로 저자의 성을 알려 주는 말이 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E127",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: My hearing aid picks up a buzz near that speaker. B: Would a seat by the far wall help? A: _____ B: Certainly. Let me know whether the noise is better there.",
+     "choices": [
+      "Could you send me yesterday's minutes?",
+      "Is there a second talk next month?",
+      "Did you reserve the whole row last year?",
+      "Could I try it before the talk begins?"
+     ],
+     "answer": 4,
+     "basis": "다른 자리에서 잡음이 줄어드는지 확인하는 맥락이다. 강연 전에 그 자리를 시험해 보겠다는 요청이 이어진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E143",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The deposit appears on my statement twice. B: One line says “pending,” and the other says “completed.” A: _____ B: Not necessarily. The pending entry may disappear.",
+     "choices": [
+      "Can I use the deposit as identification?",
+      "Does that mean I have actually paid twice?",
+      "When does the office open?",
+      "Is the completed entry missing?"
+     ],
+     "answer": 2,
+     "basis": "두 줄이 실제 이중 결제인지 묻는 상황이다. 보류 중인 거래는 사라질 수 있다는 답과 연결된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E147",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Do you have the key to the display case? B: I returned it to Mia at noon. A: _____ B: Yes, she should still be at reception.",
+     "choices": [
+      "So should I ask Mia for it?",
+      "Can you lend me the key you are holding?",
+      "Shall I return your lunch plate?",
+      "Did the case arrive by train?"
+     ],
+     "answer": 1,
+     "basis": "열쇠를 받은 사람이 미아이고 접수처에 있다고 알려 준다. 미아에게 물으면 되는지 확인하는 질문이 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E163",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The ticket says “North Pier,” but my boat leaves from South Pier. B: The two piers share a ticket office. A: _____ B: Exactly. The printed name tells you where you bought it.",
+     "choices": [
+      "Does every ticket show the arrival time only?",
+      "Should I buy a second ticket at sea?",
+      "So both boats leave from North Pier?",
+      "So the name on this ticket is the sales location?"
+     ],
+     "answer": 4,
+     "basis": "표의 이름은 승선장이 아니라 구입처를 뜻한다는 직원의 확인이 이어진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E167",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I can bring the spare chairs, but they won't fit in my car. B: The office van is free after lunch. A: _____ B: Yes, I'll put your name on the van schedule.",
+     "choices": [
+      "Would you print a schedule of the talks instead?",
+      "Could you count the chairs in my car now?",
+      "Could I reserve it for this afternoon?",
+      "Is lunch included with each seat?"
+     ],
+     "answer": 3,
+     "basis": "점심 뒤에 쓸 수 있는 승합차가 해결책이다. 담당자가 차량 일정에 이름을 넣겠다는 말과도 맞는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E183",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I'd like to see the council's original map. B: The original is being repaired, but we have a full-size copy. A: _____ B: Yes, every street label is readable on it.",
+     "choices": [
+      "Would the copy let me check a street name?",
+      "Will the original be smaller after repair?",
+      "Can I take the original away today?",
+      "Does this copy show only blank streets?"
+     ],
+     "answer": 1,
+     "basis": "복사본에서 도로명을 확인할 수 있는지 묻자 모든 표기를 읽을 수 있다고 답한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E187",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: My booking confirmation shows a window seat. I asked for an aisle seat. B: We can change it, but only on the later train. A: _____ B: Understood. I'll leave your booking as it is.",
+     "choices": [
+      "Please move me to the later train right away.",
+      "Please cancel my original departure.",
+      "I don't mind leaving later for an aisle seat.",
+      "In that case, I'd rather keep my original departure time."
+     ],
+     "answer": 4,
+     "basis": "직원이 기존 예약을 유지하겠다고 답한다. 좌석 변경보다 원래 출발 시각을 중시하는 말이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E20",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "다음 대화의 빈칸에 들어갈 말은?\nA: Is it too late to join the safety workshop? B: Registration closed yesterday, but one place might become available. A: In that case, _____.",
+     "choices": [
+      "I will cancel your registration",
+      "please close the building",
+      "please add my name to the waiting list",
+      "the workshop ended yesterday"
+     ],
+     "answer": 3,
+     "basis": "정식 등록은 마감됐지만 빈자리가 생길 수 있다. 이때 대기자 명단에 넣어 달라는 요청이 자연스럽다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E204",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I asked for the heating to come on before the meeting. Why is this room still cold? B: The timer is set for seven in the evening. A: _____ B: I'll switch it to the morning setting now.",
+     "choices": [
+      "It should be seven in the morning.",
+      "I don't need the room heated tomorrow morning.",
+      "Then the meeting must already be over.",
+      "Please leave the evening time as it is."
+     ],
+     "answer": 1,
+     "basis": "담당자가 오전 설정으로 바꾸겠다고 답한다. 요청한 시각이 오후가 아니라 오전이었다는 설명이 이어져야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E210",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Both receipts say “payment received,” but only one has a reference code. B: Which one came from the ticket machine? A: The one without the code. B: _____ The counter clerk can trace it by the time printed on it.",
+     "choices": [
+      "Throw both receipts away.",
+      "Write your own reference code on it.",
+      "Ask the machine to change the payment date.",
+      "Keep that one as well."
+     ],
+     "answer": 4,
+     "basis": "코드 없는 영수증도 인쇄 시각으로 추적할 수 있다. 따라서 그것 역시 보관하라는 답이 자연스럽다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E215",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I can read the small print if I hold the leaflet quite close. B: We have a large-print copy too. A: _____ B: Certainly. You can take that version home just like the standard one.",
+     "choices": [
+      "Must I leave every leaflet on this table?",
+      "Shall I print a new leaflet for you?",
+      "Can I order a smaller version next month?",
+      "May I have the large-print one instead?"
+     ],
+     "answer": 4,
+     "basis": "큰 글자판을 제안받고 그것으로 받아도 되는지 물어야 가져가도 된다는 답과 연결된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E219",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Do these figures include the island branches? B: The heading says mainland only. A: _____ B: Good catch. I'll attach the island figures before you write the total.",
+     "choices": [
+      "Then we should drop the mainland numbers too.",
+      "Then I need another table to report the whole district.",
+      "Then this is already the district total.",
+      "Then the islands must have no branches."
+     ],
+     "answer": 2,
+     "basis": "본토 자료만으로는 전체 지역 합계를 낼 수 없다. 섬 자료를 첨부하겠다는 답이 이를 확인한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E223",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Are these figures amounts per person or per household? B: The survey grouped everyone living at one address together. A: _____ B: That's right, even if four people live there.",
+     "choices": [
+      "So each person filled out four forms?",
+      "Should we count the same address four times?",
+      "Does every household contain one person?",
+      "So one address contributes a single figure?"
+     ],
+     "answer": 4,
+     "basis": "같은 주소의 주민을 한 단위로 묶었다는 설명을 확인하는 말이다. 네 명이 살아도 하나의 값이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E229",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: This parking receipt has no amount printed on it. B: That's the entry slip. You pay at the machine before leaving. A: _____ B: Exactly. It needs the entry time to work out the charge.",
+     "choices": [
+      "So I should keep this slip until I pay?",
+      "So the machine gives free parking all day?",
+      "Should I throw the slip away now?",
+      "Did someone already pay the charge for me?"
+     ],
+     "answer": 1,
+     "basis": "기계가 입장 시각을 읽어 요금을 계산하므로 정산 때까지 입장표를 보관해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E234",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: A parcel addressed to Room 8 is on my desk in Room 3. B: Room 8 is locked until noon. A: _____ B: Yes, reception can sign for it and keep it secure until then.",
+     "choices": [
+      "Can I sign the Room 8 staff in for work?",
+      "Should I leave it outside the locked door?",
+      "Should I leave it with reception?",
+      "Shall I open the parcel to find its contents?"
+     ],
+     "answer": 3,
+     "basis": "정오까지 안전하게 보관할 곳을 묻고, 접수처가 서명해 맡을 수 있다는 대답이 이어진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E236",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: May I quote your remarks in the newsletter? B: The first part was public, but my final comment was off the record. A: _____ B: Yes, the first part is fine to print.",
+     "choices": [
+      "I'll print just the final comment, then.",
+      "I'll mark everything as a private conversation, then.",
+      "I'll identify your private source, then.",
+      "I'll leave the final comment out, then."
+     ],
+     "answer": 4,
+     "basis": "마지막 발언은 비보도 조건이므로 제외하고 공개한 앞부분만 싣겠다는 말이 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E245",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: My application says “review complete.” Does that mean the money has been sent? B: Review and payment are separate steps. A: _____ B: Yes, that message will include the transfer date.",
+     "choices": [
+      "Was the transfer date printed on my first form?",
+      "Does payment always come before review?",
+      "Can I ignore every later message?",
+      "Should I wait for a separate payment notice?"
+     ],
+     "answer": 4,
+     "basis": "심사와 지급이 별도 절차이므로 송금 날짜를 담은 지급 통지를 따로 기다리는지 묻는 답이 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E248",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: This notice says the lane is closed “through Friday.” Can I drive through on Friday morning? B: Friday is included in the closure. A: _____ B: Yes, provided the crew finishes on schedule.",
+     "choices": [
+      "Must the crew work on Sunday as well?",
+      "So Friday morning is the final open period?",
+      "So Saturday is the first possible day?",
+      "Was the lane open every day last week?"
+     ],
+     "answer": 3,
+     "basis": "금요일을 포함해 폐쇄하므로 작업이 일정대로 끝날 경우 토요일이 첫 통행 가능일이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E28",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The receipt shows two parking charges for Monday. B: May I see the transaction numbers? A: _____ B: Thanks. The different numbers will help me trace both charges.",
+     "choices": [
+      "The car park closes at six.",
+      "No, I parked on Tuesday instead.",
+      "You may keep the parking space.",
+      "Certainly. I have circled both of them here."
+     ],
+     "answer": 4,
+     "basis": "담당자는 두 거래번호를 보여 달라고 했다. 두 번호에 동그라미를 쳤다는 답이 뒤의 감사와도 연결된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E35",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Can your office certify this copy? B: Only if we compare it with the original. A: I have only this scan today. B: _____",
+     "choices": [
+      "Your scan has already been certified.",
+      "We can compare the two originals now.",
+      "You should leave the original here today.",
+      "Bring the original on your next visit."
+     ],
+     "answer": 4,
+     "basis": "원본 대조가 인증의 조건이고 방문자에게는 스캔본만 있다. 다음 방문 때 원본을 가져오라는 답이 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E44",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: May I join the video briefing without a camera? B: Of course. We just need to hear your vote. A: _____ B: Yes. Test it before the call starts.",
+     "choices": [
+      "Will you vote in my place?",
+      "So I should check my microphone?",
+      "Should I bring a printed ballot?",
+      "Do you need my photograph?"
+     ],
+     "answer": 2,
+     "basis": "투표 의사를 소리로 들어야 하고 통화 전에 시험해 보라고 했다. 마이크 점검 질문이 자연스럽다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E48",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The hall is double-booked for Friday. B: We could use the smaller room. A: It seats twelve, and eighteen people registered. B: _____",
+     "choices": [
+      "Then no one has registered yet.",
+      "Then the smaller room is large enough.",
+      "Then let's check whether the school hall is free.",
+      "Then six seats will remain empty."
+     ],
+     "answer": 3,
+     "basis": "작은 방은 여섯 자리가 부족하다. 다른 장소의 이용 가능 여부를 알아보는 답이 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E63",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I typed my family name in the first-name box. B: Have you submitted the form? A: Not yet. B: _____",
+     "choices": [
+      "We have already rejected your form.",
+      "Your receipt was posted yesterday.",
+      "Then you can still swap the names before sending it.",
+      "You will need a second family name."
+     ],
+     "answer": 3,
+     "basis": "제출 전이므로 두 칸의 이름을 바꾸어 입력할 수 있다. 이미 처리된 상황은 대화와 맞지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E69",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: Are the minutes ready to circulate? B: The text is ready, but two speakers' names still need checking. A: _____ B: Good idea. They can confirm the spelling themselves.",
+     "choices": [
+      "Shall we remove every name permanently?",
+      "Could you check the room capacity instead?",
+      "Let's publish all the minutes immediately.",
+      "Let's send those speakers just the relevant lines first."
+     ],
+     "answer": 4,
+     "basis": "두 발언자가 직접 철자를 확인하도록 해당 부분을 먼저 보내자는 제안이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E84",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: The website says my permit is ready, but I cannot come in person. B: You can name someone to collect it. A: _____ B: Yes, we need your signature on the form.",
+     "choices": [
+      "Should I sign an authorization?",
+      "May I collect it without a name?",
+      "Is the office closed on Mondays?",
+      "Does the permit expire tonight?"
+     ],
+     "answer": 1,
+     "basis": "대리 수령 상황이며 뒤에서 양식에 서명이 필요하다고 답한다. 위임장 서명 여부를 묻는 말이 적절하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E88",
+     "unit_id": "c",
+     "difficulty": 0,
+     "stem": "대화의 빈칸에 들어갈 말로 가장 적절한 것은?\nA: I never received the certificate you mailed. B: It came back to us yesterday. A: _____ B: Yes, the apartment number was missing.",
+     "choices": [
+      "Was my apartment inspected?",
+      "Can I change my test score?",
+      "Did I pass the test yesterday?",
+      "Was there something wrong with my address?"
+     ],
+     "answer": 4,
+     "basis": "발송물이 반송됐고 아파트 호수가 빠졌다는 답이 이어진다. 주소 문제를 확인하는 질문이 알맞다.",
+     "wrong": {},
+     "point": ""
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "name": "독해",
+   "subject": "영어",
+   "weight": 0,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "E100",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nAn empty seat on a late bus does not prove the service has little value. Some workers accept night shifts only because they know a ride home will be available, even on days they arrange another ride. The service has value partly because it provides _____ .",
+     "choices": [
+      "shorter shifts for drivers",
+      "an income for every worker",
+      "a guaranteed seat on every bus",
+      "a dependable fallback"
+     ],
+     "answer": 4,
+     "basis": "실제로 타지 않는 날에도 필요시 귀가할 수 있다는 확신이 근무 선택을 돕는다. 신뢰할 만한 예비 수단의 가치다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E11",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nThe online map is updated every evening. _____, a road closed this morning may still appear open on the map until tonight.",
+     "choices": [
+      "Otherwise",
+      "Therefore",
+      "In contrast",
+      "Nevertheless"
+     ],
+     "answer": 2,
+     "basis": "저녁마다 갱신하므로 오전의 통제가 바로 반영되지 않을 수 있다는 결과가 이어진다. 인과를 잇는 Therefore가 알맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E111",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 요지로 가장 적절한 것은?\nA bright sign at the end of a corridor was easy to read once visitors reached it. By then, however, they had already passed the turn for the clinic. Moving the same sign a few meters back did more than making its letters larger. Directions work best when people receive them while a choice is still open.",
+     "choices": [
+      "Hospitals should remove turns from corridors.",
+      "Instructions should reach people before their decision point.",
+      "People remember a route only after missing a turn.",
+      "Large letters always make signs easier to follow."
+     ],
+     "answer": 2,
+     "basis": "문제는 글자 크기가 아니라 갈림길을 지난 뒤 표지가 보인다는 점이었다. 결정 전에 정보를 주어야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E114",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nFor decades, town maps marked only streets wide enough for vehicles. A new survey asked pedestrians to draw the paths they actually took. Their sketches revealed stairways and passages that connected apparently distant blocks. A map designed for one mode of travel had hidden another network entirely.",
+     "choices": [
+      "How to Widen Every Pedestrian Passage",
+      "Finding a Walking Network Missing from Road Maps",
+      "The First Survey of Vehicle Speeds",
+      "Why Drivers Should Use Stairways"
+     ],
+     "answer": 2,
+     "basis": "차량 중심 지도에서 누락된 보행 연결로를 주민 스케치로 발견한 사례다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E116",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nThe old office filed letters by the date they arrived. A reply written in April might answer a question asked in February. Anyone wishing to follow a single discussion therefore needed an index linking letters by _____ .",
+     "choices": [
+      "subject or reference number",
+      "the weight of each envelope",
+      "the number of pages in the reply",
+      "the month alone"
+     ],
+     "answer": 1,
+     "basis": "여러 달에 걸쳐 오간 한 논의를 찾으려면 날짜 순서와 별개로 같은 주제나 참조 번호의 편지를 연결해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E118",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서는?\nThe sound archive acquired a recording with no date on its sleeve. (A) That reference narrowed the search to a single winter. (B) A newspaper from that winter then supplied the exact concert date. (C) While listening, a researcher heard the announcer mention an unusually heavy snowfall.",
+     "choices": [
+      "C–A–B",
+      "C–B–A",
+      "A–B–C",
+      "B–C–A"
+     ],
+     "answer": 1,
+     "basis": "녹음에서 폭설 언급을 찾아내고, 그것으로 겨울을 특정한 뒤, 해당 기간 신문에서 정확한 날짜를 찾는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E120",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글에서 추론할 수 있는 것은?\nThe council posted a draft online and received few objections. Its chair called the plan popular. A resident pointed out that the notice was buried under an outdated heading and that several groups had never seen it. The chair agreed to publicize it again before taking a vote.",
+     "choices": [
+      "The plan has already been rejected by a majority.",
+      "Posting the same notice twice invalidates a vote.",
+      "Silence is weak evidence of support when awareness is uncertain.",
+      "Residents who saw the draft unanimously approved it."
+     ],
+     "answer": 3,
+     "basis": "공지 자체를 보지 못했으면 반대 의견을 낼 기회도 없다. 인지 여부가 불확실하면 침묵만으로 지지를 판단하기 어렵다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E131",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 주제로 가장 적절한 것은?\nA translation team struggled with the phrase “next Friday.” Readers in different offices understood it as two different dates. Replacing it with “Friday, May 14” took almost no space and prevented an entire round of inquiries. Familiar wording is not always precise wording.",
+     "choices": [
+      "Postponing events that fall on Fridays",
+      "Using explicit dates to avoid ambiguity",
+      "Choosing the shortest possible translation",
+      "Teaching readers to translate weekdays"
+     ],
+     "answer": 2,
+     "basis": "친숙한 요일 표현도 사람마다 달리 해석할 수 있어 날짜를 명시하면 혼동을 줄인다는 내용이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E134",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 빈칸에 들어갈 말은?\nAn old stone wall slowed the stream after heavy rain. Engineers proposed removing it to let water leave the village faster. Downstream residents objected: water that left one village sooner would reach the next one sooner too. Solving a local problem can _____ .",
+     "choices": [
+      "remove all risks simultaneously",
+      "make past rainfall predictable",
+      "reduce the length of the river",
+      "shift its burden elsewhere"
+     ],
+     "answer": 4,
+     "basis": "상류 배수 속도가 빨라지면 하류 마을에 물이 더 빨리 닿는다. 한 곳의 부담을 다른 곳으로 옮길 수 있다는 뜻이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E136",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서는?\nThe library wanted to display a fragile travel diary. (A) This copy could be handled without turning the original pages. (B) Visitors could therefore read the whole journey while the diary remained open at a single page. (C) Staff photographed every page and bound the images into a copy.",
+     "choices": [
+      "C–B–A",
+      "C–A–B",
+      "B–C–A",
+      "A–B–C"
+     ],
+     "answer": 2,
+     "basis": "C에서 복제본을 만든 뒤 A의 This copy로 받고 B에서 관람객이 얻는 효과를 설명한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E139",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nWhen a town digitized its photographs, it kept even the blurred ones. A blurred picture might show a shop sign or a building later demolished. What seems a poor portrait today may become an excellent record of a street tomorrow.",
+     "choices": [
+      "How to Correct Every Blurred Portrait",
+      "Why Imperfect Photographs Can Merit Preservation",
+      "Choosing Shops for a New Street",
+      "Why Archives Should Keep Only Sharp Images"
+     ],
+     "answer": 2,
+     "basis": "인물 사진으로는 부족해도 사라진 거리의 기록이 될 수 있다. 현재의 화질만으로 보존 가치를 판단할 수 없다는 글이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E140",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nTwo publishers offered the same handbook. One charged less per copy but required an order of five hundred. The office needed eighty, and the rules did not permit storing the excess. Why might the cheaper offer be unsuitable for this office?",
+     "choices": [
+      "Eighty copies would be below the office’s actual needs.",
+      "Both publishers require orders of five hundred.",
+      "The minimum order exceeds what the office can use or store.",
+      "The office must buy from the publisher charging more per copy by law."
+     ],
+     "answer": 3,
+     "basis": "권당 가격이 저렴해도 최소 주문량과 보관 제약 때문에 선택하지 못할 수 있다. 단가만으로는 결정할 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E15",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 요지로 가장 적절한 것은?\nA long online form can be completed quickly when every question is clear. In our trial, replacing technical labels with everyday words reduced calls for help, even though we kept all the questions.",
+     "choices": [
+      "Familiar wording can make forms easier to complete.",
+      "Every long form should be shortened.",
+      "Telephone help should replace online forms.",
+      "Technical labels are necessary on public websites."
+     ],
+     "answer": 1,
+     "basis": "질문 수를 그대로 두고 일상 어휘로 바꾼 뒤 문의가 줄었다. 글의 초점은 길이보다 질문의 명확성이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E151",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 문장은?\nA notice read “the center is closed,” although the phone service still operated. People stopped calling. _____ . After the change, callers understood that they could get advice even while the doors were locked.",
+     "choices": [
+      "The center replaced telephone advice with printed maps.",
+      "People continued calling because all doors stayed open.",
+      "Staff revised the notice to specify that only the building was closed.",
+      "Staff disconnected the phones to reduce confusion."
+     ],
+     "answer": 3,
+     "basis": "변경 후 전화 상담 가능 여부가 분명해졌으므로 휴관 범위를 건물로 한정한 수정이 들어가야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E154",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nA tool library considered buying more drills because all its drills were out on Monday mornings. Return records showed that most came back on Monday evenings, even though borrowers had finished their projects on Sunday. Opening a Sunday return slot solved the shortage without a purchase.",
+     "choices": [
+      "Solving a Shortage by Changing Return Times",
+      "How to Plan Longer Weekend Projects",
+      "Charging Higher Fees on Monday Mornings",
+      "Why the Library Replaced All Its Drills"
+     ],
+     "answer": 1,
+     "basis": "실제 사용이 끝난 공구가 늦게 반납되는 병목을 일요일 반납으로 해소했다. 새 공구 구매가 해결책이 아니었다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E156",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "주어진 문장이 들어갈 위치는?\n삽입할 문장: That distinction mattered when the wind changed.\nTwo flags marked the field. (A) The red one showed the safe exit, and the blue one marked the equipment tent. (B) Staff had to move the exit flag but could leave the tent flag in place. (C) At sunset both flags were taken down. (D)",
+     "choices": [
+      "D",
+      "C",
+      "A",
+      "B"
+     ],
+     "answer": 4,
+     "basis": "That distinction은 두 깃발의 서로 다른 용도를 가리킨다. 이어지는 문장에서 바람이 바뀌어 하나만 옮긴 사례를 든다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E158",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "문장의 순서로 가장 적절한 것은?\nA damp smell appeared in the map room. (A) Once the valve was repaired, the patch began to dry. (B) Its position led the caretaker to a leaking valve behind the shelf. (C) Looking behind the cabinets, staff found a wet patch.",
+     "choices": [
+      "B–A–C",
+      "C–A–B",
+      "C–B–A",
+      "A–C–B"
+     ],
+     "answer": 3,
+     "basis": "C에서 젖은 자국을 찾고 B의 Its position으로 누수 밸브를 발견한 뒤 A에서 수리 결과를 설명한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E160",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nA resident says switching every bulb in a room to a lower-power model must reduce the room's total electricity use per day. Which observation would most directly weaken that conclusion?",
+     "choices": [
+      "The new lights are now left on for many more hours each day.",
+      "The replacement bulbs fit the existing sockets.",
+      "The old bulbs were removed on the same afternoon.",
+      "Both kinds of bulb light the same room."
+     ],
+     "answer": 1,
+     "basis": "하루 사용량은 소비전력과 사용 시간 모두에 좌우된다. 사용 시간이 크게 늘면 저전력 교체만으로 절감을 단정할 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E171",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 요지는?\nTwo neighborhoods asked for the same number of bins. One had narrow lanes where trucks could stop only briefly; the other had wide streets and a weekly market. Identical equipment would not necessarily provide an equal service. Planners needed to consider how and when each area could be served.",
+     "choices": [
+      "Truck drivers should determine market prices.",
+      "Equal numbers of bins always ensure equal service.",
+      "Market streets never need waste collection.",
+      "Equal service may require different arrangements."
+     ],
+     "answer": 4,
+     "basis": "도로 여건과 수거 수요가 달라 동일한 장비 배분이 동일한 서비스로 이어진다고 볼 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E174",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "마지막 문장의 it이 가리키는 것은?\nThe storm damaged the clock above the station. A newspaper blamed the clockmaker, although the roof had leaked for weeks. An inspection later identified the leak as the main cause. Repairing the clock alone would not deal with it.",
+     "choices": [
+      "The roof leak",
+      "The newspaper",
+      "The station clock itself",
+      "The clockmaker"
+     ],
+     "answer": 1,
+     "basis": "시계만 고쳐서는 해결되지 않는 것은 검사에서 밝혀진 원인인 지붕 누수다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E176",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nA volunteer chose the most detailed instructions for a task that visitors perform while standing in the rain. Staff preferred three short steps on a waterproof card, plus a link to the full guide. Their choice recognized that information must suit _____ .",
+     "choices": [
+      "the total number of pages already printed",
+      "the most experienced reader exclusively",
+      "the author's preferred writing style alone",
+      "the conditions in which it will be used"
+     ],
+     "answer": 4,
+     "basis": "빗속에 서서 사용하는 환경에서는 짧은 현장 안내가 적합하다. 정보의 실제 사용 조건을 고려한 선택이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E178",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서는?\nA librarian found three versions of the same poster. (A) That omission suggested the short version had been printed first. (B) An early newspaper advertisement later confirmed this sequence. (C) Comparing their wording, she noticed that the shortest version omitted the newly added sponsor.",
+     "choices": [
+      "B–C–A",
+      "C–A–B",
+      "A–C–B",
+      "A–B–C"
+     ],
+     "answer": 2,
+     "basis": "C에서 빠진 후원사명을 발견한다. A의 That omission으로 인쇄 순서를 추정하고 B에서 기록으로 확인한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E179",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nStaff judged a help page by the number of people who clicked it. A popular page, however, might answer a common question well or force confused readers to return repeatedly. Asking readers whether the page solved their problem provided a measure that clicks alone could not supply.",
+     "choices": [
+      "Why Click Counts Alone Cannot Measure Helpfulness",
+      "Replacing Every Help Page with a Survey",
+      "Why Repeated Visits Always Show Satisfaction",
+      "How to Attract Readers with Longer Pages"
+     ],
+     "answer": 1,
+     "basis": "클릭 수에는 성공과 혼란에 따른 재방문이 모두 포함된다. 문제 해결 여부를 별도로 측정해야 한다는 글이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E18",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서로 가장 적절한 것은?\nA visitor left a wallet at the reception desk.\n(A) After checking the name on the card, the officer called its owner.\n(B) The owner arrived an hour later and signed for the wallet.\n(C) An officer opened the wallet and found a membership card.",
+     "choices": [
+      "A–B–C",
+      "B–C–A",
+      "C–B–A",
+      "C–A–B"
+     ],
+     "answer": 4,
+     "basis": "먼저 지갑에서 카드를 발견해야 그 카드의 이름을 확인할 수 있다. 연락을 받은 뒤에야 주인이 방문하므로 C–A–B다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E180",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nThe recycling team weighed each truck after a rainy collection day. The paper load was heavier than on the dry day before. A worker noted that wet paper holds water. Which additional finding would best support the claim that residents actually recycled more paper?",
+     "choices": [
+      "The trucks used the same paint color on both days.",
+      "The rain continued after the trucks returned.",
+      "The paper felt wetter on the second day.",
+      "The dry weight of the collected paper also increased."
+     ],
+     "answer": 4,
+     "basis": "수분 때문에 무거워진 효과를 빼야 실제 종이량을 비교할 수 있다. 말린 뒤에도 더 무거웠다는 자료가 주장을 지지한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E191",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nThe town tested a new road surface on one sunny afternoon and found it quiet. The road crew wanted to test it again after rain and during the cold season: a surface chosen for years of use should not be judged under only one set of conditions.",
+     "choices": [
+      "Why Quiet Roads Need No Maintenance",
+      "Testing a Road Surface Beyond a Single Sunny Day",
+      "Selecting a Surface by Its Appearance Alone",
+      "Measuring Sunshine with Road Equipment"
+     ],
+     "answer": 2,
+     "basis": "장기간 사용할 포장재를 맑은 날 한 번만 시험해서는 부족하다. 여러 날씨와 계절에서 확인하자는 글이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E194",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nAn editor removed a paragraph from a leaflet because almost no callers mentioned it. Calls about that topic then increased. The paragraph may have attracted little comment precisely because it _____ .",
+     "choices": [
+      "contained no information about the topic",
+      "directed readers to make two phone calls",
+      "answered the question before readers needed to call",
+      "was absent from every earlier copy"
+     ],
+     "answer": 3,
+     "basis": "삭제 뒤 관련 문의가 늘었다. 이전에는 그 단락이 궁금증을 미리 해결해 문의할 필요가 없었을 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E196",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "문맥상 this precaution이 가리키는 조치는?\nBefore lowering the stage lights, the technician attached a second cable to each lamp. When one main cable slipped, the lamp remained above the stage. This precaution prevented a minor fault from becoming an injury.",
+     "choices": [
+      "Attaching a second cable to each lamp",
+      "Removing a main cable that had slipped",
+      "Injuring a technician during the performance",
+      "Lowering all lamps to the floor"
+     ],
+     "answer": 1,
+     "basis": "무대 위로 등이 떨어지지 않은 것은 미리 덧댄 두 번째 케이블 덕분이다. this precaution은 그 예방 조치다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E198",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서는?\nA workshop wanted newcomers to find the right tool without asking. (A) They drew the outline of each tool on the board beneath it. (B) An empty outline then told users exactly which tool was away. (C) Staff first mounted a plain board beside the workbench.",
+     "choices": [
+      "A–B–C",
+      "A–C–B",
+      "C–A–B",
+      "B–C–A"
+     ],
+     "answer": 3,
+     "basis": "먼저 판을 설치하고 그 위에 도구의 윤곽을 그린 뒤 빈 윤곽이 하는 역할을 설명한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E200",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nA town let residents report blocked drains by phone or through an app. Reports doubled after the app was introduced. An engineer warned against assuming that twice as many drains were blocked. Which observation best explains the warning?",
+     "choices": [
+      "Blocked drains are usually near roads.",
+      "Several neighbors can now report the same blockage within seconds.",
+      "The app uses the town's official colors.",
+      "The engineer also owns a phone."
+     ],
+     "answer": 2,
+     "basis": "신고가 쉬워지면 같은 막힘에 여러 건이 접수될 수 있다. 신고 건수와 실제 막힌 배수구 수는 서로 다르다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E205",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 결론으로 가장 적절한 것은?\nTwo benches faced a fountain. Few people used the one beside a loud pump. When the pump was turned off for repairs, that bench filled first because it was in the shade. Counting empty seats on an ordinary day had made it look as though no one wanted shade.",
+     "choices": [
+      "The number of benches explained the change in seating.",
+      "The fountain had to be removed to attract visitors.",
+      "Visitors disliked shade even when the pump was silent.",
+      "Noise had hidden a preference for the shaded seat."
+     ],
+     "answer": 4,
+     "basis": "소음이 사라지자 그늘진 자리가 먼저 찼다. 평소 낮은 이용률에는 그늘보다 펌프 소음이 작용했음을 보여 준다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E209",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 흐름상 빈칸에 들어갈 말은?\nThe town recorded the year each street tree was planted. That date tells a gardener how long the tree has stood in the street, but not how old the tree is. Some trees spent several years in a nursery before planting. The records thus measure _____ .",
+     "choices": [
+      "the length of time between waterings",
+      "time at the site rather than time since germination",
+      "the age of every tree from seed",
+      "how much each nursery charged"
+     ],
+     "answer": 2,
+     "basis": "기록은 가로수로 심긴 시점부터만 센다. 이미 묘목장에서 자란 기간이 있으므로 나무의 전체 수명과는 다르다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E213",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "문맥상 the opposite effect가 가리키는 결과는?\nStaff lowered the volume of the ticket chime to make the hall quieter. Customers began calling out to ask whether their tickets were ready. The quieter chime had the opposite effect: conversation rose above its previous level.",
+     "choices": [
+      "The chime became louder than before.",
+      "Tickets were printed more slowly.",
+      "The hall became noisier overall.",
+      "Customers stopped speaking to staff."
+     ],
+     "answer": 3,
+     "basis": "목표는 조용한 홀이었지만 호출음을 듣기 어려워 문의하는 목소리가 커졌다. 전체 소음이 늘어난 결과를 가리킨다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E220",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 주제로 가장 적절한 것은?\nRepair staff kept the oldest pump for spare parts. Although it no longer worked as a whole, its handle fitted the other pumps, and its bolts were no longer sold. Treating the pump only as a failed machine would have hidden what made it valuable.",
+     "choices": [
+      "How bolt sizes have grown over time",
+      "The cost of buying a new pump handle",
+      "The benefit of replacing all pumps at once",
+      "The remaining value of parts in a failed machine"
+     ],
+     "answer": 4,
+     "basis": "고장 난 펌프도 호환 손잡이와 단종된 볼트를 제공할 수 있다. 기계 전체와 부품의 가치를 구분하는 글이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E225",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서로 가장 적절한 것은?\nAn archive wanted to let readers hear a song preserved on a fragile disc. (A) Once the digital file existed, readers could listen without touching the disc. (B) A technician first cleaned the disc and transferred its sound to a computer. (C) Repeated listening therefore no longer wore down the original surface.",
+     "choices": [
+      "B–A–C",
+      "C–B–A",
+      "B–C–A",
+      "A–C–B"
+     ],
+     "answer": 1,
+     "basis": "B에서 디지털 파일을 만든 뒤 A에서 이를 이용한다. C는 더 이상 원본이 마모되지 않는 결과다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E226",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 주장으로 가장 적절한 것은?\nA member missed three committee meetings and was described as uninterested. Only later did the chair learn that each meeting had been moved after the member arranged childcare. Attendance can reveal who was present, but further information is needed before it reveals why anyone was absent.",
+     "choices": [
+      "Assume all absent members have childcare duties.",
+      "Change every meeting after sending the invitation.",
+      "Measure a member's interest only by attendance.",
+      "Ask about the circumstances before interpreting absence as lack of interest."
+     ],
+     "answer": 4,
+     "basis": "불참은 관찰된 사실이지만 동기는 따로 확인해야 한다. 사례에서 일정 변경이 불참의 배경이었다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E235",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 문장으로 가장 적절한 것은?\nA volunteer proposed translating a poster word for word. The poster told readers to “drop a line,” an expression some learners took literally. _____ . The translator therefore used a plain phrase meaning “send a short message.”",
+     "choices": [
+      "The poster had already been sent without any words.",
+      "Preserving the words would not necessarily preserve the intended instruction.",
+      "A literal translation would remove all ambiguity.",
+      "Readers needed instructions on drawing a straight line."
+     ],
+     "answer": 2,
+     "basis": "관용구를 글자대로 옮기면 본래 뜻이 전달되지 않을 수 있다. 그래서 짧은 메시지를 보내라는 평이한 말로 풀었다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E24",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 흐름상 빈칸에 들어갈 문장은?\nThe centre has six computers for public use. To make sure others get a turn, each visitor can book only one hour per day. _____ Staff will then offer any remaining time to people waiting at the desk.",
+     "choices": [
+      "Computers are sold at the desk.",
+      "The centre has stopped accepting bookings.",
+      "Please tell staff if you finish before your hour ends.",
+      "Every visitor must stay for a full hour."
+     ],
+     "answer": 3,
+     "basis": "남은 시간을 대기자에게 배정하려면 이용자가 일찍 마쳤음을 직원이 알아야 한다. 앞뒤 문장의 인과 관계에 맞는 선택지다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E240",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 흐름상 필자가 마지막에 제안할 조치는?\nA town put a suggestion box on the top floor to hear from people using the public lift. When the lift broke, its usual users could no longer reach that floor. The box then missed precisely the complaints it was intended to collect.",
+     "choices": [
+      "Collect comments only when the lift is working.",
+      "Ask users to visit the top floor more often.",
+      "Remove the suggestion box and assume the lift is reliable.",
+      "Place a reporting option where people can reach it even during a breakdown."
+     ],
+     "answer": 4,
+     "basis": "수집 장치가 고장 난 설비에 의존해 불편을 겪는 사람이 신고하지 못한다. 고장 중에도 접근 가능한 수단이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E244",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글에서 설명하는 문제를 가장 잘 해결하는 방법은?\nTo estimate how often a footbridge was used, a student observed it every weekday at noon. Later she learned that a running club met there at dawn and families crossed it on Sunday afternoons. Her counts were accurate for the periods she observed, yet the estimate could miss entire groups.",
+     "choices": [
+      "Exclude groups that cross outside office hours.",
+      "Replace every count with the largest noon count.",
+      "Include observations at different times and on weekends.",
+      "Observe the bridge from closer up at noon only."
+     ],
+     "answer": 3,
+     "basis": "계수의 정확도보다 관찰 시간대 편중이 문제다. 새벽과 주말 등으로 표본 시간을 넓혀야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E250",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "필자의 주장으로 가장 적절한 것은?\nAn office compared two ways of sending renewal reminders. One produced more renewals in the first week, but the other produced more by the end of the month. Neither count was a mistake. Before calling either method better, the office needed to decide whether its aim was quick responses or the largest eventual total.",
+     "choices": [
+      "Treat the first week's results as the only reliable measure.",
+      "Define the desired outcome before ranking the reminder methods.",
+      "Choose the method with fewer eventual renewals in all cases.",
+      "Discard both counts because the rankings differ."
+     ],
+     "answer": 2,
+     "basis": "빠른 응답과 최종 갱신 수는 서로 다른 성과 지표다. 어느 방법이 더 나은지는 우선 달성할 목표에 따라 달라진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E30",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 연결어는?\nA coat of fresh paint made the waiting room brighter. _____, visitors still had trouble finding the service desk, which remained hidden behind a pillar.",
+     "choices": [
+      "Nevertheless",
+      "Similarly",
+      "Accordingly",
+      "For example"
+     ],
+     "answer": 1,
+     "basis": "공간은 밝아졌지만 안내 창구를 찾는 문제는 계속되었다. 기대와 다른 결과를 잇는 Nevertheless가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E34",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nA simple change helped our archive recover misfiled folders. Staff now place a colored card where a folder stood before removing it. The card records who took the folder and when it is due back. At closing time, the remaining cards tell us exactly what to check.",
+     "choices": [
+      "Replacing Paper Folders with Digital Copies",
+      "Choosing Colors for Permanent Files",
+      "Shortening the Archive's Opening Hours",
+      "Tracking Borrowed Folders with Placeholders"
+     ],
+     "answer": 4,
+     "basis": "색 카드는 빌려 간 자료의 자리와 대출 정보를 표시한다. 글의 중심은 그 표시를 이용한 자료 추적이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E37",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "주어진 문장 뒤에 이어질 순서는?\nA local team wanted to count night visitors without disturbing them. (A) The team therefore covered the light with dark tape. (B) The sensor continued counting, but visitors no longer stopped to look at it. (C) Its first sensor flashed whenever someone walked past.",
+     "choices": [
+      "C–B–A",
+      "B–A–C",
+      "C–A–B",
+      "A–C–B"
+     ],
+     "answer": 3,
+     "basis": "첫 센서가 번쩍였다는 C가 문제를 소개한다. A에서 빛을 가리고 B에서 그 결과를 관찰한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E40",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nA help desk reported that fewer residents called after a new website opened. The manager called this a success. Yet the phone hours had also been cut in half that month, and no one had checked whether residents actually found answers online. What would best test the manager's claim?",
+     "choices": [
+      "Measure how long the old website had existed.",
+      "Ask website users whether their questions were resolved.",
+      "Count how many desks the office owns.",
+      "Check the purchase price of the phones."
+     ],
+     "answer": 2,
+     "basis": "전화 감소에는 운영 시간 단축도 영향을 줄 수 있다. 온라인에서 문제가 해결됐는지를 조사해야 새 사이트의 성과를 판단할 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E51",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 요지로 가장 적절한 것은?\nWhen staff shortened a queue by opening a new counter, complaints initially fell. A week later, they rose again. Visitors near the back could not tell which counter was free. A simple lamp above each available counter finally made the extra capacity useful.",
+     "choices": [
+      "Staff should replace every counter with a lamp.",
+      "New counters always increase complaints.",
+      "Visitors prefer longer lines at familiar counters.",
+      "People need clear signals to use added capacity."
+     ],
+     "answer": 4,
+     "basis": "창구를 늘린 뒤에도 빈 창구를 알아보기 전까지 불편이 계속됐다. 추가 자원을 이용하려면 상태를 알리는 신호가 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E55",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nA street name often survives long after the feature it describes disappears. Mill Lane now passes apartments, yet tax records show that a grain mill stood there two centuries ago. Comparing such names with maps can give historians leads worth checking.",
+     "choices": [
+      "Why Tax Maps Should Replace Interviews",
+      "How Apartments Receive Modern Street Numbers",
+      "The Economic Benefits of Grain Mills Today",
+      "Street Names as Clues to Earlier Landscapes"
+     ],
+     "answer": 4,
+     "basis": "사라진 방앗간을 가리키는 도로명처럼 옛 이름이 과거 경관 연구의 단서가 된다는 글이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E56",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nTwo clocks showed different times, so a guard reset one to match the other. The clocks now agreed. Without checking either against a reliable time signal, however, the guard had established only _____ .",
+     "choices": [
+      "the cause of the first error",
+      "that both clocks needed new batteries",
+      "accuracy to the nearest second",
+      "agreement, not accuracy"
+     ],
+     "answer": 4,
+     "basis": "두 시계가 같아졌다는 사실만 확인했다. 정확한 기준 시각과 비교하지 않아 어느 시계가 정확한지는 알 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E58",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "문장의 순서로 가장 적절한 것은?\nThe archive received a box of unlabeled photographs. (A) Their answers gave the archive several likely dates. (B) Rather than guess, the archivist showed the photographs to former residents. (C) The staff then checked those dates against old newspapers.",
+     "choices": [
+      "B–C–A",
+      "C–B–A",
+      "B–A–C",
+      "A–C–B"
+     ],
+     "answer": 3,
+     "basis": "B에서 주민에게 먼저 묻고 A의 Their answers로 날짜 후보를 얻는다. C에서 those dates를 신문과 대조한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E60",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nA town planted equal numbers of trees beside two roads. More trees survived on Hill Road. Before crediting its soil, the gardener noted that Hill Road residents watered the trees daily, while the other road had no volunteers. Which comparison would best isolate the effect of soil?",
+     "choices": [
+      "Water only the trees that already survived.",
+      "Compare trees receiving the same amount of water in both soils.",
+      "Count volunteers only on Hill Road.",
+      "Compare the lengths of the road names."
+     ],
+     "answer": 2,
+     "basis": "토양 효과를 따로 보려면 관수량이라는 다른 변수를 같게 해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E71",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글에서 예시를 든 이유는?\nA photograph of a crowded pavement may show where people stand, yet say little about why. At one stop, passengers gathered under a small awning even though the rest of the pavement was empty. An observer who ignored the rain might demand a wider pavement.",
+     "choices": [
+      "To show how context changes the interpretation of a scene",
+      "To compare two types of camera in rain",
+      "To show why every pavement needs widening",
+      "To prove that passengers dislike awnings"
+     ],
+     "answer": 1,
+     "basis": "비를 피하는 상황을 빼면 대기 밀집을 보도 폭 부족으로 오해한다. 사례는 맥락의 중요성을 보여 준다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E74",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nA library installed a counter at the entrance. The device included people who stepped out for a phone call and soon returned. The rising total therefore did not necessarily mean that more individuals used the library. A count is useful only when its unit is clear.",
+     "choices": [
+      "Why Entries and Individual Visitors Differ",
+      "Replacing Counters with Security Guards",
+      "How to Prevent Phone Calls in Libraries",
+      "The Advantages of Longer Opening Hours"
+     ],
+     "answer": 1,
+     "basis": "기기는 개별 이용자 수가 아니라 출입 횟수를 센다. 같은 사람이 여러 번 들어오는 사례가 두 단위의 차이를 보여 준다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E76",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 말로 가장 적절한 것은?\nThe first draft of our map showed every path in the park. Walkers found the dense lines confusing. We removed minor paths on the pocket version and kept them on the wall map. In this case, showing less information made the map _____ .",
+     "choices": [
+      "harder to fold after printing",
+      "more complete as an official record",
+      "less dependent on a scale",
+      "more useful for quick decisions"
+     ],
+     "answer": 4,
+     "basis": "휴대 지도에서 작은 길을 덜어 복잡함을 줄였다. 현장에서 길을 빠르게 고르기 쉬워졌다는 결과가 맞다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E78",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "문맥상 these traces가 가리키는 것은?\nLong after a temporary market closes, small holes from stall poles can remain in the soil. Archaeologists use these traces to estimate how the stalls were arranged.",
+     "choices": [
+      "Holes left by the stall poles",
+      "Receipts from market traders",
+      "Goods sold at the stalls",
+      "Maps drawn after the market closed"
+     ],
+     "answer": 1,
+     "basis": "these traces는 바로 앞 문장의 장대가 흙에 남긴 작은 구멍을 가리킨다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E80",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "주어진 문장이 들어갈 위치는?\n삽입할 문장: This delay gave the paint time to dry.\nThe crew painted arrows on the hall floor. (A) The manager kept the doors locked for an extra hour. (B) When visitors entered, no shoe marks appeared on the arrows. (C) The crew then moved to another building. (D)",
+     "choices": [
+      "C",
+      "A",
+      "B",
+      "D"
+     ],
+     "answer": 3,
+     "basis": "This delay가 가리키는 한 시간의 지연은 B 바로 앞에 나온다. 뒤에는 페인트가 마른 결과가 이어진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E87",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "빈칸에 들어갈 연결 표현은?\nThe old bulbs gave off considerable heat. The museum replaced them with cooler lamps. _____, it could display delicate fabrics for longer periods without overheating them.",
+     "choices": [
+      "By comparison",
+      "On the contrary",
+      "As a result",
+      "For instance"
+     ],
+     "answer": 3,
+     "basis": "열이 적은 등으로 교체한 결과 직물을 더 오래 전시하게 되었다. 원인과 결과를 잇는 표현이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E91",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글의 제목으로 가장 적절한 것은?\nPeople sometimes keep a device running simply because they have already paid for it. Yet yesterday's expense cannot be recovered by using more electricity today. The relevant question is whether the device's future benefits exceed its future costs.",
+     "choices": [
+      "How to Recover Every Earlier Purchase Cost",
+      "Looking Ahead When Deciding What to Keep Using",
+      "Why Electricity Prices Stay the Same",
+      "Counting Past Costs as Future Savings"
+     ],
+     "answer": 2,
+     "basis": "이미 쓴 돈은 회수할 수 없으므로 계속 사용 여부는 앞으로 얻을 편익과 비용으로 판단한다는 내용이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E94",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 글을 읽고 물음에 답하시오.\nA town made two versions of a leaflet, one with pictures and one without. Staff gave the illustrated version only to residents who asked for help reading. If that group later answered fewer questions correctly, which conclusion is justified?",
+     "choices": [
+      "The plain leaflet will help every reader more.",
+      "The groups differed even before they received the leaflets.",
+      "The illustrated leaflet was never distributed.",
+      "The pictures necessarily caused the lower scores."
+     ],
+     "answer": 2,
+     "basis": "읽기에 도움이 필요한 사람에게만 그림판을 배부했다. 출발 조건이 달라 결과 차이를 그림 탓으로 단정할 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E96",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "글의 흐름상 다음에 이어질 내용은?\nOur survey recorded the average wait at each counter. Averages alone can hide a few extremely long waits. We therefore also noted the longest wait every day. The next section explains how this extra measure changed our view of service quality.",
+     "choices": [
+      "An examination of delays hidden by the averages",
+      "A list of names for the counters",
+      "A history of the office building",
+      "A guide to choosing survey paper"
+     ],
+     "answer": 1,
+     "basis": "마지막 문장의 extra measure는 매일 기록한 최장 대기 시간이다. 평균에 가려진 지연을 분석하는 내용이 이어진다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E98",
+     "unit_id": "r",
+     "difficulty": 0,
+     "stem": "다음 문장들의 순서는?\nA volunteer noticed that the walking route on our leaflet crossed a locked gate. (A) With the owner's approval, they printed the revised route. (B) They first asked the landowner whether a nearby path could be used instead. (C) Staff decided to find a detour.",
+     "choices": [
+      "C–A–B",
+      "C–B–A",
+      "B–A–C",
+      "A–C–B"
+     ],
+     "answer": 2,
+     "basis": "우회로를 찾기로 결정한 뒤 대체 경로의 허가를 묻고, 승인을 받아 인쇄하는 순서다.",
+     "wrong": {},
+     "point": ""
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "name": "실용문",
+   "subject": "영어",
+   "weight": 0,
+   "subunits": [],
+   "questions": [
+    {
+     "id": "E04",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 안내에 따르면 예약을 변경하려는 시민이 해야 할 일은?\nNeed another appointment time? Open the confirmation email and select “Change time.” Our staff cannot change appointments by phone. Please keep your original booking until a new time appears on your screen.",
+     "choices": [
+      "Cancel the original booking first.",
+      "Call the front desk.",
+      "Use the link in the confirmation email.",
+      "Send a new application by post."
+     ],
+     "answer": 3,
+     "basis": "확인 이메일의 Change time을 선택하라고 명시했다. 새 시간이 보일 때까지 기존 예약을 유지해야 하므로 먼저 취소하면 안 된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E05",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 이메일을 쓴 목적으로 가장 적절한 것은?\nDear Ms. Kim, our team has finished testing the new printers. Before we place the order, could you send us the revised price for twelve units, including delivery? We hope to confirm our purchase on Thursday.",
+     "choices": [
+      "To complain about a late delivery",
+      "To request an updated quotation",
+      "To return faulty equipment",
+      "To announce a completed purchase"
+     ],
+     "answer": 2,
+     "basis": "주문 전에 배송비를 포함한 12대의 수정 가격을 요청한다. 구매는 목요일에 확정할 예정이므로 구매 완료 공지가 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E08",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 내용과 일치하는 것은?\nThe repair café opens on the first Saturday of each month. Advice is free, but visitors pay for any spare parts. Bring only one item so every visitor has time with a volunteer.",
+     "choices": [
+      "All spare parts are free.",
+      "The café opens every Saturday.",
+      "Each visitor may bring one item.",
+      "A fee is charged for advice."
+     ],
+     "answer": 3,
+     "basis": "Bring only one item이 한 사람당 물건 하나라는 근거다. 무료인 것은 상담이며 부품값은 방문자가 부담한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E10",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 공지의 제목으로 가장 적절한 것은?\nFrom Monday, bus 18 will stop at East Gate instead of Market Square while the square is repaved. Its timetable and all other stops stay the same. The change lasts two weeks.",
+     "choices": [
+      "Recruitment of Bus Drivers",
+      "Permanent Closure of East Gate",
+      "New Fares for Bus 18",
+      "Temporary Stop Change for Bus 18"
+     ],
+     "answer": 4,
+     "basis": "핵심 변화는 18번 버스 정류장 하나의 임시 이전이다. 운행 시각과 나머지 정류장은 그대로이며 기간은 2주다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E105",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "누가 무료 배송 대상인가?\nThe shop delivers free within five kilometers on orders of at least thirty dollars. Customers beyond that distance pay a flat fee regardless of order value. Collection at the shop is free for everyone.",
+     "choices": [
+      "A customer two kilometers away ordering twenty dollars' worth",
+      "A customer four kilometers away ordering thirty dollars' worth",
+      "A customer six kilometers away ordering sixty dollars' worth",
+      "A customer seven kilometers away ordering thirty dollars' worth"
+     ],
+     "answer": 2,
+     "basis": "거리 5킬로미터 이내와 주문액 30달러 이상을 동시에 만족해야 한다. 경계 금액인 30달러도 포함된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E109",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nYour team offered to translate the exhibition guide. A translation of the whole guide would be valuable later, but our immediate need is the two-page safety insert. Could you send that part first and the rest in June?",
+     "choices": [
+      "To ask that one part of a translation be prioritized",
+      "To replace the exhibition with a safety event",
+      "To request two identical copies of the guide",
+      "To reject translation of the safety material"
+     ],
+     "answer": 1,
+     "basis": "전체 번역도 필요하지만 당장은 안전 안내 두 쪽이 급하므로 먼저 보내 달라는 편지다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E110",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에 따라 지원서를 심사하는 기준 시각은?\nApplications may be posted or delivered by hand. For mailed forms, the postmark determines whether the deadline was met. Hand-delivered forms must reach the counter by 4 p.m. on the closing day. An email copy cannot replace the form.",
+     "choices": [
+      "Midnight for a hand-delivered form",
+      "The delivery date for every mailed form",
+      "The time an email copy was sent",
+      "The postmark date for mailed forms"
+     ],
+     "answer": 4,
+     "basis": "우편은 실제 도착일이 아니라 소인 날짜가 기준이다. 방문 제출은 마감일 오후 4시까지다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E113",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "제안서에서 제외해야 하는 정보는?\nTo allow anonymous review, submit the project description under a code. Put your name and contact details on a separate cover sheet. A budget belongs in the description, but identifying details do not.",
+     "choices": [
+      "The requested budget",
+      "The project code",
+      "The author's contact details",
+      "The proposed activities"
+     ],
+     "answer": 3,
+     "basis": "익명 심사를 위해 연락처는 별도 표지에만 둔다. 예산과 프로젝트 코드는 본문에 포함할 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E115",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "관리자가 가장 먼저 할 일은?\nIf a locker key breaks in the lock, leave the broken piece where it is. Note the locker number and call reception. Do not try another key. A technician will remove the piece after the report is logged.",
+     "choices": [
+      "Send the locker contents to reception.",
+      "Push another key into the lock.",
+      "Remove the fragment before making a report.",
+      "Leave the fragment in place and note the locker number."
+     ],
+     "answer": 4,
+     "basis": "안내의 첫 조치는 파편을 건드리지 않고 사물함 번호를 확인하는 것이다. 파편 제거는 접수 뒤 기술자가 맡는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E117",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에 따라 반송비까지 무상으로 교체받을 수 있는 경우는?\nWe replace uniforms at no charge if the size delivered differs from the size ordered. If you ordered the wrong size yourself, you may exchange an unworn item, but you pay the return postage. Worn items cannot be exchanged for fit.",
+     "choices": [
+      "A customer wore a correctly supplied shirt for a week.",
+      "A customer wants free postage after ordering the wrong size.",
+      "A customer no longer likes the color after wearing it.",
+      "A customer ordered medium and received small."
+     ],
+     "answer": 4,
+     "basis": "주문 치수와 배송 치수가 다르면 무상 교체 대상이다. 직접 잘못 주문하면 미착용이어야 하며 반송비도 부담한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E119",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "신청한 사람이 답장을 보내야 하는 경우는?\nThis message confirms that we have received your application. It does not mean a place has been offered. Reply only if your chosen date is shown incorrectly below. Offers will be sent separately after the draw.",
+     "choices": [
+      "The confirmation lists the wrong date.",
+      "The date is correct but no offer is attached.",
+      "The applicant is still waiting for the draw.",
+      "The message arrived before the draw."
+     ],
+     "answer": 1,
+     "basis": "회신 조건은 표시된 신청 날짜의 오류다. 접수 확인에 자리 배정 결과가 없는 것은 정상이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E12",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에 따라 무료 입장이 가능한 사람은?\nAdmission is free for children under twelve when accompanied by a paying adult. Children aged twelve or over need a standard ticket.",
+     "choices": [
+      "A twelve-year-old with a paying adult",
+      "An eleven-year-old visiting alone",
+      "A ten-year-old with a paying adult",
+      "A thirteen-year-old with a free pass for parking"
+     ],
+     "answer": 3,
+     "basis": "만 12세 미만이면서 유료 입장 성인을 동반해야 한다. 두 조건을 모두 만족하는 사람은 열 살 어린이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E125",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "아래 조건에서 신청할 수 있는 최대 수량은?\nEach household may request up to four seedlings, with no more than two of any one species. The only species left today is oak. One household has already taken one oak today. How many additional seedlings can it request today?",
+     "choices": [
+      "One",
+      "Four",
+      "Three",
+      "Two"
+     ],
+     "answer": 1,
+     "basis": "남은 수종이 참나무뿐이고 같은 수종은 두 그루까지다. 이미 하나를 받았으므로 하나 더 가능하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E129",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nThe mural plan shows a dark panel covering the old dedication stone. Local families still visit that stone each spring. Could the design leave an opening around it so that the inscription remains visible?",
+     "choices": [
+      "To request a design change preserving a visible inscription",
+      "To offer a new inscription for the mural",
+      "To propose moving the spring visit indoors",
+      "To ask families to stop visiting the wall"
+     ],
+     "answer": 1,
+     "basis": "기념석을 가리지 않도록 디자인 일부를 수정해 달라는 요청이다. 문구 자체를 바꾸자는 뜻은 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E130",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "수수료를 내야 하는 경우는?\nA replacement visitor card is free if its electronic chip fails. Cards with visible damage cost five dollars to replace. Return an expired card at the desk to receive a new one without charge.",
+     "choices": [
+      "Replacing an undamaged card with a faulty chip",
+      "Replacing a card that has snapped in half",
+      "Receiving a new card after returning the expired one",
+      "Exchanging an expired card at the desk"
+     ],
+     "answer": 2,
+     "basis": "두 동강 난 카드는 눈에 보이는 손상에 해당한다. 칩 불량이나 만료 카드 반납은 무료다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E133",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "공지에 따라 전망대에서 가능한 행동은?\nVisitors may take hand-held photographs from the deck. Tripods require prior permission because their legs can block the narrow path. Flash is prohibited even when a tripod permit has been issued.",
+     "choices": [
+      "Using flash with a tripod permit",
+      "Placing a tripod without permission on a quiet day",
+      "Using flash when no one is nearby",
+      "Taking a hand-held photo without flash"
+     ],
+     "answer": 4,
+     "basis": "손에 들고 플래시 없이 촬영하는 것은 허용된다. 삼각대 허가는 플래시 금지를 해제하지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E135",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "관리자의 이메일에 가장 적절한 답장은?\nThe printed guide says the stairs are on the east side. Before we order more copies, could someone visit the building and check this? A photograph of the actual sign would help. Please leave the printing order on hold.",
+     "choices": [
+      "I'll ask the printer to select an entrance.",
+      "I'll remove all signs as soon as I arrive.",
+      "I'll approve the print order before my visit.",
+      "I'll check the entrance and send a photo before we print."
+     ],
+     "answer": 4,
+     "basis": "현장을 확인하고 사진을 보내며 인쇄를 보류해 달라는 세 가지 요구를 충족하는 답장을 고른다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E137",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "자격 요건을 모두 충족하는 지원자는?\nApplicants for the bicycle escort team must have completed the route twice and attended one safety briefing. The two rides need not be on different days. A briefing alone does not count as a ride.",
+     "choices": [
+      "A rider with two rides on Monday and one briefing",
+      "A rider with one briefing and no rides",
+      "A rider with one ride and two briefings",
+      "A rider with two rides but no briefing"
+     ],
+     "answer": 1,
+     "basis": "완주 두 번과 설명회 한 번이 모두 필요하다. 같은 날 두 번 달린 것도 인정한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E14",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 이메일에 대해 담당자가 가장 먼저 해야 할 일은?\nCould you check whether Room B has a working projector before we print the invitations? If it does not, I will move the workshop to Room C. Please hold off on printing until I confirm the room.",
+     "choices": [
+      "Print invitations for Room B.",
+      "Move the workshop immediately.",
+      "Buy a new projector.",
+      "Check the projector in Room B."
+     ],
+     "answer": 4,
+     "basis": "방을 결정하기 전에 B실 프로젝터가 작동하는지 확인해 달라는 요청이다. 이동은 고장인 경우에만, 인쇄는 장소 확정 후에 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E145",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "어느 창구에서 처리해야 하는가?\nDesk A issues new passes. Desk B handles renewals if the name on the pass is unchanged. Renewals involving a name change go to Desk C, even when all other details remain the same. You need to renew a pass after changing your surname.",
+     "choices": [
+      "Desk C",
+      "Desk B",
+      "Either Desk A or Desk B",
+      "Desk A"
+     ],
+     "answer": 1,
+     "basis": "성 변경은 이름이 바뀐 갱신에 해당하므로 C 창구로 간다. 일반 갱신 창구의 조건을 충족하지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E149",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nWe are glad that your class will visit the pump station. The control room has space for only eight guests at once. Could you divide your sixteen students into two groups before arrival? Both groups will see the same demonstration in turn.",
+     "choices": [
+      "To reduce the class to eight participants permanently",
+      "To request a group arrangement suited to room capacity",
+      "To offer two different demonstrations",
+      "To ask teachers to cancel the demonstration"
+     ],
+     "answer": 2,
+     "basis": "공간 제한 때문에 학생 16명을 두 조로 나눠 달라는 부탁이다. 모두 같은 시연을 순서대로 본다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E150",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "대여 안내와 일치하는 것은?\nA costume may be collected on Thursday or Friday for a weekend performance. Return it on Monday before noon. If Monday is a public holiday, the return deadline moves to Tuesday noon. Collection dates stay the same.",
+     "choices": [
+      "Tuesday returns are allowed every week.",
+      "A Monday holiday moves collection to Saturday.",
+      "Every costume must be returned on Sunday night.",
+      "A Monday holiday changes the return deadline only."
+     ],
+     "answer": 4,
+     "basis": "월요일이 공휴일이면 반납만 화요일 정오로 연기된다. 수령일은 변하지 않는다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E153",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "아래 상황에서 담당자가 발급할 증명서는?\nAn attendance certificate confirms presence only. A completion certificate requires both attendance and a submitted assignment. A participant attended every session but did not submit the assignment.",
+     "choices": [
+      "A completion certificate only",
+      "Both certificates automatically",
+      "Neither certificate under any circumstances",
+      "An attendance certificate only"
+     ],
+     "answer": 4,
+     "basis": "출석 요건은 충족했지만 과제 제출 요건은 충족하지 못해 출석 증명서만 받을 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E155",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "좌석 선택에 관한 설명으로 옳은 것은?\nFor this screening, seat numbers are assigned when tickets are collected. Online payment secures admission but does not select a seat. Members of a group who want adjacent seats should collect their tickets together, subject to availability.",
+     "choices": [
+      "A group paying separately always gets adjacent seats.",
+      "A seat is selected when the film ends.",
+      "Online payment alone does not determine a seat number.",
+      "Togetherness guarantees adjacent seats in a full hall."
+     ],
+     "answer": 3,
+     "basis": "좌석 번호는 표를 수령할 때 배정된다. 단체가 함께 수령해도 잔여석 상황에 따라 붙은 자리가 없을 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E157",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 중 접수되는 사진은?\nFor the local history calendar, send a photo taken in the district before 1990. A recent scan of an older print is acceptable. Include the approximate location. No exact date is required.",
+     "choices": [
+      "A 1975 photo from a different district",
+      "A scan made this year of a 1984 district photo with the street identified",
+      "A 1993 district photo with an exact date",
+      "A 1988 district photo with no location information"
+     ],
+     "answer": 2,
+     "basis": "원본 촬영 연도와 장소가 기준이다. 최근 스캔한 1984년 사진도 지역 안에서 찍고 위치를 적었다면 가능하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E159",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 메모의 요청 사항은?\nWe have enough paper cups for the afternoon meeting. What we lack are reusable jugs for drinking water. Please borrow two from the training kitchen, and return them before the evening class starts.",
+     "choices": [
+      "Keep two kitchen jugs after the class begins.",
+      "Move the meeting to the training kitchen.",
+      "Borrow and return two water jugs within the day.",
+      "Buy more paper cups for the evening class."
+     ],
+     "answer": 3,
+     "basis": "부족한 물건은 물병 두 개이며 야간 수업 전까지 반납해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E165",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "누가 대기 명단에서 우선 연락을 받는가?\nWhen a morning place opens, we contact the earliest applicant who selected mornings. Applicants requesting afternoons only keep their position for an afternoon place. Ana applied first for afternoons only, Bo second for mornings, and Eun third for either session.",
+     "choices": [
+      "Eun",
+      "All three at the same time",
+      "Ana",
+      "Bo"
+     ],
+     "answer": 4,
+     "basis": "오전 빈자리는 오전을 선택한 신청자 중 접수 순서가 가장 앞선 사람에게 돌아간다. 아나는 오후만 신청했으므로 두 번째 신청자인 Bo가 우선이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E169",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nOur records show that your room reservation ends at four, but the poster advertises activities until five. Another group enters at four fifteen. Please tell us how you plan to adjust the advertised program to fit the booking.",
+     "choices": [
+      "To cancel both groups' reservations",
+      "To offer an extra hour in the reserved room",
+      "To ask how a scheduling conflict will be addressed",
+      "To approve the times shown on the poster"
+     ],
+     "answer": 3,
+     "basis": "예약 종료와 홍보물 시간 사이에 차이가 있고 다음 팀이 들어온다. 프로그램 조정 계획을 요청한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E17",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 정보에 따라 가장 일찍 신청할 수 있는 시간은?\nOn Tuesday the service desk opens at 9:00. Staff training takes the first thirty minutes, during which no applications are accepted. Normal service begins immediately afterward.",
+     "choices": [
+      "Tuesday at 9:00",
+      "Tuesday at 9:30",
+      "Tuesday at 10:00",
+      "Wednesday at 9:00"
+     ],
+     "answer": 2,
+     "basis": "9시부터 30분 동안 접수를 중단하고 교육 직후 재개한다. 따라서 화요일 9시 30분부터 신청할 수 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E170",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "공고에서 설명한 투표 방식은?\nEach club may cast one vote through its named representative. A representative who cannot attend may appoint a substitute in writing before the meeting. A substitute represents one club only.",
+     "choices": [
+      "One substitute may vote for several clubs.",
+      "Every club member may cast a separate vote.",
+      "An absent representative may name a substitute in writing beforehand.",
+      "A club may appoint a substitute only after the vote."
+     ],
+     "answer": 3,
+     "basis": "대표가 불참하면 회의 전 서면으로 대리인을 지정할 수 있다. 투표권은 회원별이 아니라 동아리별 한 표다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E173",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "열람 규칙에 어긋나는 행동은?\nMaps may be unfolded on the large table only. Ask staff to move a map there if it is too heavy. You may copy names in pencil, but placing tracing paper directly on a map is prohibited.",
+     "choices": [
+      "Asking for help moving a heavy map",
+      "Unfolding a map on the large table",
+      "Laying tracing paper on a map to copy a river",
+      "Writing place names in a notebook with a pencil"
+     ],
+     "answer": 3,
+     "basis": "원본에 트레이싱지를 직접 올리는 행동만 명시적으로 금지한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E175",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "임시 정차 안내에 맞는 설명은?\nBridge work affects Route 6 toward the station only. Buses going toward the park keep their usual stop. Station-bound passengers should wait outside the post office, across the square from the old stop.",
+     "choices": [
+      "Only station-bound passengers need the temporary stop.",
+      "Park-bound passengers must cross the square.",
+      "Route 6 no longer serves the station.",
+      "Both directions stop inside the post office."
+     ],
+     "answer": 1,
+     "basis": "공사 영향은 역 방면에만 적용된다. 공원 방면은 기존 정류장을 이용한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E177",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "판매자가 낼 총액으로 알맞은 것은?\nA stall costs 18 dollars for one day. A second consecutive day costs 12 dollars extra. Electricity costs 4 dollars per day of use. A seller books two consecutive days and uses electricity on the second day only.",
+     "choices": [
+      "44 dollars",
+      "34 dollars",
+      "38 dollars",
+      "30 dollars"
+     ],
+     "answer": 2,
+     "basis": "첫날 18달러와 연속 둘째 날 추가 12달러에 하루 전기료 4달러를 더하면 34달러다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E185",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "자료를 인용하려는 사람이 따라야 할 안내는?\nYou may quote the oral history transcript in your report if you credit the speaker and the archive. The accompanying family photographs require separate permission. Permission to quote the transcript does not cover the photographs.",
+     "choices": [
+      "Assume the transcript permission covers every photograph.",
+      "Credit only the photographer when quoting the transcript.",
+      "Credit both the speaker and the archive when quoting the transcript.",
+      "Request separate permission for photographs only after publication."
+     ],
+     "answer": 3,
+     "basis": "녹취록 인용에는 화자와 기록관의 출처 표시가 필요하고 사진 사용은 별도 허가 대상이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E189",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nWe appreciate the loan of your model ship. The label supplied with it gives its length but no scale. Could you tell us how the model's dimensions relate to the original vessel? Visitors frequently ask about this.",
+     "choices": [
+      "To return a model because it is too long",
+      "To ask permission to shorten the original ship",
+      "To obtain missing scale information for an exhibit",
+      "To confirm that the length label is missing"
+     ],
+     "answer": 3,
+     "basis": "라벨에 길이는 있지만 실제 선박과의 축척은 없어 그 정보를 요청한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E19",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 공지에서 알 수 있는 것은?\nTwo copies of the draft plan are on display at the town hall. You may read them there or download the same plan from our website. Comments must reach us by 6 p.m. on Friday.",
+     "choices": [
+      "The online and printed plans have identical content.",
+      "Visitors may take both printed copies home.",
+      "Only handwritten comments are accepted.",
+      "Comments open after Friday evening."
+     ],
+     "answer": 1,
+     "basis": "the same plan이라고 했으므로 온라인과 인쇄본의 내용이 같다. 의견 제출은 금요일 오후 6시까지다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E190",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "신청자가 다시 제출해야 하는 것은?\nWe received your signed application and proof of address. The photograph, however, shows only the back of your identification card. Upload an image of the front. Your other documents remain valid for this application.",
+     "choices": [
+      "A new signed application",
+      "An image of the front of the card",
+      "A second proof of address",
+      "Another image of the back only"
+     ],
+     "answer": 2,
+     "basis": "서명 신청서와 주소 증명은 유효하다. 신분증 앞면 사진만 보완하라는 내용이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E193",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "화물 인수 규정과 일치하는 것은?\nDrivers may leave a parcel at reception only if a staff member signs for it. For chilled goods, the kitchen supervisor's signature is required instead. An empty reception desk is never a permitted drop-off point.",
+     "choices": [
+      "All parcels may be left at an empty desk.",
+      "Chilled goods require the kitchen supervisor's signature.",
+      "Any visitor may sign for chilled goods.",
+      "A driver's own signature is sufficient."
+     ],
+     "answer": 2,
+     "basis": "냉장품에는 특별히 주방 책임자의 서명이 필요하다. 빈 창구에는 어떤 물건도 둘 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E195",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "취소된 회의의 예약금을 어떻게 처리하는가?\nIf a meeting is canceled because the hall closes unexpectedly, its deposit is automatically carried over to a new booking within sixty days. If no new booking is made in that period, the deposit is refunded. No separate claim form is required.",
+     "choices": [
+      "It can be carried forward without any time limit.",
+      "It is lost as soon as the hall closes.",
+      "It is refunded only after a special claim is filed.",
+      "It is refunded if no new booking is made within sixty days."
+     ],
+     "answer": 4,
+     "basis": "갑작스러운 휴관 뒤 60일 안에 새 예약이 없으면 예약금은 환불된다. 별도의 청구서는 필요 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E197",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 자료로 정확히 계산할 수 있는 것은?\nA museum counted 90 ticket scans on Saturday morning. Staff recorded 12 as repeat scans by people returning from the café. Every other scan was the first scan for a different visitor. No one entered without a scan.",
+     "choices": [
+      "The number of distinct morning visitors was 78.",
+      "Exactly 12 visitors each entered only twice.",
+      "All 90 scans represented different visitors.",
+      "The café sold exactly 12 meals."
+     ],
+     "answer": 1,
+     "basis": "재입장 스캔 12건을 전체 90건에서 빼면 서로 다른 첫 입장 78건이다. 반복 횟수만으로 재입장한 사람 수는 확정할 수 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E199",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nWe are preparing a spoken version of the new walking guide. Some place names in your chapter have local pronunciations quite different from their spellings. Could you record just those names for our narrator to use as a reference?",
+     "choices": [
+      "To request pronunciation samples for a narrator",
+      "To commission a new chapter on local spelling",
+      "To ask the author to narrate the entire guide",
+      "To remove local names from the spoken version"
+     ],
+     "answer": 1,
+     "basis": "안내서 전체 녹음이 아니라 현지 발음이 독특한 지명만 참고용으로 녹음해 달라고 요청한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E202",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "신청자에게 제시된 두 선택지는?\nDear Ms. Bell, we found the recording you requested, but copying the damaged tape may take a month. You may listen to the original here under supervision next week, or keep your request open and receive a copy when it is ready. Please tell us which you prefer.",
+     "choices": [
+      "Listen on site sooner or wait for a copy.",
+      "Borrow the original now or collect it next week.",
+      "Repair the tape yourself or pay an express fee.",
+      "Receive a copy next week or cancel today."
+     ],
+     "answer": 1,
+     "basis": "다음 주 감독하에 현장 청취하거나 사본이 나올 때까지 기다릴 수 있다. 원본 대여나 조기 복사는 제안하지 않았다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E208",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "일정 안내에 따라 발표자가 보내야 할 것은?\nThe rehearsal on the 12th checks video and sound only. Slides for printing are due on the 10th; later corrections appear on screen but not in the printed handout. Send the printable slides even if you plan to attend the rehearsal.",
+     "choices": [
+      "A printable slide file by the 10th",
+      "The final handout on the 12th only",
+      "A rehearsal video instead of slides",
+      "Printed corrections after the rehearsal"
+     ],
+     "answer": 1,
+     "basis": "인쇄용 파일 마감은 10일이며 리허설 참석 여부와 무관하다. 이후 수정은 화면에만 반영된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E211",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "현장에서 확인해야 하는 것은?\nThe shelter list was printed in March. A star means that a shelter had drinking water at the time of inspection; it is not a promise that water is available today. Before setting out on a long walk, check the current water notice at the trailhead.",
+     "choices": [
+      "Whether drinking water is currently available",
+      "Whether stars indicate overnight accommodation",
+      "Whether the March list was printed in color",
+      "Whether every shelter was inspected today"
+     ],
+     "answer": 1,
+     "basis": "별표는 3월 점검 시점의 상태다. 장거리 도보 전에 출발 지점에서 현재 식수 상황을 확인해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E218",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "좌담회에서 온라인 참가자가 할 수 있는 일은?\nPeople watching the broadcast can type questions until the chair ends the discussion. The recording remains available for a week, but its question box is disabled. We cannot take voice calls during either the broadcast or the replay.",
+     "choices": [
+      "Add a question to the recording the following day.",
+      "Send a voice question while the panel is speaking.",
+      "Submit a written question while the discussion is still live.",
+      "Call the chair during the replay."
+     ],
+     "answer": 3,
+     "basis": "질문은 생방송 토론이 끝나기 전까지 문자로만 받는다. 녹화본에는 질문 기능이 없다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E221",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "분실물을 돌려받기 위해 신청자가 해야 할 일은?\nA red bag has been handed in at the sports hall. To identify the owner, we are not publishing a picture of its contents. When contacting us, describe one item that was inside. Giving the color of the bag alone is insufficient.",
+     "choices": [
+      "Send a photo of the hall entrance.",
+      "Describe something inside the bag.",
+      "Repeat the publicly announced bag color.",
+      "Name the person who found the bag."
+     ],
+     "answer": 2,
+     "basis": "가방의 색은 이미 공개된 정보다. 소유 확인을 위해 내부 물건 한 가지를 설명해야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E227",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "신청자의 선택에 따라 달라지는 것은?\nFor the walking survey, choose either the printed diary or the phone form. Both ask about the same trips and cover the same seven days. Paper users return the diary in a prepaid envelope; phone users submit it by pressing Finish.",
+     "choices": [
+      "The length of the survey period",
+      "The method of submitting the completed record",
+      "The kinds of trips covered",
+      "The office responsible for the survey"
+     ],
+     "answer": 2,
+     "basis": "기록 내용과 기간은 같다. 종이는 선불 봉투로, 모바일은 완료 버튼으로 제출한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E23",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글의 목적으로 가장 적절한 것은?\nSeveral residents have asked why the fountain is dry. Our engineers are replacing a pump. The water will be turned on after the safety test, which is scheduled for Thursday.",
+     "choices": [
+      "To explain a temporary interruption",
+      "To ask residents to test the pump",
+      "To advertise a new fountain",
+      "To report that the work is complete"
+     ],
+     "answer": 1,
+     "basis": "분수 가동이 중단된 이유와 재개 조건을 알려 주는 글이다. 목요일은 안전 점검 예정일이며 현재 작업이 끝났다는 뜻은 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E232",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "주민이 선택할 수 있는 수령 방법은?\nIf you ordered a printed neighborhood map, collect it at any branch after receiving our message. Home delivery is available only for orders placed by post with the delivery fee enclosed. Online orders can be collected but cannot be sent to your home.",
+     "choices": [
+      "Obtaining free delivery by leaving out the fee",
+      "Requesting home delivery on any online order",
+      "Collecting an online order at a branch after notification",
+      "Collecting the order before the message is sent"
+     ],
+     "answer": 3,
+     "basis": "온라인 주문은 통지를 받은 뒤 지점에서 수령한다. 가정 배송은 배송비를 동봉한 우편 주문에만 해당한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E237",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 안내에서 알 수 있는 것은?\nOn Monday the museum will photograph its pottery collection. Most galleries will open normally. In the pottery room, visitors may view the shelves but must keep the central table clear. The pieces on that table will return to their cases on Tuesday.",
+     "choices": [
+      "The entire pottery room is closed on Monday.",
+      "Visitors may put their bags on the central table.",
+      "Visitors can still see the shelves in the pottery room on Monday.",
+      "All galleries will reopen only on Tuesday."
+     ],
+     "answer": 3,
+     "basis": "촬영 중에도 선반 관람은 가능하다. 비워 두어야 하는 곳은 도자기실 중앙 탁자다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E241",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "교환 대상에 해당하는 표는?\nThe outdoor film moves indoors if rain is forecast by 3 p.m. Tickets marked “hall access” remain valid indoors. Holders of lawn-only tickets may exchange them for a later outdoor screening. A later start on the lawn does not by itself allow an exchange.",
+     "choices": [
+      "A hall-access ticket when the same indoor seat is available",
+      "A lawn-only ticket when the film moves indoors",
+      "Any ticket simply because the holder dislikes the film",
+      "A lawn-only ticket when the outdoor start is delayed ten minutes"
+     ],
+     "answer": 2,
+     "basis": "실내로 장소가 바뀌면 잔디석 전용 표만 다른 야외 상영으로 교환할 수 있다. 단순 지연은 사유가 아니다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E247",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "담당자가 먼저 인쇄해야 할 자료는?\nPlease print the evacuation diagram before printing the event schedule. The diagram is final and must be on the wall before the doors open. The schedule may still change if a speaker's train is delayed, so wait for my message before printing it.",
+     "choices": [
+      "Both documents only after the last train arrives",
+      "The final evacuation diagram",
+      "The unconfirmed event schedule",
+      "A train timetable for each speaker"
+     ],
+     "answer": 2,
+     "basis": "대피도는 이미 확정됐고 개장 전에 게시해야 한다. 일정표는 변경 가능성이 있어 별도 메시지를 기다린다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E25",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 이메일에 대한 답장으로 가장 적절한 것은?\nThank you for sending the draft timetable. I can attend either morning session, but I teach a class every afternoon. Could you assign me to one of the two mornings and confirm the time?",
+     "choices": [
+      "Your afternoon class has been canceled.",
+      "We have reserved the Tuesday morning session for you.",
+      "Both sessions will be recorded next year.",
+      "Please confirm that you teach in the morning."
+     ],
+     "answer": 2,
+     "basis": "발신자는 오전 두 시간 중 하나를 배정하고 확인해 달라고 했다. 화요일 오전을 확정해 주는 답장이 요청을 직접 충족한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E29",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에 따라 소형 장비를 반납할 곳은?\nEquipment returns: During the floor repairs, bring portable items to Room 4. If an item needs two people to lift it, leave it in place and call the porter. The main storeroom is for deliveries only.",
+     "choices": [
+      "The main storeroom",
+      "The porter's office",
+      "Room 4",
+      "The delivery bay"
+     ],
+     "answer": 3,
+     "basis": "혼자 옮길 수 있는 소형 장비는 4호실로 가져간다. 제자리에 두고 연락하는 규정은 무거운 장비에 해당한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E33",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "두 번째 견학에 참가할 수 있는 사람은?\nThe morning factory tour is open to everyone. The afternoon tour enters the workshop and is limited to visitors aged sixteen or over wearing closed shoes. A parent cannot waive either condition.",
+     "choices": [
+      "A thirteen-year-old wearing safety shoes",
+      "A fifteen-year-old with a parent and boots",
+      "An adult wearing sandals",
+      "A sixteen-year-old wearing closed shoes"
+     ],
+     "answer": 4,
+     "basis": "오후 견학에는 만 16세 이상과 앞이 막힌 신발이라는 두 조건이 모두 적용된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E36",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "승객이 추가 비용 없이 이용할 수 있는 것은?\nA return ferry ticket includes one bicycle on the outbound crossing. On the return crossing, cyclists pay the bicycle fee at the pier. A folded bicycle in a carry bag counts as hand luggage in either direction.",
+     "choices": [
+      "Taking a bagged folding bicycle on the return crossing",
+      "Taking an ordinary bicycle free on both crossings",
+      "Checking a bicycle as free freight",
+      "Taking two ordinary bicycles on the outbound crossing"
+     ],
+     "answer": 1,
+     "basis": "가방에 넣은 접이식 자전거는 양방향 모두 휴대 수하물이다. 일반 자전거 한 대의 무료 운송은 가는 편에만 포함된다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E39",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nDear Mr. Park, your presentation file opens correctly on our laptop. However, the video in slide eight requires a connection our hall does not have. Could you send the video as a separate file by noon? We can then play it locally.",
+     "choices": [
+      "To request an offline copy of a video",
+      "To confirm that streaming has been enabled",
+      "To change the time of a presentation",
+      "To ask for a replacement laptop"
+     ],
+     "answer": 1,
+     "basis": "발표 파일 자체는 열리지만 현장에 인터넷이 없다. 영상 파일을 따로 요청하는 것이 편지의 목적이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E45",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "양식 제출 후에 가능한 변경은?\nAfter sending the form, you can edit your contact number until the draw closes. To change the selected site, withdraw and reapply before closing. Once the draw starts, all entries are locked.",
+     "choices": [
+      "Withdrawing an entry after it is locked",
+      "Adding a site after the draw starts",
+      "Switching sites on the existing entry",
+      "Editing a telephone number before the draw closes"
+     ],
+     "answer": 4,
+     "basis": "연락처는 마감 전까지 수정할 수 있다. 장소 변경에는 철회와 재신청이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E49",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nOur survey asked for comments on evening bus services. Several residents instead reported broken streetlights. We have forwarded those messages to the lighting team. For future faults, please use the repair form so that a technician can see the location at once.",
+     "choices": [
+      "To direct future fault reports to the proper channel",
+      "To request feedback on the repair technician",
+      "To reduce the number of evening buses",
+      "To announce that streetlights have been repaired"
+     ],
+     "answer": 1,
+     "basis": "이미 접수된 메시지는 이관했고 이후 고장은 수리 양식으로 접수해 달라고 안내한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E50",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "해설사가 출발하는 시각은?\nThe garden gate opens at 9:20. A recorded introduction starts ten minutes later and lasts fifteen minutes. The guide leaves with the group five minutes after the recording ends.",
+     "choices": [
+      "9:50",
+      "9:45",
+      "9:35",
+      "9:40"
+     ],
+     "answer": 1,
+     "basis": "9시 30분에 시작한 녹음이 9시 45분에 끝난다. 거기서 5분 뒤인 9시 50분에 출발한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E54",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "대출 규정에 맞는 행동은?\nYou may renew a tool online once unless another member has reserved it. To borrow it again after that renewal, return it for inspection. Leaving a tool outside the locked shed does not count as a return.",
+     "choices": [
+      "Leaving a drill outside after closing to return it",
+      "Returning a renewed tool to staff for inspection",
+      "Renewing the same tool twice online",
+      "Renewing a reserved tool online"
+     ],
+     "answer": 2,
+     "basis": "한 번 연장한 공구를 다시 빌리려면 담당자에게 반납해 점검을 받아야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E57",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에서 보장하는 것은?\nSeats for the lecture cost nothing, but registration does not guarantee a printed guide. Guides go to the first forty people who arrive. All registered participants receive a link to the electronic guide after the event.",
+     "choices": [
+      "A printed guide for late arrivals",
+      "A printed guide for the first forty to register",
+      "An electronic guide for everyone registered",
+      "A reserved front seat with each guide"
+     ],
+     "answer": 3,
+     "basis": "인쇄물은 등록 순서가 아니라 도착 순서로 배부한다. 전자 자료 링크는 등록자 모두에게 제공한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E59",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "메모 작성자가 동료에게 부탁한 것은?\nI have put the sealed envelopes in your tray. The labels are ready, but the addresses on two envelopes differ from the list. Please set those two aside until I hear from the applicants. The others can go in today's mail.",
+     "choices": [
+      "Open all envelopes before mailing them.",
+      "Mail only the envelopes with matching addresses today.",
+      "Wait for every applicant before mailing anything.",
+      "Correct the two addresses without checking."
+     ],
+     "answer": 2,
+     "basis": "주소가 다른 두 통만 보류하고 나머지는 오늘 발송하라는 메모다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E65",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "공개 연습을 관람하려면 무엇이 필요한가?\nConcert tickets include evening admission only. The afternoon rehearsal is free, but every visitor needs a separate rehearsal pass. Passes are issued at the side door, including to people who already hold a concert ticket.",
+     "choices": [
+      "A rehearsal pass from the side door",
+      "An evening ticket in place of a pass",
+      "A paid seat in the afternoon",
+      "A ticket purchased at the main door"
+     ],
+     "answer": 1,
+     "basis": "저녁 공연 표가 있어도 오후 연습용 별도 출입증을 옆문에서 받아야 한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E67",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nYour invoice includes installation, which our maintenance team completed before your delivery. Please issue a new invoice covering delivery and materials only. I have attached the signed work record for reference.",
+     "choices": [
+      "To approve all listed charges",
+      "To order additional installation work",
+      "To cancel the delivery of materials",
+      "To request a correction to a bill"
+     ],
+     "answer": 4,
+     "basis": "자체 팀이 설치를 마쳤으므로 설치비를 제외한 새 청구서를 요청하고 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E70",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "안내에 따라 전액을 돌려받는 경우는?\nWorkshop fees are refunded in full if the organizer cancels. If you cancel at least a week before the workshop, we return three quarters of the fee. Later cancellations receive a credit for another workshop.",
+     "choices": [
+      "A participant cancels eight days ahead.",
+      "A participant requests a different topic.",
+      "The organizer calls off the workshop.",
+      "A participant cancels on the day."
+     ],
+     "answer": 3,
+     "basis": "주최 측 취소에만 전액 환불한다. 참가자의 조기 취소에는 75퍼센트를 돌려준다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E73",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "방문자가 열람 중 따라야 할 규칙은?\nPencils and laptops are welcome in the manuscript room. Bags must remain in lockers. To keep pages in order, request one folder at a time and return it before requesting the next.",
+     "choices": [
+      "Request several folders before sitting down.",
+      "Use a pen to mark the original pages.",
+      "Return the first folder before asking for another.",
+      "Keep bags beside the reading table."
+     ],
+     "answer": 3,
+     "basis": "폴더는 한 번에 하나만 열람하며 다음 폴더를 요청하기 전에 기존 폴더를 반납한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E75",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "예약자가 통보해야 하는 변경은?\nSmall changes in group size do not affect the room booking. However, tell us if your group grows beyond twelve: the small lift cannot carry the extra equipment required for larger groups. A change of presenter alone needs no notice.",
+     "choices": [
+      "An increase from eight people to ten",
+      "An increase from twelve people to thirteen",
+      "A reduction from ten people to nine",
+      "A new presenter with the same group size"
+     ],
+     "answer": 2,
+     "basis": "인원이 12명을 초과하는 순간 통보해야 한다. 12명에서 13명으로 늘어나는 경우가 여기에 해당한다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E77",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 공고에서 알 수 있는 것은?\nThe neighborhood choir welcomes adults with or without singing experience. The first two rehearsals are open visits. After that, anyone wishing to perform in the summer concert must register and attend the final rehearsal.",
+     "choices": [
+      "Only experienced singers may attend an open visit.",
+      "Registration replaces the final rehearsal.",
+      "All visitors must perform at the concert.",
+      "Trying two rehearsals does not require a commitment to perform."
+     ],
+     "answer": 4,
+     "basis": "처음 두 번은 누구나 참관할 수 있다. 공연하려는 사람에게만 이후 등록과 최종 연습이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E79",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nThank you for offering us ten display cases. Our exhibition has space for six. If your offer still stands, could we borrow six from May to July and arrange collection ourselves?",
+     "choices": [
+      "To decline the entire offer",
+      "To ask to borrow fewer cases than offered",
+      "To extend a completed exhibition",
+      "To request delivery of all ten cases"
+     ],
+     "answer": 2,
+     "basis": "열 개를 제안받았지만 공간상 여섯 개만 빌릴 수 있는지 묻는다. 운송은 직접 마련할 계획이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E85",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "주차권의 효력이 끝나는 시점은?\nYour parking ticket is valid until the earlier of two times: three hours after entry or closing time at 6 p.m. A driver enters at 4:10 p.m. and buys a ticket immediately.",
+     "choices": [
+      "7:10 p.m.",
+      "5:10 p.m.",
+      "6:10 p.m.",
+      "6:00 p.m."
+     ],
+     "answer": 4,
+     "basis": "입장 세 시간 뒤는 7시 10분이지만 두 시각 중 이른 것은 폐장 시각인 6시다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E90",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "온라인으로 처리할 수 있는 신청은?\nUse the online form for a first-time garden plot application. Existing plot holders must renew by returning the signed paper notice. Requests to exchange two plots require both holders to visit the office.",
+     "choices": [
+      "Renewing an occupied plot",
+      "Renewing by uploading an unsigned notice",
+      "Applying for a plot for the first time",
+      "Exchanging two existing plots"
+     ],
+     "answer": 3,
+     "basis": "신규 신청만 온라인 양식을 쓴다. 갱신은 서명한 종이 안내문 반송, 교환은 쌍방 방문이 필요하다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E93",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "경기 참가팀이 보낼 자료는?\nTeam names will appear in the printed program exactly as submitted. Send corrections by Wednesday morning. We already have player lists and photos; please do not resend them unless we ask.",
+     "choices": [
+      "Printed programs signed by each player",
+      "All player lists after Wednesday",
+      "A new team photo in every email",
+      "Any correction to the team name by Wednesday morning"
+     ],
+     "answer": 4,
+     "basis": "인쇄 전에 팀 이름의 수정 사항만 수요일 오전까지 보내 달라고 했다. 명단과 사진은 이미 보유하고 있다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E95",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "내용과 일치하지 않는 것은?\nThe kitchen rents aprons for the day. Rental includes washing. Return the apron to the marked bin, even if it looks clean. Lost aprons incur a replacement charge; normal stains do not.",
+     "choices": [
+      "Ordinary stains do not incur a charge.",
+      "A missing apron may require payment.",
+      "Washing is included in the rental.",
+      "An unstained apron may be taken home."
+     ],
+     "answer": 4,
+     "basis": "깨끗해 보여도 지정 수거함에 반납해야 한다. 가져가도 된다는 설명만 안내와 다르다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E97",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 주 월요일에 이용 가능한 서비스는?\nThe reading room closes on Mondays, but the exterior book slot is always open. Items put in the slot after 7 p.m. are recorded the next morning. Electronic loans operate around the clock.",
+     "choices": [
+      "Borrowing an electronic book at 10 p.m.",
+      "Recording a slot return immediately at 9 p.m.",
+      "Using a reading desk at noon",
+      "Meeting the reading-room staff at a desk"
+     ],
+     "answer": 1,
+     "basis": "전자 대출은 상시 가능하다. 월요일 열람실은 쉬고 오후 7시 이후 반납 처리는 다음 날이다.",
+     "wrong": {},
+     "point": ""
+    },
+    {
+     "id": "E99",
+     "unit_id": "p",
+     "difficulty": 0,
+     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?\nOur hall is available for your reading on October 8. Since the audience includes people with hearing loss, please provide your text to the captioner two days beforehand. The text will be used only to prepare the captions.",
+     "choices": [
+      "To recruit an audience for the reading",
+      "To request material for advance caption preparation",
+      "To ask permission to publish the text",
+      "To move a reading to a different month"
+     ],
+     "answer": 2,
+     "basis": "행사 이틀 전까지 낭독문을 자막 담당자에게 보내 달라는 요청이며 자료의 사용 목적도 명시했다.",
+     "wrong": {},
+     "point": ""
+    }
+   ]
+  }
+ ],
+ "mock_exam": {
+  "counts": {
+   "영어": 25
+  },
+  "scope": "2027년 기준 영어 과목 25문항",
+  "practiceTime": true
+ },
+ "question_count_text": "영어는 2027년부터 25문항입니다. 이 공부방은 영어 과목 예상문제를 제공합니다.",
+ "time_text": "9급 공채 필기 전체 110분. 영어 모의고사의 권장 풀이 시간은 28분입니다.",
+ "pass_text": "영어는 공통과목입니다. 필기 합격은 전체 시험 기준을 따릅니다."
+}

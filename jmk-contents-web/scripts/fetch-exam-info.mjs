@@ -6,7 +6,7 @@
 // slug를 주면 그 종목만 다시 받는다.
 //
 // 일정이 바뀌거나 새해 일정이 등록되면 다시 돌려서 커밋한다.
-// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다. 사회복지사 1급(9738)은 코드는 있지만 일정이 0건이라 넣지 않는다.
+// 컴퓨터활용능력과 워드프로세서는 대한상공회의소 시험이라 이 API에 없다. 사회복지사 1급(9738)·소방시설관리사(9658)는 코드는 있지만 일정이 0건이라 넣지 않는다.
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
@@ -16,6 +16,7 @@ const CERTS = [
   { slug: 'jigechaunjeongineungsa', name: '지게차운전기능사', jmCd: '7875', grdCd: '40' },
   { slug: 'gulchakgiunjeongineungsa', name: '굴착기운전기능사', jmCd: '7862', grdCd: '40' },
   { slug: 'miyongsa-ilban', name: '미용사(일반)', jmCd: '7937', grdCd: '40' },
+  { slug: 'iyongsa', name: '이용사', jmCd: '7908', grdCd: '40' },
   { slug: 'miyongsa', name: '미용사(네일)', jmCd: '7957', grdCd: '40' },
   { slug: 'miyongsa-pibu', name: '미용사(피부)', jmCd: '7947', grdCd: '40' },
   { slug: 'miyongsa-makeup', name: '미용사(메이크업)', jmCd: '7967', grdCd: '40' },
@@ -39,6 +40,52 @@ const CERTS = [
   { slug: 'sobangseolbisaneobgisa-jeongi', name: '소방설비산업기사(전기분야)', jmCd: '2910', grdCd: '31' },
   { slug: 'yongjeopgineungsa', name: '피복아크용접기능사', jmCd: '6223', grdCd: '40' },
   { slug: 'imsangsimrisa2geup', name: '임상심리사2급', jmCd: '9540', grdCd: '30' },
+  // 2026-12-14 추가. 위험물 통합 앱(기능사·산업기사·기능장 과정). 기능장 등급코드는 20.
+  { slug: 'wiheommulgineungsa', name: '위험물기능사', jmCd: '6697', grdCd: '40' },
+  { slug: 'wiheommulsaneobgisa', name: '위험물산업기사', jmCd: '2121', grdCd: '31' },
+  { slug: 'wiheommulgineungjang', name: '위험물기능장', jmCd: '3360', grdCd: '20' },
+  // 2026-12-16 추가. 콘크리트 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'konkeuriteugisa', name: '콘크리트기사', jmCd: '1048', grdCd: '30' },
+  { slug: 'konkeuriteusaneobgisa', name: '콘크리트산업기사', jmCd: '2048', grdCd: '31' },
+  { slug: 'konkeuriteugineungsa', name: '콘크리트기능사', jmCd: '7020', grdCd: '40' },
+  // 2026-12-19 추가. 철도신호 통합 앱(기사·산업기사·철도전기신호기능사 과정).
+  { slug: 'cheoldosinhogisa', name: '철도신호기사', jmCd: '1740', grdCd: '30' },
+  { slug: 'cheoldosinhosaneobgisa', name: '철도신호산업기사', jmCd: '2160', grdCd: '31' },
+  { slug: 'cheoldojeongisinhogineungsa', name: '철도전기신호기능사', jmCd: '6772', grdCd: '40' },
+  // 2026-12-19 추가. 공조냉동 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'gongjonaengdonggigyegisa', name: '공조냉동기계기사', jmCd: '1730', grdCd: '30' },
+  { slug: 'gongjonaengdonggigyesaneobgisa', name: '공조냉동기계산업기사', jmCd: '2590', grdCd: '31' },
+  { slug: 'gongjonaengdonggigyegineungsa', name: '공조냉동기계기능사', jmCd: '6320', grdCd: '40' },
+  // 2026-12-22 추가.
+  { slug: 'jojugineungsa', name: '조주기능사', jmCd: '7916', grdCd: '40' },
+  { slug: 'jigeopsangdamsa2geup', name: '직업상담사2급', jmCd: '9511', grdCd: '30' },
+  { slug: 'sikpumanjeongisa', name: '식품안전기사', jmCd: '1530', grdCd: '30' },
+  { slug: 'sikpumsaneobgisa', name: '식품산업기사', jmCd: '2450', grdCd: '31' },
+  { slug: 'sikpumgagonggineungsa', name: '식품가공기능사', jmCd: '7591', grdCd: '40' },
+  // 2026-12-23 추가. 산림 통합 앱(기사·산업기사·기능사 과정).
+  { slug: 'sanrimgisa', name: '산림기사', jmCd: '1564', grdCd: '30' },
+  { slug: 'sanrimsaneobgisa', name: '산림산업기사', jmCd: '2481', grdCd: '31' },
+  { slug: 'sanrimgineungsa', name: '산림기능사', jmCd: '7632', grdCd: '40' },
+  // 2026-12-24 추가. 건설안전 통합 앱(기사·산업기사 과정).
+  { slug: 'geonseolanjeongisa', name: '건설안전기사', jmCd: '1440', grdCd: '30' },
+  { slug: 'geonseolanjeonsaneobgisa', name: '건설안전산업기사', jmCd: '2390', grdCd: '31' },
+  // 2026-12-24 추가. 소방설비(기계) 통합 앱(기사·산업기사 과정).
+  { slug: 'sobangseolbigisa-gigye', name: '소방설비기사(기계분야)', jmCd: '1900', grdCd: '30' },
+  { slug: 'sobangseolbisaneobgisa-gigye', name: '소방설비산업기사(기계분야)', jmCd: '2900', grdCd: '31' },
+  { slug: 'samujadonghwasaneobgisa', name: '사무자동화산업기사', jmCd: '2193', grdCd: '31' }, // 2026-12-25 추가
+  { slug: 'ingangonghaggisa', name: '인간공학기사', jmCd: '1875', grdCd: '30' }, // 2026-12-26 추가
+  // 2026-12-26 추가. 실내건축 통합 앱(기사·산업기사 과정).
+  { slug: 'silnaegeonchuggisa', name: '실내건축기사', jmCd: '1282', grdCd: '30' },
+  { slug: 'silnaegeonchugsaneobgisa', name: '실내건축산업기사', jmCd: '2282', grdCd: '31' },
+  { slug: 'hwangyeonggineungsa', name: '환경기능사', jmCd: '7918', grdCd: '40' }, // 2026-12-26 추가
+  // 2026-12-26 추가. 식물보호 통합 앱(기사·산업기사 과정).
+  { slug: 'sigmulbohogisa', name: '식물보호기사', jmCd: '1562', grdCd: '30' },
+  { slug: 'sigmulbohosaneobgisa', name: '식물보호산업기사', jmCd: '2562', grdCd: '31' },
+  // 2026-12-26 추가. 자동차정비 통합 앱(산업기사·기사 과정).
+  { slug: 'jadongchajeongbisaneobgisa', name: '자동차정비산업기사', jmCd: '2070', grdCd: '31' },
+  { slug: 'jadongchajeongbigisa', name: '자동차정비기사', jmCd: '1070', grdCd: '30' },
+  { slug: 'sahoejosabunseogsa2geup', name: '사회조사분석사2급', jmCd: '9521', grdCd: '30', // 2026-12-25 추가. 공단 안내가 2027년 기준으로 바뀌면 howToNote를 지운다
+    howToNote: '※ 아래 공단 안내는 2026년 시험 기준입니다. 2027년 1월 1일부터 필기는 3과목 80문항(25·25·30문항), 2시간입니다(큐넷 2027~2030년 출제기준).' },
 ]
 
 const SCHEDULE_URL = 'https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList'
@@ -204,7 +251,7 @@ for (const cert of CERTS) {
     source: { name: '한국산업인력공단 공개 API (공공데이터포털)', url: 'https://www.q-net.or.kr' },
     schedules,
     pass_rates,
-    how_to,
+    how_to: cert.howToNote ? [cert.howToNote, ...how_to] : how_to,
   }
   writeFileSync(path.join(outDir, `${cert.slug}.json`), `${JSON.stringify(data, null, 1)}\n`)
   console.log(

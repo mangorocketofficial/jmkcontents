@@ -1,0 +1,178 @@
+{
+ "slug": "cheoldosinhogisa",
+ "name": "철도신호기사",
+ "jm_cd": "1740",
+ "fetched_on": "2026-12-19",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-05-03",
+    "apply_end": "2026-05-04",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-04-20",
+    "apply_end": "2026-04-23",
+    "exam_start": "2026-05-09",
+    "exam_end": "2026-05-29",
+    "result": "2026-06-10"
+   },
+   "practical": {
+    "apply_start": "2026-06-22",
+    "apply_end": "2026-07-13",
+    "exam_start": "2026-07-18",
+    "exam_end": "2026-08-05",
+    "result": "2026-09-04"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 409,
+    "passed": 117,
+    "rate": 28.6,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 148,
+    "passed": 107,
+    "rate": 72.3,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 345,
+    "passed": 104,
+    "rate": 30.1,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 134,
+    "passed": 83,
+    "rate": 61.9,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 344,
+    "passed": 120,
+    "rate": 34.9,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 162,
+    "passed": 104,
+    "rate": 64.2,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 261,
+    "passed": 100,
+    "rate": 38.3,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 142,
+    "passed": 63,
+    "rate": 44.4,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 243,
+    "passed": 97,
+    "rate": 39.9,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 140,
+    "passed": 72,
+    "rate": 51.4,
+    "rounds": 1
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학의 전기제어공학, 전기전자공학, 전자공학, 철도전기제어과 등 관련학과",
+  "시험과목",
+  "- 필기 1. 전자공학 2. 회로이론 및 제어공학 3. 신호기기 4. 신호공학",
+  "- 실기 : 철도신호 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 과목당 20문항(과목당 30분)",
+  "- 실기 : 작업형(3시간 30분 정도)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균60점 이상",
+  "- 실기 : 100점을 만점으로 하여 과목당 60점 이상."
+ ]
+}

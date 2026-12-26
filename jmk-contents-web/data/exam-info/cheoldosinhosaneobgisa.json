@@ -1,0 +1,140 @@
+{
+ "slug": "cheoldosinhosaneobgisa",
+ "name": "철도신호산업기사",
+ "jm_cd": "2160",
+ "fetched_on": "2026-12-19",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-08-01",
+    "apply_end": "2026-08-02",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-07-20",
+    "apply_end": "2026-07-23",
+    "exam_start": "2026-08-07",
+    "exam_end": "2026-09-01",
+    "result": "2026-09-09"
+   },
+   "practical": {
+    "apply_start": "2026-09-21",
+    "apply_end": "2026-10-19",
+    "exam_start": "2026-10-24",
+    "exam_end": "2026-11-15",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 158,
+    "passed": 41,
+    "rate": 25.9,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 44,
+    "passed": 37,
+    "rate": 84.1,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 131,
+    "passed": 32,
+    "rate": 24.4,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 28,
+    "passed": 21,
+    "rate": 75,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 141,
+    "passed": 31,
+    "rate": 22,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 30,
+    "passed": 26,
+    "rate": 86.7,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 138,
+    "passed": 34,
+    "rate": 24.6,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 42,
+    "passed": 36,
+    "rate": 85.7,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 135,
+    "passed": 43,
+    "rate": 31.9,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 43,
+    "passed": 30,
+    "rate": 69.8,
+    "rounds": 1
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "관련학과 : 대학 및 전문대학의 전기제어공학, 전기전자공학, 전자공학, 철도전기제어과 등 관련학과",
+  "시험과목",
+  "- 필기 1. 전자공학 2. 신호기기 3. 신호공학 4. 회로이론",
+  "- 실기 : 철도신호 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 과목당 20문항(과목당 30분)",
+  "- 실기 : 작업형(3시간 정도)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 과목당 40점 이상, 전과목 평균 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점이상"
+ ]
+}

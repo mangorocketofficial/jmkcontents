@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
@@ -50,6 +50,7 @@ export default async function SummaryPage({ params }: PageProps) {
       <CertTabs slug={bundle_id} active="summary" />
 
       <h1 className="border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 핵심요약</h1>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
       <p className="mb-6 mt-2 text-sm text-muted-foreground">
         예상문제에서 다룬 핵심 내용을 단원별로 복습하세요.
       </p>
@@ -118,7 +119,6 @@ export default async function SummaryPage({ params }: PageProps) {
         </section>
       )}
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

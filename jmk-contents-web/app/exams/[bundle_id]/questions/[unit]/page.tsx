@@ -1,5 +1,6 @@
+import shared from '@/data/shared-units.json'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
@@ -28,10 +29,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const unit = cert?.units.find((entry) => entry.id === unitId)
   if (!cert || !unit) return {}
 
+  const path = '/exams/' + bundle_id + '/questions/' + unit.id
   return {
     title: `${cert.name} ${unit.name} 예상문제 ${unit.questions.length}문항 - JMK Contents`,
     description: `${certTitle(cert)} 「${unit.name}」 단원 예상문제 ${unit.questions.length}문항과 해설입니다.`,
-    alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/questions/${unit.id}` },
+    alternates: { canonical: SITE_URL + ((shared as Record<string,string>)[path] || path) },
   }
 }
 
@@ -72,6 +74,8 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
           </Link>
         </p>
       </div>
+
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
       <ol className="text-[15px] leading-relaxed">
         {unit.questions.map((question, questionIndex) => (
@@ -116,7 +120,6 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
         ))}
       </ol>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
 
       <table className="w-full border-t border-foreground text-sm">
         <tbody>

@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "eps-topik",
+    "app_category": "어학시험",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [],
+    "marketing_url": "https://jmkcontents.com/exams/eps-topik",
+    "created_at": "2026-12-19T00:00:00.000Z",
+    "app_name": "EPS-TOPIK 고용허가제 한국어능력시험",
+    "app_name_full": "EPS-TOPIK 고용허가제 한국어능력시험",
+    "description": "고용허가제 한국어능력시험(EPS-TOPIK) 읽기 예상문제와 영어 해설을 단원별로 정리했습니다. 앱 이름은 EPS TOPIK : SELA KOREAN입니다.",
+    "description_full": "EPS-TOPIK을 앱의 읽기 예상문제와 영어 해설, 단원별 핵심요약, OX 퀴즈, 단어장으로 준비할 수 있습니다. 듣기 문제, 한국산업인력공단 공개문제 1,880문항, 모의고사와 오답노트는 앱에서 쓸 수 있습니다.\n\n앱(EPS TOPIK : SELA KOREAN)에는 한글을 처음 배우는 사람을 위한 「한글 기초」 과정도 있습니다. 원어민 발음과 함께 자모·글자·첫 낱말을 배우고, 글자마다 손글씨와 말하기를 확인합니다. 앱 화면은 영어, 베트남어, 라오어, 태국어, 네팔어, 한국어로 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://jmkcontents.com/app-icons/eps-topik.png",
+    "app_store_url": "https://apps.apple.com/kr/app/id6502868639",
+    "updated_at": "2026-12-21T00:00:00.000Z"
+  },
+  "concepts": []
+}

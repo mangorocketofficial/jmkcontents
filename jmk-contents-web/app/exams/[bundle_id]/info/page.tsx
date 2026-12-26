@@ -1,11 +1,14 @@
+import {annualFor} from '@/lib/guide-annual'
+import {workshops} from '@/lib/workshops'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
 import { getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { formatRange, getExamInfo, groupRounds, type ExamRound } from '@/lib/exam-info'
 import { SITE_URL } from '@/lib/site'
+import { getMockExam } from '@/lib/mock-exam'
 
 interface PageProps {
   params: Promise<{ bundle_id: string }>
@@ -106,6 +109,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
   if (!cert) notFound()
 
   const info = await getExamInfo(bundle_id)
+  const annual = annualFor(workshops.find(c=>c.slug===bundle_id)?.code??0)
   // 받은 날짜 이후에 필기시험이 끝나는 회차만 '남은 회차'로 본다(페이지는 배포할 때 만들어진다).
   const verifiedCode = verifiedPracticalCodes[bundle_id]
   const scheduleUrl = verifiedCode
@@ -116,6 +120,10 @@ export default async function ExamInfoPage({ params }: PageProps) {
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
   const { exam } = cert
+  const mockExam = getMockExam(bundle_id)
+  const writtenQuestions = mockExam && 'questions' in mockExam ? mockExam.questions : exam.question_count
+  const writtenMinutes = mockExam && 'questions' in mockExam ? mockExam.minutes : exam.time_limit_min
+  const showEstimatedWeights = cert.weights_are_question_counts && writtenQuestions === exam.question_count
   const isSocialWorkerExam = bundle_id === 'sahoebogjisa1geup'
   const subjects = cert.subjects.length > 1 ? cert.subjects : ['']
 
@@ -132,14 +140,15 @@ export default async function ExamInfoPage({ params }: PageProps) {
       <CertTabs slug={bundle_id} active="info" />
 
       <h1 className="mb-6 border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 시험 정보</h1>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
         <dl className="grid grid-cols-[8rem_1fr] gap-y-2 border p-5">
           <dt className="text-muted-foreground">문항 수</dt>
-          <dd>{cert.question_count_text || `${exam.question_count}문항 (객관식)`}</dd>
+          <dd>{cert.question_count_text || `${writtenQuestions}문항 (객관식)`}</dd>
           <dt className="text-muted-foreground">시험 시간</dt>
-          <dd>{cert.time_text || `${exam.time_limit_min}분`}</dd>
+          <dd>{cert.time_text || `${writtenMinutes}분`}</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
             {isSocialWorkerExam ? (
@@ -251,7 +260,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                 </tr>
               </thead>
               <tbody>
-                {info.pass_rates.map((row) => (
+                {info.pass_rates.map(raw=>annual?.find(r=>r.year===raw.year)??raw).map((row) => (
                   <tr key={row.year} className="border-b tabular-nums">
                     <td className="px-2 py-2">{row.year}</td>
                     <td className="px-2 py-2 text-right">{row.written?.applicants.toLocaleString() ?? '-'}</td>
@@ -270,8 +279,8 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </table>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            공단이 공개한 회차별 응시자·합격자 수를 연도별로 더한 값입니다. {info.fetched_on} 기준이며, 최근 연도는
-            아직 집계되지 않은 회차가 있을 수 있습니다.
+            공단 공개 자료 기준입니다. 회차별 합산과 연간 검정현황은 집계 범위가 다를 수 있습니다.
+            {(annual || bundle_id === 'miyongsa-ilban') && ' 2026.12.16 정정 · 2021~2025년 수치를 큐넷 연간 검정현황으로 교체했습니다.'}
           </p>
         </section>
       )}
@@ -325,7 +334,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                       ) : (
                         <span>{unit.name}</span>
                       )}
-                      {cert.weights_are_question_counts && unit.weight > 0 && (
+                      {showEstimatedWeights && unit.weight > 0 && (
                         <span className="shrink-0 text-sm text-muted-foreground">약 {unit.weight}문항</span>
                       )}
                     </li>
@@ -335,14 +344,13 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </div>
           )
         })}
-        {cert.weights_are_question_counts && (
+        {showEstimatedWeights && (
           <p className="text-sm text-muted-foreground">
-            단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.
+            {cert.outline_weights_note || '단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.'}
           </p>
         )}
       </section>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

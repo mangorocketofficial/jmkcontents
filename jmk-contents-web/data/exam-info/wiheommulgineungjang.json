@@ -1,0 +1,177 @@
+{
+ "slug": "wiheommulgineungjang",
+ "name": "위험물기능장",
+ "jm_cd": "3360",
+ "fetched_on": "2026-12-14",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 79,
+   "description": "국가기술자격 기능장 (2026년도 제79회)",
+   "written": {
+    "apply_start": "2026-01-18",
+    "apply_end": "2026-01-19",
+    "exam_start": "2026-01-24",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-01",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 79,
+   "description": "국가기술자격 기능장 (2026년도 제79회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-24",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-01",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 80,
+   "description": "국가기술자격 기능장 (2026년도 제80회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-06-27",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 80,
+   "description": "국가기술자격 기능장 (2026년도 제80회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-06-27",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 7152,
+    "passed": 4089,
+    "rate": 57.2,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 7051,
+    "passed": 2696,
+    "rate": 38.2,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 7838,
+    "passed": 4682,
+    "rate": 59.7,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 6938,
+    "passed": 2450,
+    "rate": 35.3,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 7531,
+    "passed": 4516,
+    "rate": 60,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 6725,
+    "passed": 3305,
+    "rate": 49.1,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 5275,
+    "passed": 3244,
+    "rate": 61.5,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 4972,
+    "passed": 1739,
+    "rate": 35,
+    "rounds": 2
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 5799,
+    "passed": 3510,
+    "rate": 60.5,
+    "rounds": 2
+   },
+   "practical": {
+    "applicants": 5161,
+    "passed": 1966,
+    "rate": 38.1,
+    "rounds": 2
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 :화재이론, 위험물의 제조소 등의 위험물안전관리 및 공업경영에 관한 사항",
+  "- 실기 : 위험물취급 실무",
+  "검정방법",
+  "- 필기 : 4지택일형, 객관식 60문항(60분)",
+  "- 실기 : 필답형(2시간, 100점)",
+  "합격기준",
+  "-필기 : 100점을 만점으로 하여 60점 이상",
+  "-실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}
