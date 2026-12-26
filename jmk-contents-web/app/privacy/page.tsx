@@ -117,6 +117,20 @@ export default function PrivacyPage() {
           >
             미용사(메이크업) 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">환경기능사 iOS 앱(App Store ID 6741699724)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/envtech"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            환경기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">식물보호기사·식물보호산업기사 iOS 앱(App Store ID 6742326421)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/plant"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            식물보호기사·식물보호산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
