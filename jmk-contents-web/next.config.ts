@@ -37,11 +37,6 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
-        source: '/apps',
-        destination: '/exams',
-        permanent: true,
-      },
-      {
         source: '/apps/:bundle_id',
         destination: '/exams/:bundle_id',
         permanent: true,

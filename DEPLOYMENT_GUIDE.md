@@ -237,6 +237,10 @@ INSERT INTO lectures (
 
 ## 배포 프로세스
 
+> **2026-12-10부터 실제 사이트는 Cloudflare Pages로 나갑니다.** 빌드 브랜치는 `cloudflare-public-migration`, 빌드 명령은 `npm run build:pages`(`jmk-contents-web/scripts/build-pages.mjs`), 확인은 `node scripts/verify-pages.mjs`입니다.
+> `main`에는 Cloudflare 빌드 스크립트가 없어 main에 push해도 사이트에 반영되지 않고, Vercel 계정은 차단(Account is blocked) 상태입니다. 아래 Vercel 절차는 옛 기록입니다.
+> 종목 추가 예: 커밋 27fa446(이용사) — export 설정, data/exams 카탈로그, store-apps.json의 exam 연결, 모의고사 PDF(`scripts/generate-mock-exams.py --only <slug>`), exam-info.
+
 ### 자동 배포 (권장)
 
 GitHub에 코드를 푸시하면 Vercel이 자동으로 배포합니다:

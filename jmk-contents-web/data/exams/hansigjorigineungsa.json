@@ -10,9 +10,9 @@
   "app": {
     "bundle_id": "hansigjorigineungsa",
     "app_name": "한식조리기능사",
-    "app_name_full": "한식조리기능사 필기",
-    "description": "한식조리기능사 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
-    "description_full": "한식조리기능사 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "app_name_full": "한식조리기능사",
+    "description": "한식조리기능사 필기 문제를 풀고 실기 공개과제 33개를 과제 카드와 암기 훈련, 순서 플래너로 준비할 수 있는 앱입니다. 공부방에서는 필기 예상문제와 해설, 단원별 핵심요약을 볼 수 있습니다.",
+    "description_full": "앱 홈에서 ‘실기 코치’를 열어 보세요. 실기 공개과제 33개의 요구사항과 지급 재료, 위생·안전 퀴즈와 약점 노트는 무료입니다. 23번 무생채는 암기 훈련과 한 과제 실전 연습, 3D 조리까지 무료로 해 볼 수 있습니다.\n\n합격 패스 하나로 필기 광고를 없애고 모든 회차와 약점 분석, 심화 학습을 이용할 수 있습니다. 실기 전 과제의 암기 훈련과 3D 조리, 두 과제 순서 플래너, 주방 타이머를 켜고 하는 두 과제 실전 모의시험과 자가 채점도 포함됩니다. 자가 채점은 연습용이며 실제 시험 점수와 다를 수 있습니다.\n\n이 앱에서 합격 패스나 기존 광고 제거 상품을 구매했다면 추가 결제 없이 이용할 수 있습니다. 기능이 잠겨 있다면 같은 스토어 계정으로 설정에서 ‘구매 복원’을 눌러 주세요.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
     "app_category": "기능사",
     "status": "published",
     "is_featured": false,
@@ -29,7 +29,7 @@
     ],
     "marketing_url": "https://jmkcontents.com/exams/hansigjorigineungsa",
     "created_at": "2026-03-22T09:55:03Z",
-    "updated_at": "2026-11-25T00:00:00.000Z"
+    "updated_at": "2026-12-19T00:00:00.000Z"
   },
   "concepts": [
     {
