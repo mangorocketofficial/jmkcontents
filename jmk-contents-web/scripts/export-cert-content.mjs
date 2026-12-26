@@ -82,6 +82,11 @@ const FIRE_MECH = {
   icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/45/83/6a45835a-5234-5eb6-7a80-ea574d63b616/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg',
 }
 
+const INTERIOR = {
+  cert: 'interior', authority: QNET,
+  icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/54/72/6154729e-0f16-411c-1836-86eef2fda763/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg',
+}
+
 const CIVIL_SERVICE = {
   name: '인사혁신처',
   url: 'https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=4086&mode=view&pageIdx=3',
@@ -245,6 +250,18 @@ const CERTS = [
   { cert: 'survey', slug: 'sahoejosabunseogsa2geup', name: '사회조사분석사 2급', category: '기타전문자격증', authority: QNET, passRule: 'per_subject',
     icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/82/31/9d82311b-a2b6-578e-2d06-5cd32b07be30/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg',
     examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  // 인간공학기사: 구 앱(6742221810)의 9.2.0 업데이트(2026-12-26 제출 준비). 예상문제만 올린다.
+  // 아이콘은 구 앱 것이다. 9.2.0이 출시되면 다시 받는다.
+  { cert: 'ergo', slug: 'ingangonghaggisa', name: '인간공학기사', category: '기사', authority: QNET, passRule: 'per_subject',
+    icon: 'https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/01/e4/8301e4a9-c3c3-4244-10d6-490cd598a460/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg',
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  // 실내건축: 9.2.0에서 실내건축기사 앱(6742404623)에 산업기사를 과정(tracks)으로 합쳤다(2026-12-26).
+  // 과정마다 페이지 하나: 기사 content.db, 산업기사 content_2.db. 예상문제만 올린다.
+  // 아이콘은 구 기사 앱(1.0.0) 것이다. 9.2.0이 출시되면 다시 받는다.
+  { ...INTERIOR, slug: 'silnaegeonchuggisa', name: '실내건축기사', category: '기사', db: 'content.db', passRule: 'per_subject',
+    examRules: { question_count: 80, time_limit_min: 120, pass_count: 48 } },
+  { ...INTERIOR, slug: 'silnaegeonchugsaneobgisa', name: '실내건축산업기사', category: '산업기사', db: 'content_2.db', passRule: 'per_subject',
+    examRules: { question_count: 60, time_limit_min: 90, pass_count: 36 } },
   { cert: 'adsp', slug: 'adsp', name: 'ADsP 데이터분석 준전문가', category: '컴퓨터자격증', passRule: 'per_subject', storePending: true,
     authority: { name: '한국데이터산업진흥원 데이터자격검정', url: 'https://www.dataq.or.kr' } },
   // SQLD: 새 앱이 심사 중(2026-12-08 제출). 출시 뒤 storePending을 지우고 아이콘을 넣어 다시 만든다.

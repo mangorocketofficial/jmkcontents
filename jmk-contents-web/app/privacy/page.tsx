@@ -96,6 +96,20 @@ export default function PrivacyPage() {
           >
             사회조사분석사 2급 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">인간공학기사 iOS 앱(App Store ID 6742221810)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/ergo"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            인간공학기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">실내건축기사·실내건축산업기사 iOS 앱(App Store ID 6742404623)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/interior"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            실내건축기사·실내건축산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
