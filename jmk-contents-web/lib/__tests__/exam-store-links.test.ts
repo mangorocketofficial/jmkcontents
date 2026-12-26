@@ -1,6 +1,12 @@
 import { getExamStoreLinks } from '../exam-store-links'
 
 describe('exam store links', () => {
+  it('uses the explicitly verified App Store link ahead of legacy catalog URLs', () => {
+    const primaryIos = 'https://apps.apple.com/kr/app/id6742642156'
+    const catalog = 'https://apps.apple.com/kr/app/id6742404623'
+    expect(getExamStoreLinks('silnaegeonchugsaneobgisa', { primaryIos, catalog })[0]?.href).toBe(primaryIos)
+  })
+
   it('uses direct links in platform order and never duplicates a store', () => {
     const ios = 'https://apps.apple.com/kr/app/id6657958756'
     const toss = 'https://minion.toss.im/TestShare'

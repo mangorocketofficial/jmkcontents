@@ -8,7 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { extractAppLegalInfo } from '@/lib/utils'
 import { getExamStoreLinks } from '@/lib/exam-store-links'
 import { getMockExam } from '@/lib/mock-exam'
-import { appStoreUrl, googlePlayUrl, storeApps } from '@/lib/store-catalog'
+import { appStoreUrl, googlePlayUrl, iosLabels, primaryIosUrl, storeAppsForExam } from '@/lib/store-catalog'
 import { Apple, Download, Play, Smartphone } from 'lucide-react'
 import Link from 'next/link'
 import { CertTabs } from '@/components/CertTabs'
@@ -99,6 +99,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
 
   const civilExam = app.app_category === '공무원 시험'
   const storeLinks = getExamStoreLinks(bundle_id, {
+    primaryIos: primaryIosUrl(bundle_id),
     catalog: app.app_store_url,
     ios: cert?.ios_url,
     android: app.google_play_url,
@@ -110,7 +111,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
     if (link.platform === 'android') return [url.searchParams.get('id')]
     return []
   }))
-  const relatedStoreApps = storeApps.filter(entry => entry.exam === bundle_id || entry.alsoExams?.includes(bundle_id)).flatMap(entry => {
+  const relatedStoreApps = storeAppsForExam(bundle_id).flatMap(entry => {
     const ios = entry.ios && !featuredStoreIds.has(entry.ios) ? appStoreUrl(entry.ios, entry.iosRegion) : null
     const android = entry.android && !featuredStoreIds.has(entry.android) ? googlePlayUrl(entry.android) : null
     return ios || android ? [{ name: entry.name, ios, android }] : []
@@ -143,6 +144,11 @@ export default async function ExamPage({ params }: ExamPageProps) {
         )}
       </div>
 
+      {hasAppDownloads && (
+        <Button asChild variant="outline" size="sm" className="mb-4">
+          <a href="#app-download"><Download aria-hidden="true" />앱 다운로드</a>
+        </Button>
+      )}
       <GuideLink slug={bundle_id} />
       {bundle_id.startsWith('civil-service-') && <Link href="/insights" className="mb-4 block text-sm font-semibold underline">9급 국가직·지방직 10개년 기출 분석 →</Link>}
       <PastPapers slug={bundle_id} />
@@ -178,16 +184,6 @@ export default async function ExamPage({ params }: ExamPageProps) {
               </tr>
             </thead>
             <tbody>
-              {hasAppDownloads && (
-                <tr className="border-b bg-muted/30">
-                  <td className="px-2 py-2 text-center text-xs font-bold text-emerald-700">공지</td>
-                  <td colSpan={multiSubject ? 3 : 2} className="px-2 py-2">
-                    <a href="#app-download" className="underline-offset-4 hover:underline">
-                      {cert.name} 앱 다운로드{(tossSearchOnly || storeLinks.some((link) => link.platform === 'toss')) && ' 및 토스 이용 안내'}
-                    </a>
-                  </td>
-                </tr>
-              )}
               {cert.units.map((unit, index) => (
                 <tr key={unit.id} className="border-b hover:bg-muted/30">
                   <td className="px-2 py-2 text-center text-xs text-muted-foreground tabular-nums">{index + 1}</td>
@@ -268,7 +264,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
                   <Button key={platform} asChild variant="outline" className="min-h-11">
                     <a href={href} target="_blank" rel="noopener noreferrer" data-store={platform}>
                       <Icon aria-hidden="true" />
-                      {platform === 'ios' && new URL(href).pathname.startsWith('/us/') ? '미국 App Store에서 보기' : label}
+                      {platform === 'ios' ? iosLabels[new URL(href).pathname.split('/')[1] as keyof typeof iosLabels] || label : label}
                     </a>
                   </Button>
                 )

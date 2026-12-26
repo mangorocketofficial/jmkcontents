@@ -75,6 +75,8 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
         </p>
       </div>
 
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
+
       <ol className="text-[15px] leading-relaxed">
         {unit.questions.map((question, questionIndex) => (
           <li key={question.id} id={question.id} className="border-b py-5">
@@ -118,7 +120,6 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
         ))}
       </ol>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
 
       <table className="w-full border-t border-foreground text-sm">
         <tbody>
