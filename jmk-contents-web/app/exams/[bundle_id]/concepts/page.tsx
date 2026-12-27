@@ -15,7 +15,7 @@ interface ConceptsPageProps {
 
 export async function generateStaticParams() {
   return (await getAppsWithConceptCounts())
-    .filter(row => row.app_category !== '공무원 시험' || row.conceptCount > 0)
+    .filter(row => row.conceptCount > 0)
     .map(row => ({ bundle_id: row.bundle_id }))
 }
 

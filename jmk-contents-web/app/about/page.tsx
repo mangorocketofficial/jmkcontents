@@ -1,3 +1,4 @@
+import storeApps from '@/data/store-apps.json'
 import Link from '@/components/SiteLink'
 export const metadata = { title: 'JMK Contents 소개 | 시험 학습센터', alternates: { canonical: '/about' } }
 
@@ -15,11 +16,11 @@ export default function AboutPage() {
 
       <div className="space-y-8">
         <section>
-          <h2 className="text-base font-bold mb-4">우리의 미션</h2>
+          <h2 className="text-base font-bold mb-4">공부방을 운영하는 이유</h2>
           <p className="text-lg text-muted-foreground">
-            JMK Contents는 자격증 시험을 준비하는 모든 분들이 언제 어디서나
-            효과적으로 학습할 수 있도록 돕는 것을 목표로 합니다.
-            모바일 앱과 웹 공부방을 운영하며 시험 자료를 정리합니다. 공공기관과 별도로 운영하며, 자체 예상문제와 시행처가 공개한 시험지를 구분해 제공합니다.
+            JMK Contents는 자격증 학습 앱에서 수험생이 자주 고른 오답을 살펴보고, 헷갈리는 개념을 문제와 해설로 풀어냅니다.
+            웹에서 문제를 풀고 정답과 해설을 확인하는 데 앱 설치나 회원가입은 필요하지 않습니다.
+            공공기관과 별도로 운영하며, 자체 예상문제와 시행처가 공개한 시험지를 구분해 제공합니다.
             <Link href="/editorial" className="block mt-3 text-emerald-700 underline">제작 방법·AI 활용·통계 출처와 오류 정정 절차</Link>
           </p>
         </section>
@@ -31,7 +32,7 @@ export default function AboutPage() {
               <CardHeader>
                 <CardTitle>📱 모바일 앱</CardTitle>
                 <CardDescription>
-                  30개 이상의 iOS 자격증 시험 준비 앱
+                  전체 앱 목록 {storeApps.length}개 · 학습, 게임 및 기타 분야 포함
                 </CardDescription>
               </CardHeader>
               <CardContent>

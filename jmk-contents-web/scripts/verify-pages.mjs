@@ -18,7 +18,7 @@ const conceptIds = new Set(publicConcepts.map(c => c.app_id + ':' + c.id))
 const appsWithConcepts = new Set(publicConcepts.map(row => row.app_id))
 for (const [slug, app] of published) {
   expected.add('/exams/' + slug)
-  if (app.app_category !== '공무원 시험' || appsWithConcepts.has(slug)) expected.add('/exams/' + slug + '/concepts')
+  if (appsWithConcepts.has(slug)) expected.add('/exams/' + slug + '/concepts')
 }
 assert(html('/exams').includes('공무원 시험'))
 for (const slug of ['sobanggongmuwon', 'civil-service-english', 'civil-service-grade-9']) {
@@ -68,7 +68,7 @@ for (const [slug, text] of [['jigechaunjeongineungsa', '드럼통 위 화물 싣
 const publishedStats = JSON.parse(read('.pages-build/data/study-stats.json'))
 for(const [slug,report] of Object.entries(publishedStats)){
  const rendered=html('/guides/'+slug)
- assert(rendered.includes('id="study-stats"'))
+ assert.equal(rendered.includes('id="study-stats"'), report.rows.length > 0, slug)
  for(const row of report.rows){
   assert(row.questions>=5 && row.attempts>=30*row.questions && row.miss>=0 && row.miss<=100)
   assert(rendered.includes('/exams/'+slug+'/questions/'+row.id))
@@ -85,6 +85,21 @@ for (const route of expected) {
   assert(!/<meta[^>]+content="[^"]*noindex/.test(page), 'Unexpected noindex ' + route)
 }
 assert.equal(urls.size, expected.size)
+const redirects = new Set(read(path.join(out,'_redirects')).split(/\r?\n/))
+for (const route of expected) {
+  if (!/^\/exams\/[^/]+$/.test(route)) continue
+  if (!expected.has(route + '/concepts')) {
+    assert(!existsSync(path.join(out, route + '/concepts.html')), route)
+    assert(redirects.has(route + '/concepts ' + route + ' 308'), route)
+  }
+  assert(!html(route).includes('필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.'), route)
+}
+for (const slug of ['miyongsa', 'jigechaunjeongineungsa']) {
+  assert(html('/').includes('href="/exams/' + slug + '#lesson"'))
+  assert(html('/exams/' + slug).includes('id="lesson"'))
+}
+assert(html('/').includes('google-adsense-account'))
+
 const appDirectory = html('/apps')
 const storeApps = JSON.parse(read('data/store-apps.json'))
 for (const platform of ['ios', 'android']) {
@@ -163,6 +178,11 @@ for (const name of ['admin', 'api', '_worker.js', 'published.json', '.env', 'fun
 const files = readdirSync(out, { recursive: true }).map(name => path.join(out, name)).filter(name => statSync(name).isFile())
 let largest = 0
 for (const file of files) {
+  if (file.endsWith('.html')) {
+    const page = read(file)
+    assert(!page.includes('adsbygoogle.js'), file)
+    assert(!page.includes('등록된 핵심개념이 아직 없습니다'), file)
+  }
   largest = Math.max(largest, statSync(file).size)
   if (/\.(html|js|txt|json)$/.test(file)) assert(!/-----BEGIN (?:RSA |EC )?PRIVATE KEY-----|FIREBASE_SERVICE_ACCOUNT_KEY|firebase-adminsdk-[^@ ]+@/.test(read(file)), 'Private material: ' + file)
 }

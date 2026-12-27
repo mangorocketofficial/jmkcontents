@@ -1,3 +1,5 @@
+import { QuestionText } from '@/components/QuestionText'
+import { Lesson } from '@/components/Lesson'
 import { GuideLink } from '@/components/Guides'
 import { PastPapers } from '@/components/PastPapers'
 import { getSiteExams } from '@/lib/site-menu'
@@ -122,6 +124,11 @@ export default async function ExamPage({ params }: ExamPageProps) {
   const isWrittenPractical = writtenPracticalSlugs.has(bundle_id)
     && !storeLinks.some((link) => link.platform === 'toss')
   const descriptionInfo = extractAppLegalInfo(app.description)
+  const featured = bundle_id === 'miyongsa' || bundle_id === forkliftSlug
+  const showPractice = cert && !featured && (!descriptionInfo.cleanedText ||
+    descriptionInfo.cleanedText.includes('필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.'))
+  const sampleUnit = showPractice ? cert.units.find(unit => unit.questions.length > 0) : null
+  const sample = sampleUnit?.questions[0]
   const fullDescriptionInfo = extractAppLegalInfo(app.description_full)
   const termsOfUseUrl = descriptionInfo.termsOfUseUrl || fullDescriptionInfo.termsOfUseUrl
   const privacyPolicyUrl = descriptionInfo.privacyPolicyUrl || fullDescriptionInfo.privacyPolicyUrl
@@ -139,12 +146,31 @@ export default async function ExamPage({ params }: ExamPageProps) {
 
       <div className="mb-4">
         <h1 className="text-xl font-bold">{cert ? certTitle(cert) : `${app.app_name} 필기`} 공부방</h1>
-        {descriptionInfo.cleanedText && (
+        {!featured && !showPractice && descriptionInfo.cleanedText && (
           <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{descriptionInfo.cleanedText}</p>
         )}
       </div>
 
-      {hasAppDownloads && (
+      {cert && featured && (
+        <p className="mb-4 text-sm leading-6">
+          필기 {cert.exam.question_count}문항 · {cert.exam.time_limit_min}분 · {cert.exam.pass_count}문항 이상 정답
+          {' · '}<Link className="underline" href={'/exams/'+bundle_id+'/info'}>일정과 합격률 확인</Link>
+        </p>
+      )}
+      {cert && featured && <Lesson cert={cert} />}
+      {sample && sampleUnit && (
+        <section className="mb-5 rounded-xl border p-4 text-sm leading-6">
+          <h2 className="font-bold">{sampleUnit.name} · 첫 문제</h2>
+          <div className="my-2 whitespace-pre-wrap"><QuestionText text={sample.stem} /></div>
+          <ol className="list-decimal space-y-1 pl-6">{sample.choices.map((choice,i) => <li className="whitespace-pre-wrap" key={i}><QuestionText text={choice} /></li>)}</ol>
+          <details className="mt-3">
+            <summary className="cursor-pointer font-semibold">정답과 해설 확인</summary>
+            <div className="mt-2 whitespace-pre-wrap">{sample.answer}번 · <QuestionText text={sample.basis} /></div>
+            <Link className="underline" href={'/exams/'+bundle_id+'/questions/'+sampleUnit.id}>단원에서 이어 풀기 →</Link>
+          </details>
+        </section>
+      )}
+      {!featured && hasAppDownloads && (
         <Button asChild variant="outline" size="sm" className="mb-4">
           <a href="#app-download"><Download aria-hidden="true" />앱 다운로드</a>
         </Button>
@@ -194,6 +220,13 @@ export default async function ExamPage({ params }: ExamPageProps) {
                     <Link href={`/exams/${bundle_id}/questions/${unit.id}`} className="hover:underline">
                       {unit.name} 예상문제
                     </Link>
+                    {featured && unit.questions[0]?.point && (
+                      <details className="mt-1 text-xs leading-5 text-muted-foreground">
+                        <summary className="cursor-pointer">핵심 개념 미리 보기</summary>
+                        <QuestionText text={unit.questions[0].point} />
+                        <Link className="block underline" href={'/exams/'+bundle_id+'/summary#'+unit.id}>이 단원 전체 요약</Link>
+                      </details>
+                    )}
                   </td>
                   <td className="px-2 py-2 text-right tabular-nums">{unit.questions.length}</td>
                 </tr>
