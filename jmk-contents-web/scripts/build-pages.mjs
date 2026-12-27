@@ -14,7 +14,7 @@ const excluded = new Set(['app/admin', 'app/api', 'app/actions', 'app/contact', 
 for (const name of ['app', 'components', 'lib', 'data', 'public', 'postcss.config.mjs', 'package.json']) {
   await cp(name, path.join(stage, name), {
     recursive: true,
-    filter: file => !excluded.has(file) && !file.split(path.sep).includes('__tests__'),
+    filter: file => !excluded.has(file.split(path.sep).join('/')) && !file.split(path.sep).includes('__tests__'),
   })
 }
 const {collect} = await import('./study-stats.mjs')
@@ -40,6 +40,21 @@ execFileSync(process.execPath, [path.resolve('node_modules/next/dist/bin/next'),
 // Next는 페이지마다 링크 미리 불러오기용 조각(__next.*.txt)을 7~9개 만든다. Cloudflare Pages 파일 한도(20,000개)를
 // 아끼려고 지운다. 페이지 이동은 <경로>.txt를 쓰므로 그대로 된다. 링크는 components/SiteLink로 prefetch를 끈다.
 const out = path.join(stage, 'out')
+// Route old bookmarks using the actual export, including Firebase snapshots.
+const redirects = []
+for (const entry of await readdir(path.join(out, 'exams'), { withFileTypes: true })) {
+  if (!entry.isFile() || !entry.name.endsWith('.html')) continue
+  const slug = entry.name.slice(0, -5)
+  const children = await readdir(path.join(out, 'exams', slug)).catch(error => {
+    if (error.code === 'ENOENT') return []
+    throw error
+  })
+  if (!children.includes('concepts.html')) {
+    redirects.push('/exams/' + slug + '/concepts /exams/' + slug + ' 308')
+  }
+}
+const rules = path.join(out, '_redirects')
+await writeFile(rules, [...redirects, await readFile(rules, 'utf8')].join('\n'))
 const fragments = (await readdir(out, { recursive: true })).filter(name => /^__next\..*\.txt$/.test(path.basename(name)))
 for (const name of fragments) await rm(path.join(out, name))
 console.log('Removed prefetch fragments: ' + fragments.length)

@@ -92,7 +92,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'weekly' as const,
           priority: 0.8,
         },
-        ...(app.app_category !== '공무원 시험' || app.conceptCount > 0 ? [{
+        ...(app.conceptCount > 0 ? [{
           url: `${SITE_URL}/exams/${app.bundle_id}/concepts`,
           changeFrequency: 'weekly' as const,
           priority: 0.7,

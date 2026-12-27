@@ -41,7 +41,7 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
       <nav className="border">
         <ul className="border-b py-2">
           <li>
-            <Link href="/" className={linkClass(pathname === '/')}>전체 자료 보기</Link>
+            <Link href="/" className={linkClass(pathname === '/')}>추천 학습과 오답 분석</Link>
           </li>
           <li>
             <Link href="/exams" className={linkClass(pathname === '/exams')}>종목 목록</Link>

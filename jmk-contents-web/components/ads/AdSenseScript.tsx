@@ -1,21 +1,6 @@
-import { ADSENSE_CLIENT, ADSENSE_SCRIPT_SRC } from '@/lib/adsense'
+import { ADSENSE_CLIENT } from '@/lib/adsense'
 
+// Keep ownership verification independent of ad serving during editorial review.
 export function AdSenseHead() {
-  if (!ADSENSE_CLIENT) {
-    return null
-  }
-
-  return (
-    <>
-      <meta
-        name="google-adsense-account"
-        content={ADSENSE_CLIENT}
-      />
-      <script
-        async
-        src={ADSENSE_SCRIPT_SRC}
-        crossOrigin="anonymous"
-      />
-    </>
-  )
+  return ADSENSE_CLIENT ? <meta name="google-adsense-account" content={ADSENSE_CLIENT} /> : null
 }

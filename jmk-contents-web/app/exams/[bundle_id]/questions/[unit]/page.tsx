@@ -75,6 +75,15 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
         </p>
       </div>
 
+      {bundle_id === 'comactiv1' && unit.id === 'u5' && (
+        <section className="my-5 rounded-xl border p-4 text-sm leading-6">
+          <h2 className="font-bold">인공지능 기초 · 세 개의 원으로 구분하기</h2>
+          <p className="mt-2">큰 원에 인공지능, 그 안에 머신 러닝, 가장 작은 원에 딥 러닝을 적어 보세요. 조건을 사람이 미리 정해 둔 규칙 기반 시스템도 인공지능에 속할 수 있습니다. 그 시스템이 예시를 보고 규칙을 학습했다고 단정할 수 있을까요?</p>
+          <details className="mt-2"><summary className="cursor-pointer font-bold">판단 기준 확인</summary>
+            <p>미리 정한 규칙을 따르는 것만으로는 데이터에서 학습한 근거가 없습니다. 예를 들어 ‘무료’라는 단어가 있으면 메일을 차단하는 방식과, 분류된 메일 수천 건을 학습해 스팸을 예측하는 방식을 비교하세요. 두 번째 사례도 신경망 구조를 모르면 딥 러닝이라고 단정할 수 없습니다.</p>
+          </details>
+        </section>
+      )}
       <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
       <ol className="text-[15px] leading-relaxed">

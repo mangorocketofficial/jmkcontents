@@ -2,99 +2,37 @@ import { GuideShelf } from '@/components/Guides'
 export const metadata = { alternates: { canonical: '/' } }
 
 import Link from '@/components/SiteLink'
-import { getCertContent } from '@/lib/cert-content'
-import { getSiteExams } from '@/lib/site-menu'
-
-export const revalidate = 3600
-
-const PREVIEW_ROWS = 6
-
-export default async function Home() {
-  const exams = await getSiteExams()
-  const questionExams = exams.filter((exam) => exam.questionCount > 0)
-  const conceptExams = exams.filter((exam) => exam.conceptCount > 0)
-  const boards = await Promise.all(
-    questionExams.map(async (exam) => ({ exam, cert: await getCertContent(exam.slug) }))
-  )
-  const totalQuestions = questionExams.reduce((sum, exam) => sum + exam.questionCount, 0)
-
+export default function Home() {
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'Organization',name:'JMK Contents',url:'https://www.jmkcontents.com'})}}/>
       <section className="rounded-2xl bg-emerald-950 p-5 text-white sm:p-8">
-        <p className="text-xs font-semibold tracking-widest text-emerald-200">JMK CONTENTS　/　시험 학습센터</p>
-        <h1 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">자격증·공무원 시험 공부방</h1>
-        <p className="mt-3 max-w-xl break-keep text-sm leading-6 text-emerald-50">처음이라면 시험 방식과 준비 순서를 확인하세요. 시험을 앞두고 있다면 시간을 재고 한 회를 푼 뒤, 틀린 단원으로 돌아가 보세요.</p>
-        <div className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
-          <Link className="rounded-lg bg-white px-4 py-3 text-emerald-950" href="/guides">시험별 가이드</Link>
-          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="/exams/civil-service-grade-9#past-papers">9급 기출·최종정답</Link>
-          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="#practice">단원별 문제</Link>
+        <p className="text-xs font-semibold tracking-widest text-emerald-200">JMK CONTENTS　/　자격증 학습센터</p>
+        <h1 className="mt-3 break-keep text-2xl font-bold tracking-tight sm:text-3xl">많이 틀린 문제로 시작하는 자격증 공부</h1>
+        <p className="mt-3 max-w-xl break-keep text-sm leading-6 text-emerald-50">JMK 앱에서 수험생이 자주 고른 오답을 살펴봤습니다. 먼저 한 문제를 풀고, 내 답과 다른 수험생의 선택을 비교해 보세요.</p>
+        <div className="mt-5 flex flex-wrap gap-3 text-sm">
+          <Link className="rounded-lg bg-white px-4 py-3 font-bold text-emerald-950" href="/exams">전체 종목 찾기</Link>
+          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="/guides">시험별 가이드</Link>
+          <Link className="self-center underline underline-offset-4" href="/exams/civil-service-grade-9#past-papers">9급 기출·최종정답</Link>
         </div>
       </section>
+      <section id="practice" className="mt-7 grid gap-4 sm:grid-cols-2">
+        {[
+          ['miyongsa','미용사(네일)','광물성 오일을 고를 수 있나요?', '177회 중 147회가 같은 오답에 몰렸습니다.'],
+          ['jigechaunjeongineungsa','지게차운전기능사','마스트의 어느 쪽이 움직일까요?', '266회 중 52회만 정답을 골랐습니다.'],
+        ].map(([slug,name,title,caption]) => (
+          <Link key={slug} href={'/exams/'+slug+'#lesson'} className="rounded-xl border p-5 hover:border-emerald-600">
+            <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">{name}</span>
+            <h2 className="my-2 break-keep text-lg font-bold">{title}</h2>
+            <p className="text-sm text-muted-foreground">{caption}</p>
+            <span className="mt-5 block text-sm font-bold">한 문제 풀기 →</span>
+          </Link>
+        ))}
+      </section>
+      <p className="mt-3 text-xs leading-5 text-muted-foreground">앱 응답 횟수에는 반복 풀이가 포함될 수 있습니다. <Link className="underline" href="/editorial">집계 방법과 편집 기준</Link></p>
+      <h2 id="analysis" className="mt-9 border-b pb-3 text-xl font-bold">오답과 기출 분석</h2>
       <GuideShelf />
-      <h2 id="practice" className="mt-9 border-b border-foreground pb-2 text-lg font-bold">전체 자료</h2>
-      <p className="mt-2 text-sm leading-6 text-muted-foreground">예상문제 {questionExams.length}개 종목 · 공통과목 포함 {totalQuestions.toLocaleString()}문항. 단원에서 정답과 해설을 펼칠 수 있습니다. <Link href="/editorial" className="underline">자료 출처와 편집 기준</Link></p>
-
-      <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-8 lg:grid-cols-2">
-        {boards.map(({ exam, cert }) =>
-          cert ? (
-            <section key={exam.slug}>
-              <div className="flex items-baseline justify-between border-b border-foreground pb-1.5">
-                <h2 className="text-sm font-bold">
-                  <Link href={`/exams/${exam.slug}`} className="hover:underline">
-                    {exam.name} 예상문제
-                  </Link>
-                </h2>
-                <Link href={`/exams/${exam.slug}`} className="text-xs text-muted-foreground hover:underline">
-                  더보기 ›
-                </Link>
-              </div>
-              <ul className="text-sm">
-                {cert.units.slice(0, PREVIEW_ROWS).map((unit) => (
-                  <li key={unit.id} className="flex items-baseline gap-2 border-b px-1 py-1.5">
-                    <Link
-                      href={`/exams/${exam.slug}/questions/${unit.id}`}
-                      className="min-w-0 truncate hover:underline"
-                    >
-                      {unit.name}
-                    </Link>
-                    <span className="shrink-0 text-xs font-bold text-emerald-700">
-                      [{unit.questions.length}]
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-1.5 px-1 text-xs text-muted-foreground">
-                <Link href={`/exams/${exam.slug}/summary`} className="hover:underline">핵심요약</Link>
-                {' · '}
-                <Link href={`/exams/${exam.slug}/info`} className="hover:underline">시험 정보</Link>
-                {' · '}단원 {exam.unitCount}개, {exam.questionCount.toLocaleString()}문항
-              </p>
-            </section>
-          ) : null
-        )}
-      </div>
-
-      {conceptExams.length > 0 && (
-        <section className="mt-10">
-          <div className="flex items-baseline justify-between border-b border-foreground pb-1.5">
-            <h2 className="text-sm font-bold">핵심개념 자료</h2>
-            <Link href="/concepts" className="text-xs text-muted-foreground hover:underline">
-              더보기 ›
-            </Link>
-          </div>
-          <ul className="grid grid-cols-1 text-sm sm:grid-cols-2">
-            {conceptExams.map((exam) => (
-              <li key={exam.slug} className="flex items-baseline gap-2 border-b px-1 py-1.5">
-                <Link href={`/exams/${exam.slug}/concepts`} className="min-w-0 truncate hover:underline">
-                  {exam.name} 핵심개념
-                </Link>
-                <span className="shrink-0 text-xs font-bold text-emerald-700">[{exam.conceptCount}]</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <Link href="/exams" className="my-6 block rounded-lg bg-muted p-4 text-center font-bold">종목별 문제와 핵심요약 찾기 →</Link>
     </div>
   )
 }

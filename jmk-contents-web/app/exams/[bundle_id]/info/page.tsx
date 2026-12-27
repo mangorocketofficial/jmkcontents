@@ -110,13 +110,13 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
   const info = await getExamInfo(bundle_id)
   const annual = annualFor(workshops.find(c=>c.slug===bundle_id)?.code??0)
-  // 받은 날짜 이후에 필기시험이 끝나는 회차만 '남은 회차'로 본다(페이지는 배포할 때 만들어진다).
+  // 정적 페이지의 기준일은 배포 빌드 시점의 한국 날짜다.
   const verifiedCode = verifiedPracticalCodes[bundle_id]
   const scheduleUrl = verifiedCode
     ? `https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=${verifiedCode}`
     : cert.authority.url
   const rounds = info ? groupRounds(info.schedules).map((round) => applyVerifiedPractical(round, verifiedCode)) : []
-  const cutoff = info?.fetched_on || ''
+  const cutoff = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' }).format(new Date())
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
   const { exam } = cert
@@ -197,11 +197,11 @@ export default async function ExamInfoPage({ params }: PageProps) {
         ) : rounds.length > 0 ? (
           <>
             {upcoming.length > 0 ? (
-              <ScheduleTable rounds={upcoming} />
+              <><p className="mb-2 text-xs text-muted-foreground">{cutoff} 기준 필기 종료일이 지나지 않은 회차입니다. 접수가 마감된 회차도 포함합니다.</p><ScheduleTable rounds={upcoming} /></>
             ) : (
               <p className="border p-4 text-sm text-muted-foreground">
-                {info?.fetched_on} 기준으로 공단에 등록된 일정 중 남은 필기 회차가 없습니다. 다음 해 일정은 공단이
-                공고하면 반영합니다.
+                이 페이지에 수록된 필기 일정은 {cutoff} 기준으로 모두 지났습니다. 다음 접수일은{' '}
+                <a className="underline" href={scheduleUrl}>{cert.authority.name} 공고</a>에서 확인하세요.
               </p>
             )}
             {past.length > 0 && (
