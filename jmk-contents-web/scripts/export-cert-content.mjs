@@ -46,6 +46,16 @@ const SONPO = { ...JP_NEW, cert: 'sonpo', passRule: 'total', authority: { name: 
 const DRONE = { ...JP_NEW, cert: 'drone', passRule: 'total', authority: { name: '国土交通省 無人航空機操縦者技能証明', url: 'https://www.mlit.go.jp/koku/license.html' } }
 const SHOUBOU4 = { ...JP_NEW, cert: 'shoubou4', passRule: 'per_subject', authority: { name: '一般財団法人 消防試験研究センター', url: 'https://www.shoubo-shiken.or.jp/' } }
 const JP_WEIGHTS_NOTE = '단원별 문항 수는 앱 모의고사의 배분이며 시험의 공식 출제 비율이 아닙니다.'
+// 일본 새 앱 2개(2026-12-27 심사 제출, 9.2.0). 위 JP_NEW와 같은 예외. 둘 다 주최자와 관계없는 비공식 앱이다.
+const SEKAISAN = { ...JP_NEW, cert: 'sekaisan', passRule: 'total', authority: { name: 'NPO法人 世界遺産アカデミー 世界遺産検定事務局', url: 'https://www.sekaken.jp/' } }
+const NIKKEI = { ...JP_NEW, cert: 'nikkeitest', passRule: 'total', authority: { name: '日本経済新聞社 日経TEST', url: 'https://nikkeitest.nikkei.com/' } }
+const sekaisanInfo = (count, minutes, score) => ({
+  exam_label: '',
+  question_count_text: `${count}문항, 4지선다형입니다. 공식 요강과 대조하기 전의 값이므로 접수 전에 주최 단체의 안내를 확인하세요. 문제와 해설은 일본어입니다. 주최 단체와 관계없는 비공식 공부방입니다.`,
+  time_text: `${minutes}분 (공식 요강과 대조 전)`,
+  pass_text: `앱 모의고사는 100점 만점에 ${score}점 이상을 합격선으로 잡습니다. 공개된 2차 자료를 바탕으로 한 값이라 실제 기준은 주최 단체의 안내를 확인하세요.`,
+  outline_weights_note: JP_WEIGHTS_NOTE,
+})
 
 const HAZMAT = {
   cert: 'hazmat', authority: QNET,
@@ -535,6 +545,27 @@ const CERTS = [
       question_count_text: '필기 3과목 30문항, 4지선다형입니다. 法令 10, 基礎知識 5, 構造・機能・整備 15문항입니다. 문제와 해설은 일본어입니다.',
       time_text: '앱 모의고사 75분. 실제 시험 시간(1시간 45분)은 실기를 합친 시간이고 필기만의 시간은 공표되지 않습니다.',
       pass_text: '필기는 과목마다 40% 이상, 전체 60% 이상이 기준입니다. 최종 합격에는 실기 60% 이상도 필요합니다. 이 공부방은 필기만 다룹니다.',
+      outline_weights_note: JP_WEIGHTS_NOTE,
+    },
+  },
+  // 세계유산검정(급수마다 한 쪽)과 日経TEST. 위 SEKAISAN·NIKKEI 주석 참고.
+  { ...SEKAISAN, slug: 'sekai-isan-kentei-4kyu', name: '世界遺産検定 4級', db: 'content_4.db',
+    examRules: { question_count: 50, time_limit_min: 50, pass_count: 30 }, info: sekaisanInfo(50, 50, 60) },
+  { ...SEKAISAN, slug: 'sekai-isan-kentei-3kyu', name: '世界遺産検定 3級', db: 'content_3.db',
+    examRules: { question_count: 60, time_limit_min: 50, pass_count: 36 }, info: sekaisanInfo(60, 50, 60) },
+  { ...SEKAISAN, slug: 'sekai-isan-kentei-2kyu', name: '世界遺産検定 2級', db: 'content.db',
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 }, info: sekaisanInfo(60, 60, 60) },
+  { ...SEKAISAN, slug: 'sekai-isan-kentei-jun1kyu', name: '世界遺産検定 準1級', db: 'content_j1.db',
+    examRules: { question_count: 60, time_limit_min: 60, pass_count: 36 }, info: sekaisanInfo(60, 60, 60) },
+  { ...SEKAISAN, slug: 'sekai-isan-kentei-1kyu', name: '世界遺産検定 1級', db: 'content_1.db',
+    examRules: { question_count: 90, time_limit_min: 90, pass_count: 63 }, info: sekaisanInfo(90, 90, 70) },
+  { ...NIKKEI, slug: 'nikkei-test', name: '日経TEST', db: 'content.db',
+    examRules: { question_count: 100, time_limit_min: 80, pass_count: 0 },
+    info: {
+      exam_label: '',
+      question_count_text: '100문항, 4지선다형입니다. 장르별 문항 수는 공표되지 않아 앱이 정했습니다. 문제와 해설은 일본어입니다. 일본경제신문사와 관계없는 비공식 공부방입니다.',
+      time_text: '80분',
+      pass_text: '합격·불합격이 없는 시험입니다. 문항반응이론으로 계산한 점수로 결과를 알려 주며, 정답률과 실제 점수는 다릅니다.',
       outline_weights_note: JP_WEIGHTS_NOTE,
     },
   },
