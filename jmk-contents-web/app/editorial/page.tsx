@@ -1,5 +1,7 @@
 import Link from '@/components/SiteLink'
-export const metadata = { title: '자료 출처와 편집·정정 정책 | JMK Contents', alternates: {canonical:'/editorial'} }
+export const metadata = {
+  description: '자격증 학습 자료의 출처와 작성 기준, 오답 통계 해석 시 주의점과 오류 정정 절차를 안내합니다.',
+  title: '자료 출처와 편집·정정 정책 | JMK Contents', alternates: {canonical:'/editorial'} }
 export default function Editorial() {
  return <article className="mx-auto max-w-2xl space-y-5 leading-7 break-keep">
   <p className="text-sm text-emerald-700">운영·편집 JMK Contents · 2026년 12월 28일</p>

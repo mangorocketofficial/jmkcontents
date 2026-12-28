@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import {ScheduleLink} from '@/components/ScheduleLink'
 import { QuestionText } from '@/components/QuestionText'
 import { Lesson } from '@/components/Lesson'
@@ -68,7 +69,9 @@ export async function generateMetadata({ params }: ExamPageProps) {
 
   const civilExam = app.app_category === '공무원 시험'
   const generalRoom = civilExam || Boolean(app.official_exam_guide)
-  const integratedDescription = writtenPracticalSlugs.has(bundle_id) ? app.description : undefined
+  const integratedDescription = bundle_id === 'ilsigjorigineungsa'
+    ? '일식조리기능사 필기 대비 재료관리 연습 문제입니다. 생선 손질 전후의 무게로 수율과 1인분 원가를 계산합니다.'
+    : writtenPracticalSlugs.has(bundle_id) ? app.description : undefined
   return {
     title: cert
       ? `${certTitle(cert)} 예상문제·핵심요약·시험 정보 - JMK Contents`
@@ -128,7 +131,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
   const featured = bundle_id === 'miyongsa' || bundle_id === forkliftSlug
   const showPractice = cert && !featured && (!descriptionInfo.cleanedText ||
     descriptionInfo.cleanedText.includes('필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.'))
-  const sampleUnit = showPractice ? cert.units.find(unit => unit.questions.length > 0) : null
+  const sampleUnit = cert && !featured ? cert.units.find(unit => unit.questions.length > 0) : null
   const sample = sampleUnit?.questions[0]
   const fullDescriptionInfo = extractAppLegalInfo(app.description_full)
   const termsOfUseUrl = descriptionInfo.termsOfUseUrl || fullDescriptionInfo.termsOfUseUrl
@@ -147,7 +150,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
 
       <div className="mb-4">
         <h1 className="text-xl font-bold">{cert ? certTitle(cert) : `${app.app_name} 필기`} 공부방</h1>
-        {!featured && !showPractice && descriptionInfo.cleanedText && (
+        {bundle_id !== 'ilsigjorigineungsa' && !featured && !showPractice && descriptionInfo.cleanedText && (
           <p className="mt-1 text-sm text-muted-foreground line-clamp-2">{descriptionInfo.cleanedText}</p>
         )}
       </div>
@@ -171,10 +174,27 @@ export default async function ExamPage({ params }: ExamPageProps) {
           </details>
         </section>
       )}
-      {!featured && hasAppDownloads && (
-        <Button asChild variant="outline" size="sm" className="mb-4">
-          <a href="#app-download"><Download aria-hidden="true" />앱 다운로드</a>
-        </Button>
+      {bundle_id === 'ilsigjorigineungsa' && (
+        <section className="mb-5 space-y-4 rounded-xl border p-4 text-sm leading-6">
+          <h2 className="text-base font-bold">재료관리 연습 · 생선 한 마리로 몇 인분을 만들까?</h2>
+          <p>구이용 생선 한 마리를 18,000원에 샀습니다. 구입할 때 무게는 1.2kg이고 머리, 뼈 등을 제거하니 900g이 남았습니다. 한 접시에 손질한 살 150g을 사용합니다. 양념비와 가열 중 무게 변화는 제외합니다.</p>
+          <p>수율은 구입한 무게 중 실제 사용할 수 있는 부분의 비율입니다. 수율과 한 접시의 생선 원가를 차례로 구해 보세요.</p>
+          <ol className="list-decimal space-y-1 pl-6">
+            <li>75% · 2,250원</li>
+            <li>75% · 3,000원</li>
+            <li>25% · 3,000원</li>
+          </ol>
+          <details>
+            <summary className="cursor-pointer font-semibold">정답과 계산 과정</summary>
+            <p className="mt-2">정답은 2번입니다. 1.2kg을 1,200g으로 바꾸면 수율은 900 ÷ 1,200 × 100 = 75%입니다. 손질한 살로 900 ÷ 150 = 6접시를 만들 수 있으므로 한 접시는 18,000 ÷ 6 = 3,000원입니다.</p>
+            <p className="mt-2">1번은 버린 부분까지 8접시에 나눠 담을 수 있다고 계산한 값입니다. 3번의 25%는 제거한 300g의 비율인 폐기율입니다.</p>
+          </details>
+          <details>
+            <summary className="cursor-pointer font-semibold">응용 · 같은 수율로 10접시를 만들려면 몇 kg을 살까?</summary>
+            <p className="mt-2">필요한 살은 150g × 10 = 1,500g입니다. 손질 전 무게를 구할 때는 수율로 나누므로 1,500 ÷ 0.75 = 2,000g, 즉 2kg입니다. 2kg에 75%를 곱하면 필요한 살 1.5kg이 되는지 검산해 보세요.</p>
+          </details>
+          <p className="text-xs text-muted-foreground">JMK Contents 자체 연습 문제입니다. 수율과 가격은 계산을 위한 가정입니다.</p>
+        </section>
       )}
       <ScheduleLink slug={bundle_id} />
       <GuideLink slug={bundle_id} />
@@ -269,7 +289,9 @@ export default async function ExamPage({ params }: ExamPageProps) {
         <section className="mt-8">
           <h2 className="border-b pb-1.5 text-sm font-bold">시험 소개</h2>
           <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-muted-foreground">
-            {fullDescriptionInfo.cleanedText}
+            {bundle_id === 'ilsigjorigineungsa'
+              ? '일식 재료관리, 음식조리 및 위생관리 영역을 객관식 60문항으로 평가합니다. 시험 시간은 60분입니다.'
+              : fullDescriptionInfo.cleanedText}
           </p>
           {app.official_exam_guide && (
             <a href={app.official_exam_guide.url} className="mt-2 inline-block text-sm underline underline-offset-4">
@@ -291,7 +313,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
           <CardContent className="space-y-4">
             <div className="flex flex-wrap items-center gap-4">
               {app.icon_url && (
-                <img src={app.icon_url} alt="" className="w-12 h-12 rounded-lg" />
+                <Image unoptimized width={48} height={48} src={app.icon_url} alt="" className="w-12 h-12 rounded-lg" />
               )}
               {storeLinks.map(({ platform, href, label }) => {
                 const Icon = platform === 'ios' ? Apple : platform === 'android' ? Play : Smartphone

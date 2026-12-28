@@ -1,4 +1,7 @@
-export const metadata = { alternates: { canonical: '/support' } }
+export const metadata = {
+  title: '앱 이용 지원 | JMK Contents',
+  description: '자격증 학습 앱 다운로드와 이용 요금에 관한 자주 묻는 질문과 문의 방법을 확인하세요.',
+  alternates: { canonical: '/support' } }
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import Link from '@/components/SiteLink'

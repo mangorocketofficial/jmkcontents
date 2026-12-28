@@ -1,6 +1,8 @@
 import storeApps from '@/data/store-apps.json'
 import Link from '@/components/SiteLink'
-export const metadata = { title: 'JMK Contents 소개 | 시험 학습센터', alternates: { canonical: '/about' } }
+export const metadata = {
+  description: 'JMK Contents가 자격증 앱의 문제 풀이 통계를 학습 자료와 복습 가이드에 활용하는 방법을 소개합니다.',
+  title: 'JMK Contents 소개 | 시험 학습센터', alternates: { canonical: '/about' } }
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 

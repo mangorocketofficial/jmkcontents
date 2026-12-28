@@ -37,6 +37,8 @@ for (const cert of jsonDir('data/cert')) {
     const route = base + '/questions/' + unit.id
     expected.add(route)
     const page = html(route)
+    assert(page.includes('id="practice-index"') && page.includes('id="practice-list"'), route)
+    assert.equal((page.match(/ data-review="/g) ?? []).length, unit.questions.length, route)
     assert.equal((page.match(/>정답과 해설 보기<\/summary>/g) ?? []).length, unit.questions.length, route)
     assert.equal((page.match(/<li\b[^>]*\bid="/g) ?? []).length, unit.questions.length, route)
     for (const q of unit.questions) {

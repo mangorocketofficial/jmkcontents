@@ -1,4 +1,7 @@
-export const metadata = { alternates: { canonical: '/privacy' } }
+export const metadata = {
+  title: '개인정보처리방침 | JMK Contents',
+  description: '웹사이트와 앱의 정보 수집 항목, 이용 목적, 보관 및 개인정보 관련 문의 방법을 확인하세요.',
+  alternates: { canonical: '/privacy' } }
 
 import Link from '@/components/SiteLink'
 
