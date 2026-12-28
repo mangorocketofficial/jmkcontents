@@ -1,6 +1,6 @@
 import {notices} from '@/components/ScheduleLink'
 import Link from '@/components/SiteLink'
-import {written, practical} from '@/data/continuous-2027.json'
+import schedule from '@/data/continuous-2027.json'
 
 export const metadata = {
   title: '2027년 기능사 필기·실기 일정과 원서접수 | JMK Contents',
@@ -57,8 +57,8 @@ export default function Calendar() {
       <p className="my-3">미용사 일반·네일·메이크업·피부를 포함합니다. 필기와 실기의 회차 번호는 별개입니다. 예를 들어 1회 필기가 시작되기 전에 이미 1회 실기 접수가 끝납니다. 필기 결과를 확인한 뒤 접수할 수 있는 실기 회차를 찾으세요.</p>
       <p className="rounded-xl bg-muted p-4 text-sm">필기 결과는 개인별 시험 종료 직후 확인합니다. 12월 23일 정정된 필기 5·6·15·22·25·29회 일정을 반영했습니다. 시험장마다 열리는 날짜가 다르며 미시행일도 변경될 수 있습니다.</p>
       <nav className="my-3 flex gap-4"><a href="#written">필기 36회</a><a href="#practical">실기 20회</a></nav>
-      <div id="written"><Dates caption="상시 필기" rows={written}/></div>
-      <div id="practical"><Dates caption="상시 실기" rows={practical}/></div>
+      <div id="written"><Dates caption="상시 필기" rows={schedule.written}/></div>
+      <div id="practical"><Dates caption="상시 실기" rows={schedule.practical}/></div>
       <p className="text-sm">출처 · <a href={notices.continuous}>큐넷 상시 공고 제2026-229호</a> 1쪽, 8쪽, 11~13쪽. 2027년 10월 8일 18시부터 18일 9시까지 원서접수와 환불 등 큐넷 서비스 중단이 예정돼 있습니다.</p>
     </section>
     <p><Link href="/guides">시험별 준비 순서와 연습 문제 보기 →</Link></p>
