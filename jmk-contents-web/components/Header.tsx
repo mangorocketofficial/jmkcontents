@@ -13,6 +13,7 @@ export function Header() {
           <Link href="/exams" className="hover:underline">종목 목록</Link>
           <Link href="/concepts" className="hover:underline">핵심개념</Link>
           <Link href="/#analysis" className="hover:underline">오답 분석</Link>
+          <Link href="/training" className="hover:underline">학원 찾기</Link>
           <Link href="/support" className="hover:underline">지원</Link>
         </nav>
       </div>

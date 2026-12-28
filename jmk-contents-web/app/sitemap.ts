@@ -14,6 +14,11 @@ function createStaticEntries(): MetadataRoute.Sitemap {
 
   return [
     {
+      url: SITE_URL + '/training',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: SITE_URL,
       changeFrequency: 'daily',
       priority: 1,

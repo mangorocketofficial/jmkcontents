@@ -304,6 +304,11 @@ export default function PrivacyPage() {
         </section>
 
         <section>
+          <h2 className="text-base font-bold mb-4">4-2. 주변 학원 찾기</h2>
+          <p>현재 위치는 이용자가 위치 검색을 선택하고 브라우저에서 허용할 때 거리 계산에 사용합니다. 학원 찾기 기능은 위치 좌표를 JMK Contents 서버에 저장하지 않습니다. 지도 표시를 위해 OpenStreetMap에 해당 영역의 이미지 요청과 IP 주소 등이 전송되며, 지도 범위로 대략적인 위치를 추정할 수 있습니다. <a className="underline" href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap 개인정보처리방침</a>을 참고하세요.</p>
+        </section>
+
+        <section>
           <h2 className="text-base font-bold mb-4">5. 쿠키 및 동의</h2>
           <p className="text-muted-foreground">
             사용자는 브라우저 설정에서 쿠키를 차단하거나 삭제할 수 있습니다. 다만,

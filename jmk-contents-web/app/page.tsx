@@ -13,6 +13,7 @@ export default function Home() {
         <div className="mt-5 flex flex-wrap gap-3 text-sm">
           <Link className="rounded-lg bg-white px-4 py-3 font-bold text-emerald-950" href="/exams">전체 종목 찾기</Link>
           <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="/guides">시험별 가이드</Link>
+          <Link className="rounded-lg border border-emerald-500 px-4 py-3" href="/training">주변 국비지원 학원 찾기</Link>
           <Link className="self-center underline underline-offset-4" href="/exams/civil-service-grade-9#past-papers">9급 기출·최종정답</Link>
         </div>
       </section>
