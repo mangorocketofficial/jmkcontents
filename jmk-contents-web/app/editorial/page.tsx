@@ -2,7 +2,7 @@ import Link from '@/components/SiteLink'
 export const metadata = { title: '자료 출처와 편집·정정 정책 | JMK Contents', alternates: {canonical:'/editorial'} }
 export default function Editorial() {
  return <article className="mx-auto max-w-2xl space-y-5 leading-7 break-keep">
-  <p className="text-sm text-emerald-700">JMK Contents · 2026년 12월 27일</p>
+  <p className="text-sm text-emerald-700">운영·편집 JMK Contents · 2026년 12월 28일</p>
   <h1 className="text-3xl font-bold">자료를 만들고 고치는 기준</h1>
   <p>JMK Contents는 민간 학습 서비스입니다. 시행처와 수험생 사이에서 시험 정보를 정리하고 직접 연습할 수 있는 자료를 만듭니다. 접수일과 준비물은 응시 회차의 시행처 공고를 우선하세요.</p>
   <section><h2 className="mb-1 text-lg font-bold">오답 사례를 고르는 방법</h2>
@@ -16,6 +16,12 @@ export default function Editorial() {
    ['운영과 광고','JMK Contents는 자체 학습 앱을 운영합니다. 연결된 앱에는 광고와 유료 기능이 있을 수 있습니다. 학습 순서와 복습 기준은 편집 제안이며 공식 채점 기준은 각 시행처가 정합니다.'],
    ['오류를 발견했다면','문의하기에서 페이지 주소, 문항 번호, 오류 내용과 참고 자료를 알려주세요. 이름이나 수험번호는 필요 없습니다. 공식 정답과 출처를 대조하고, 정답이나 수치가 바뀌면 해당 자료에 수정 내용과 날짜를 기록합니다.'],
   ].map(([h,t])=><section key={h}><h2 className="mb-1 text-lg font-bold">{h}</h2><p>{t}</p></section>)}
+  <section className="space-y-2">
+    <h2 className="text-lg font-bold">자료 확인 기록</h2>
+    <p>2026.12.28 · <Link className="underline" href="/calendar/2027">기능사 10종목의 접수 달력</Link>에 큐넷 정기·상시 공고와 12월 23일 상시 필기 정정 사항을 반영했습니다. 접수 가능 좌석은 실시간으로 제공하지 않습니다.</p>
+    <p>2026.12.28 · 미용사 4종과 건설기계 2종의 12월 27일 단원 집계를 기준으로 비교 글을 작성했습니다. 문항·보기·정답·해설이 공통인 제과·제빵 및 소방설비 8개 단원 쌍은 더 많은 문제를 담은 쪽을 검색 대표 주소로 지정했습니다.</p>
+    <p>자동 대조는 데이터와 링크의 일치 여부를 확인합니다. 이 기록은 개별 문항의 전문가 감수 이력이 아닙니다.</p>
+  </section>
   <section><h2 className="mb-1 text-lg font-bold">정정 기록</h2><p>2026년 12월 16일 · <Link href="/exams/miyongsa-ilban/info" className="underline">미용사(일반) 2021~2025년 통계</Link>를 큐넷 연간 검정현황에 맞췄습니다. 2025년 필기 응시 53,716건을 53,799건으로 수정했습니다.</p></section>
   <Link className="inline-block font-bold text-emerald-700 underline" href="/contact">오류 신고 및 문의</Link>
  </article>

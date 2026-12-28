@@ -1,3 +1,4 @@
+import {ScheduleLink} from '@/components/ScheduleLink'
 import { QuestionText } from '@/components/QuestionText'
 import { Lesson } from '@/components/Lesson'
 import { GuideLink } from '@/components/Guides'
@@ -175,6 +176,7 @@ export default async function ExamPage({ params }: ExamPageProps) {
           <a href="#app-download"><Download aria-hidden="true" />앱 다운로드</a>
         </Button>
       )}
+      <ScheduleLink slug={bundle_id} />
       <GuideLink slug={bundle_id} />
       {bundle_id.startsWith('civil-service-') && <Link href="/insights" className="mb-4 block text-sm font-semibold underline">9급 국가직·지방직 10개년 기출 분석 →</Link>}
       <PastPapers slug={bundle_id} />

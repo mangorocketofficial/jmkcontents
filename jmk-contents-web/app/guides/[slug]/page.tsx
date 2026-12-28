@@ -1,3 +1,4 @@
+import {focus} from '@/components/ScheduleLink'
 import Link from '@/components/SiteLink'
 import {notFound} from 'next/navigation'
 import {SITE_URL} from '@/lib/site'
@@ -19,7 +20,7 @@ export default async function Page({params}:Props){
  const faq=cert?questionsFor(c):c.faq
  const org={'@type':'Organization',name:'JMK Contents',url:SITE_URL}
  const graph={'@context':'https://schema.org','@graph':[
- {'@type':'Article',headline:title,mainEntityOfPage:url,author:org,publisher:org,datePublished:'2026-12-16',inLanguage:'ko-KR'},
+ {'@type':'Article',headline:title,mainEntityOfPage:url,author:org,publisher:org,datePublished:'2026-12-16',dateModified:focus.includes(slug)?'2026-12-28':'2026-12-16',inLanguage:'ko-KR'},
  {'@type':'BreadcrumbList',itemListElement:[['홈','/'],['시험별 가이드','/guides'],[c.name,'/guides/'+slug]].map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:SITE_URL+href}))},
  {'@type':'FAQPage',mainEntity:faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}
  ]}
@@ -27,7 +28,7 @@ export default async function Page({params}:Props){
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\\u003c')}}/>
  <nav className="text-sm text-muted-foreground"><Link href="/">홈</Link> › <Link href="/guides">시험별 가이드</Link> › {c.name}</nav>
  <h1 className="mt-5 text-2xl font-bold leading-tight sm:text-3xl">{title}</h1>
- <p className="mb-6 mt-3 border-b pb-4 text-xs text-muted-foreground">JMK Contents · 2026.12.16 · <Link href="/editorial" className="underline">편집 기준</Link></p>
+ <p className="mb-6 mt-3 border-b pb-4 text-xs text-muted-foreground">JMK Contents · 2026.12.16 발행 {focus.includes(slug) && '· 2026.12.28 수정'} · <Link href="/editorial" className="underline">편집 기준</Link></p>
  <div className="space-y-4 [&_h2]:pt-5 [&_h2]:text-xl [&_h2]:font-bold [&_a]:underline [&_a]:underline-offset-4">
  {cert?<CertGuide c={c}/>:<>
  <p className="text-lg">{c.lead}</p>

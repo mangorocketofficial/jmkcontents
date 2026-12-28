@@ -16,7 +16,10 @@ export default function Home() {
           <Link className="self-center underline underline-offset-4" href="/exams/civil-service-grade-9#past-papers">9급 기출·최종정답</Link>
         </div>
       </section>
-      <section id="practice" className="mt-7 grid gap-4 sm:grid-cols-2">
+      <Link href="/calendar/2027" className="mt-5 block rounded-lg border px-4 py-3 text-sm leading-6 hover:border-emerald-600">
+        <b>2027년 기능사 접수 달력 →</b> 전기·조경과 상시검정 8종목의 필기·실기 일정
+      </Link>
+      <section id="practice"  className="mt-7 grid gap-4 sm:grid-cols-2">
         {[
           ['miyongsa','미용사(네일)','광물성 오일을 고를 수 있나요?', '177회 중 147회가 같은 오답에 몰렸습니다.'],
           ['jigechaunjeongineungsa','지게차운전기능사','마스트의 어느 쪽이 움직일까요?', '266회 중 52회만 정답을 골랐습니다.'],

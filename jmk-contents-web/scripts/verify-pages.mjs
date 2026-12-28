@@ -16,7 +16,7 @@ const published = new Map([...apps, ...local.map(row => row.app)].map(app => [ap
 const publicConcepts = [...concepts, ...local.flatMap(row => row.concepts)]
 const conceptIds = new Set(publicConcepts.map(c => c.app_id + ':' + c.id))
 const appsWithConcepts = new Set(publicConcepts.map(row => row.app_id))
-for (const [slug, app] of published) {
+for (const slug of published.keys()) {
   expected.add('/exams/' + slug)
   if (appsWithConcepts.has(slug)) expected.add('/exams/' + slug + '/concepts')
 }
@@ -64,6 +64,31 @@ for (const [slug, text] of [['jigechaunjeongineungsa', '드럼통 위 화물 싣
   for (const part of [text, '코스와 작업 순서', '실격 기준', '년 합격률', '실격 판단 연습', '고용24에서 과정 찾기']) assert(page.includes(part), route + ': ' + part)
   assert(html('/exams/' + slug).includes('href="' + route + '"'), route + ' 탭 링크')
   assert(html('/guides/' + slug).includes('href="' + route + '"'), route + ' 가이드 링크')
+}
+const calendar = html('/calendar/2027')
+expected.add('/calendar/2027')
+for (const date of ['2.16–2.17','2.24–2.25','4.28–4.29','7.14–7.15','8.11–8.12','9.29–9.30','3.18 제외','5283125','5285125']) assert(calendar.includes(date),date)
+const continuous = JSON.parse(read('data/continuous-2027.json'))
+assert.equal(continuous.written.length,36)
+assert.equal(continuous.practical.length,20)
+const data = JSON.parse(read('data/learning-20261227.json'))
+for (const slug of [...Object.keys(data),'jeongigineungsa','jogyeonggineungsa','jegwagineungsa','jeppanggineungsa']) {
+  for (const route of ['/guides/'+slug,'/exams/'+slug,'/exams/'+slug+'/info'])
+    assert(html(route).includes('id="schedule-2027"'),route)
+  assert(html('/guides/'+slug).includes('id="practice-note"'),slug)
+}
+for (const name of ['beauty-review','machine-review']) {
+  const route='/insights/'+name
+  expected.add(route)
+  assert(html('/').includes('href="'+route+'"'))
+  assert(html('/guides').includes('href="'+route+'"'))
+  for (const [slug,rows] of Object.entries(data)) {
+    if (slug.startsWith('miyongsa') !== (name==='beauty-review')) continue
+    for (const row of rows.slice(0,2)) {
+      const target='/exams/'+slug+'/questions/'+row.id
+      assert(expected.has(target) && html(route).includes('href="'+target+'"'),target)
+    }
+  }
 }
 const publishedStats = JSON.parse(read('.pages-build/data/study-stats.json'))
 for(const [slug,report] of Object.entries(publishedStats)){

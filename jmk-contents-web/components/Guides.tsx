@@ -5,7 +5,19 @@ export const guides=[...courses,...civil]
 export const guidePaths=['/editorial','/guides','/insights',...guides.map(c=>'/guides/'+c.slug)]
 export function GuideShelf(){
  return <section className="mt-6 space-y-6">
- <Link href="/insights/nail-wrong-answers" className="block rounded-xl border border-emerald-700/40 bg-emerald-50 p-5 dark:bg-emerald-950">
+ <div className="grid gap-3 sm:grid-cols-2">
+  <Link href="/insights/beauty-review" className="rounded-xl border p-4 hover:border-emerald-600">
+   <span className="text-xs font-semibold">미용사 4종 · 2026.12.28</span>
+   <strong className="my-2 block text-lg">위생 문제를 한 묶음으로 공부해도 될까?</strong>
+   <p className="text-sm">네일의 두 위생 단원에서 오답률이 19.5%p 차이 났습니다. 질문의 초점을 구별하는 연습을 해 보세요.</p>
+  </Link>
+  <Link href="/insights/machine-review" className="rounded-xl border p-4 hover:border-emerald-600">
+   <span className="text-xs font-semibold">지게차와 굴착기 · 2026.12.28</span>
+   <strong className="my-2 block text-lg">장비구조 다음에는 무엇을 풀까?</strong>
+   <p className="text-sm">두 종목 모두 오답률 1위는 장비구조입니다. 두 번째 단원과 격차가 얼마나 나는지 비교했습니다.</p>
+  </Link>
+ </div>
+ <Link href="/insights/nail-wrong-answers"  className="block rounded-xl border border-emerald-700/40 bg-emerald-50 p-5 dark:bg-emerald-950">
   <span className="text-xs font-semibold">JMK 학습 분석 · 2026.12.24</span>
   <strong className="mt-1 block text-lg">미용사(네일) 필기, 어디서 가장 많이 틀릴까? →</strong>
   <p className="mt-1 text-sm">앱 풀이 106,120회로 본 단원별 오답률, 실제로 많이 고른 오답 보기와 15분 복습법.</p>

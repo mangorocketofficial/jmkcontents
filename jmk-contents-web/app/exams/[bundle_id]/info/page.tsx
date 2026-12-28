@@ -1,3 +1,4 @@
+import {ScheduleLink, focus} from '@/components/ScheduleLink'
 import {annualFor} from '@/lib/guide-annual'
 import {workshops} from '@/lib/workshops'
 import type { Metadata } from 'next'
@@ -178,6 +179,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 일정과 접수</h2>
+        <ScheduleLink slug={bundle_id} />
         {isSocialWorkerExam ? (
           <div className="border p-4 text-sm">
             <h3 className="font-semibold">2027년 제25회 사회복지사 1급 (한국시간)</h3>
@@ -196,7 +198,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
           </div>
         ) : rounds.length > 0 ? (
           <>
-            {upcoming.length > 0 ? (
+            {focus.includes(bundle_id) && rounds.every(r=>r.year < 2027) ? null : upcoming.length > 0 ? (
               <><p className="mb-2 text-xs text-muted-foreground">{cutoff} 기준 필기 종료일이 지나지 않은 회차입니다. 접수가 마감된 회차도 포함합니다.</p><ScheduleTable rounds={upcoming} /></>
             ) : (
               <p className="border p-4 text-sm text-muted-foreground">

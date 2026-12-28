@@ -29,5 +29,13 @@
   "/exams/jeppanggineungsa/questions/u13": "/exams/jegwagineungsa/questions/u13",
   "/exams/jeppanggineungsa/questions/u14": "/exams/jegwagineungsa/questions/u14",
   "/exams/sobangseolbigisa-gigye/questions/u1": "/exams/sobangseolbigisa-jeongi/questions/u1",
-  "/exams/sobangseolbisaneobgisa-gigye/questions/s1": "/exams/sobangseolbisaneobgisa-jeongi/questions/u1"
+  "/exams/sobangseolbisaneobgisa-gigye/questions/s1": "/exams/sobangseolbisaneobgisa-jeongi/questions/u1",
+  "/exams/jegwagineungsa/questions/u2": "/exams/jeppanggineungsa/questions/u2",
+  "/exams/jeppanggineungsa/questions/u3": "/exams/jegwagineungsa/questions/u3",
+  "/exams/sobangseolbigisa-jeongi/questions/u2": "/exams/sobangseolbigisa-gigye/questions/u2",
+  "/exams/sobangseolbisaneobgisa-jeongi/questions/u2": "/exams/sobangseolbisaneobgisa-gigye/questions/s2",
+  "/exams/sobangseolbigisa-jeongi/questions/u3": "/exams/sobangseolbigisa-gigye/questions/u3",
+  "/exams/sobangseolbisaneobgisa-jeongi/questions/u3": "/exams/sobangseolbisaneobgisa-gigye/questions/s3",
+  "/exams/sobangseolbigisa-jeongi/questions/u4": "/exams/sobangseolbigisa-gigye/questions/u4",
+  "/exams/sobangseolbisaneobgisa-jeongi/questions/u4": "/exams/sobangseolbisaneobgisa-gigye/questions/s4"
 }
