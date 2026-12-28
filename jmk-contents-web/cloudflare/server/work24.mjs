@@ -36,18 +36,40 @@ async function fetchText(url) {
   if(!r.ok) throw Error('Origin unavailable')
   return r.text()
 }
-async function openApi(key,term,time) {
+async function openApi(key,term,time,region) {
   const params=new URLSearchParams({authKey:key,returnType:'XML',outType:'1',pageNum:'1',pageSize:'100',sort:'ASC',sortCol:'2',
-    srchTraStDt:kst(time).replaceAll('-',''), srchTraEndDt:kst(time+90*86400000).replaceAll('-',''),srchTraProcessNm:term})
+    srchTraStDt:kst(time).replaceAll('-',''), srchTraEndDt:kst(time+90*86400000).replaceAll('-',''),srchTraProcessNm:term,...(region ? {srchTraArea1:region==='52'?'45':region}:{})})
   const xml=await fetchText('https://www.work24.go.kr/cm/openApi/call/hr/callOpenApiSvcInfo310L01.do?'+params)
   return parseApi(xml)
 }
-export async function lookup(term,key,time=Date.now()) {
+// Public search also returns schools that teach other certificates.
+export function related(term,course) {
+  const text=(course.title+' '+(course.certificate||'')).replace(/\s+/g,'').toLowerCase()
+  switch(term) {
+    case '지게차운전기능사':
+    case '굴착기운전기능사':
+      return (term.startsWith('지게차') ? /지게차/ : /굴[착삭]기/).test(text)
+        && !/소형|3톤미만|3t미만|무시험/.test(text) && /기능사|자격|실기|필기/.test(text)
+    case '한식조리기능사': return /한식/.test(text) && /기능사|자격/.test(text)
+    case '양식조리기능사': return /양식/.test(text) && /조리/.test(text) && /기능사|자격/.test(text)
+    case '제과기능사': return /제과/.test(text) && /기능사|자격/.test(text)
+    case '제빵기능사': return /제빵/.test(text) && /기능사|자격/.test(text)
+    case '컴퓨터활용능력': return /컴퓨터활용능력|컴활[12]|컴활자격/.test(text)
+    case '미용사(일반)': return /일반미용|미용사[(（]?일반|헤어/.test(text) && /자격|미용사/.test(text)
+    case '미용사(네일)': return /네일/.test(text) && /자격|미용사/.test(text)
+    case '미용사(피부)': return /피부/.test(text) && /자격|미용사/.test(text)
+    case '요양보호사':
+    case '간호조무사': return text.includes(term) && !/보수교육|직무향상/.test(text)
+    default: return text.includes(term)
+  }
+}
+
+export async function lookup(term,key,time=Date.now(),region='') {
   const [first,api] = await Promise.all([
-    fetchText(listing(term,1)).then(parseListing),
-    key ? openApi(key,term,time).catch(()=>null) : null
+    fetchText(listing(term,1,region)).then(parseListing),
+    key ? openApi(key,term,time,region).catch(()=>null) : null
   ])
-  const second=first.total>100 ? await fetchText(listing(term,2)).then(parseListing).catch(()=>null) : null
+  const second=first.total>100 ? await fetchText(listing(term,2,region)).then(parseListing).catch(()=>null) : null
   const unique = new Map()
   for(const c of [...first.courses,...(second?.courses||[])]) {
     const k=c.id+'-'+Number(c.round)
@@ -56,7 +78,7 @@ export async function lookup(term,key,time=Date.now()) {
       c.certificate=detail.certificate
       c.target=detail.target
     }
-    if(c.start>=kst(time)) unique.set(k,c)
+    if(c.start>=kst(time) && related(term,c)) unique.set(k,c)
   }
   return {checked:time, api:!!api, partial:first.total>(second?200:100), courses:[...unique.values()]}
 }
