@@ -74,8 +74,8 @@ export default async function ConceptsPage({ params }: ConceptsPageProps) {
         {app.app_name} 핵심개념{' '}
         <span className="text-sm font-normal text-muted-foreground">{concepts.length.toLocaleString()}개</span>
       </h1>
-      <CertAppBanner slug={bundle_id} name={app.app_name} iosUrl={cert?.ios_url || ''} />
       <ConceptBoard concepts={concepts} />
+      <CertAppBanner slug={bundle_id} name={app.app_name} iosUrl={cert?.ios_url || ''} />
     </div>
   )
 }

@@ -69,7 +69,6 @@ export default async function PracticalPage({ params }: PageProps) {
       <h1 className="text-xl font-bold">{cert.name} 실기 공부방</h1>
       <p className="mt-1 text-sm text-muted-foreground">{content.intro}</p>
 
-      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
       <dl className="mt-4 grid grid-cols-2 gap-y-3 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 sm:grid-cols-4">
         {facts.map(([label, value]) => (
           <div key={label}>
@@ -153,6 +152,7 @@ export default async function PracticalPage({ params }: PageProps) {
       <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
         참고: 한국산업인력공단 {content.paperNote}와 종목별 상세정보. 설명과 약도는 JMK Contents가 새로 작성했습니다. 시험 내용은 바뀔 수 있으니 응시 전에 큐넷에서 최신 내용을 확인하세요.
       </p>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

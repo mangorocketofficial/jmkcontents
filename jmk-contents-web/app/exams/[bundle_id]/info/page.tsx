@@ -26,9 +26,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cert = await getCertContent(bundle_id)
   if (!cert) return {}
 
+  const info = await getExamInfo(bundle_id)
+  const topics = ['시험 형식', '합격 기준']
+  if (focus.includes(bundle_id) || info?.schedules.length || bundle_id === 'sahoebogjisa1geup') topics.push('시험 일정')
+  if (info?.pass_rates.length) topics.push('합격률')
   return {
-    title: `${cert.name} 시험 일정·합격률·응시 방법 - JMK Contents`,
-    description: `${certTitle(cert)} 시험 일정, 원서 접수 기간, 합격률, 응시 방법, 출제기준 단원을 정리했습니다.`,
+    title: `${cert.name} ${topics.join("·")} - JMK Contents`,
+    description: `${certTitle(cert)} ${topics.join(', ')} 정보를 확인하고 단원별 예상문제를 풀어 보세요.`,
     alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/info` },
   }
 }
@@ -141,7 +145,6 @@ export default async function ExamInfoPage({ params }: PageProps) {
       <CertTabs slug={bundle_id} active="info" />
 
       <h1 className="mb-6 border-b border-foreground pb-3 text-lg font-bold">{certTitle(cert)} 시험 정보</h1>
-      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
@@ -353,6 +356,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
         )}
       </section>
 
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

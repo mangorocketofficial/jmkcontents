@@ -1,3 +1,4 @@
+import { ReviewLinks } from '@/components/ReviewLinks'
 import shared from '@/data/shared-units.json'
 import type { Metadata } from 'next'
 import Link from '@/components/SiteLink'
@@ -84,11 +85,26 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
           </details>
         </section>
       )}
-      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
 
-      <ol className="text-[15px] leading-relaxed">
+      <nav id="practice-index" aria-label="문제 이동과 복습" className="my-4 scroll-mt-16 rounded-lg border p-4 text-sm">
+        {unit.questions.length > 10 && (
+          <details open={unit.questions.length <= 60}>
+            <summary className="cursor-pointer font-semibold">문제 번호로 이동</summary>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {unit.questions.map((q, i) => i % 10 === 0 && (
+                <a key={q.id} href={'#' + q.id} className="rounded border px-3 py-2 hover:underline">
+                  {i + 1}–{Math.min(i + 10, unit.questions.length)}번
+                </a>
+              ))}
+            </div>
+          </details>
+        )}
+        <p className="mt-2 leading-relaxed">답을 고른 뒤 해설을 펼쳐 보세요. 틀렸거나 확신이 없던 문제에 ‘다시 풀기’를 체크하면 이곳에 모입니다. 표시는 이 페이지를 보는 동안만 사용합니다.</p>
+        <ReviewLinks key={bundle_id + '/' + unit.id} />
+      </nav>
+      <ol id="practice-list" className="text-[15px] leading-relaxed break-words">
         {unit.questions.map((question, questionIndex) => (
-          <li key={question.id} id={question.id} className="border-b py-5">
+          <li key={question.id} id={question.id} className="scroll-mt-16 border-b py-5 target:bg-muted/30">
             {subunitNames.has(question.unit_id) && (
               <p className="mb-1 text-xs text-muted-foreground">[{subunitNames.get(question.unit_id)}]</p>
             )}
@@ -125,6 +141,14 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
                 )}
               </div>
             </details>
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-sm">
+              <label className="flex cursor-pointer items-center gap-2 py-2">
+                <input type="checkbox" className="size-4" data-review={questionIndex + 1}
+                  value={question.id} aria-label={String(questionIndex + 1) + '번 다시 풀기'} />
+                다시 풀기
+              </label>
+              <a href="#practice-index" className="py-2 underline underline-offset-4">복습 목록으로</a>
+            </div>
           </li>
         ))}
       </ol>
@@ -161,6 +185,7 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
           목록
         </Link>
       </p>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }
