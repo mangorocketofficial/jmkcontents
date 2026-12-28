@@ -15,4 +15,26 @@ for (const file of readdirSync('data/cert').filter(f => f.endsWith('.json')).sor
     else owners.set(digest,route)
   }
 }
+// Only these individually compared pairs may share a canonical across different-sized banks.
+// Never discard a distinct answer, explanation or local question anchor.
+const subsets = [
+  ['jegwagineungsa','u2','jeppanggineungsa','u2'],
+  ['jeppanggineungsa','u3','jegwagineungsa','u3'],
+  ...['2','3','4'].flatMap(i=>[
+    ['sobangseolbigisa-jeongi','u'+i,'sobangseolbigisa-gigye','u'+i],
+    ['sobangseolbisaneobgisa-jeongi','u'+i,'sobangseolbisaneobgisa-gigye','s'+i],
+  ]),
+]
+function material(slug,id) {
+  const cert = JSON.parse(readFileSync('data/cert/'+slug+'.json','utf8'))
+  return cert.units.find(u=>u.id===id)?.questions.map(q=>
+    JSON.stringify([q.stem,q.choices,q.answer,q.basis,q.wrong,q.point])) ?? []
+}
+for (const [a,x,b,y] of subsets) {
+  const from = '/exams/'+a+'/questions/'+x, to = '/exams/'+b+'/questions/'+y
+  const shorter = material(a,x), longer = new Set(material(b,y))
+  if (shorter.length && shorter.every(q=>longer.has(q)) && !aliases[from] && !aliases[to] && !Object.values(aliases).includes(from)) {
+    aliases[from] = to
+  }
+}
 writeFileSync('data/shared-units.json',JSON.stringify(aliases,null,2)+'\n')

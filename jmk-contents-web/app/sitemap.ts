@@ -2,6 +2,7 @@ export const dynamic = 'force-static'
 import type { MetadataRoute } from 'next'
 import { getAppsWithConceptCounts } from '@/lib/content'
 import { getCertContent, getCertSlugs } from '@/lib/cert-content'
+import {focus} from '@/components/ScheduleLink'
 import {guidePaths} from '@/components/Guides'
 import shared from '@/data/shared-units.json'
 import { practicalSlugs } from '@/lib/practical'
@@ -80,7 +81,9 @@ async function createCertEntries(): Promise<MetadataRoute.Sitemap> {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const staticEntries = [...createStaticEntries(), {url:SITE_URL+'/insights/forklift-top20',lastModified:"2026-12-17"}, {url:SITE_URL+'/insights/nail-wrong-answers',lastModified:"2026-12-24"}, ...guidePaths.map(p=>({url:SITE_URL+p,lastModified:"2026-12-16"})), ...practicalSlugs.map(slug=>({url:`${SITE_URL}/exams/${slug}/practical`,lastModified:'2026-12-19'})), ...(await createCertEntries())]
+  const staticEntries = [...createStaticEntries(),
+    ...['/calendar/2027','/insights/beauty-review','/insights/machine-review'].map(p=>({url:SITE_URL+p,lastModified:'2026-12-28'})),
+     {url:SITE_URL+'/insights/forklift-top20',lastModified:"2026-12-17"}, {url:SITE_URL+'/insights/nail-wrong-answers',lastModified:"2026-12-24"}, ...guidePaths.map(p=>({url:SITE_URL+p,lastModified:(['/editorial','/guides'].includes(p) || focus.includes(p.split('/')[2])) ? '2026-12-28' : '2026-12-16'})), ...practicalSlugs.map(slug=>({url:`${SITE_URL}/exams/${slug}/practical`,lastModified:'2026-12-19'})), ...(await createCertEntries())]
 
   try {
     const apps = await getAppsWithConceptCounts()

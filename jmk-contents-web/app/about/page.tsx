@@ -118,7 +118,7 @@ export default function AboutPage() {
           <div className="space-y-2 text-muted-foreground">
             <p>📧 이메일: bombezzang100@gmail.com</p>
             <p>🌐 웹사이트: jmkcontents.com</p>
-            <p>💼 사업자: JMK Contents</p>
+            <p>운영·편집 · JMK Contents</p>
           </div>
         </section>
       </div>
