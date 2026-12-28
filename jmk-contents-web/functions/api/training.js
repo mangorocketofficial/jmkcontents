@@ -16,7 +16,9 @@ export async function onRequest({request,env,waitUntil}) {
     const response = Response.json(data,{headers:{'Cache-Control':'public, max-age=300, s-maxage=900','X-Robots-Tag':'noindex'}})
     waitUntil(cache.put(url.href,response.clone()))
     return response
-  } catch {
-    return Response.json({error:'unavailable'},{status:503,headers:{'Cache-Control':'no-store'}})
+  } catch (err) {
+    const code = /^(origin-\d{3}|listing-format)$/.test(err.message) ? err.message :
+      err.name === 'AbortError' ? 'timeout' : 'unavailable'
+    return Response.json({error:code},{status:503,headers:{'Cache-Control':'no-store'}})
   }
 }

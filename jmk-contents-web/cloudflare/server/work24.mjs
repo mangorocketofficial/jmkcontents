@@ -3,7 +3,7 @@ const clean = s => s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;
 export function parseListing(html) {
   const total = html.match(/전체\(([\d,]+)\)/)?.[1]
   const blocks = html.split(/<div class="list" data-tracseid="/i).slice(1)
-  if (!total || (!blocks.length && total!=='0')) throw Error('Search format unavailable')
+  if (!total || (!blocks.length && total!=='0')) throw Error('listing-format')
   const courses=[]
   for (const block of blocks) {
     const meta=block.match(/fn_viewTracseInfo\('([A-Z0-9]+)','(\d+)','(C0061)','(\d+)'\)/)
@@ -32,9 +32,15 @@ export function parseApi(xml) {
   return result
 }
 async function fetchText(url) {
-  const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(18000)})
-  if(!r.ok) throw Error('Origin unavailable')
-  return r.text()
+  const control=new AbortController()
+  const timer=setTimeout(()=>control.abort(),21000)
+  try {
+    const r=await fetch(url,{redirect:'manual',signal:control.signal,headers:{'Accept-Language':'ko-KR,ko;q=0.9'}})
+    if(!r.ok) throw Error('origin-'+r.status)
+    return await r.text()
+  } finally {
+    clearTimeout(timer)
+  }
 }
 async function openApi(key,term,time,region) {
   const params=new URLSearchParams({authKey:key,returnType:'XML',outType:'1',pageNum:'1',pageSize:'100',sort:'ASC',sortCol:'2',
