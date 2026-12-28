@@ -162,6 +162,27 @@ export default function PrivacyPage() {
           >
             수질환경기사·수질환경산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">도시계획기사 iOS 앱(App Store ID 6742477621)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/urban"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            도시계획기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">가스산업기사·가스기능사 iOS 앱(App Store ID 6742168804)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gas"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            가스산업기사·가스기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">스포츠경영관리사 iOS 앱(App Store ID 6743736096)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sports"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            스포츠경영관리사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
