@@ -145,6 +145,20 @@ export default function PrivacyPage() {
           >
             일반기계기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건축설비기사·건축설비산업기사 iOS 앱(App Store ID 6741751692)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/bldgequip"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건축설비기사·건축설비산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">수질환경기사·수질환경산업기사 iOS 앱(App Store ID 6742211702)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/water"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            수질환경기사·수질환경산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
