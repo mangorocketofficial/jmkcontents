@@ -138,6 +138,13 @@ export default function PrivacyPage() {
           >
             자동차정비산업기사·자동차정비기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">일반기계기사 iOS 앱(App Store ID 6742698082)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/mecheng"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            일반기계기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
