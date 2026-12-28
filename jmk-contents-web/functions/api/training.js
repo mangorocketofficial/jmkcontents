@@ -1,0 +1,21 @@
+import { lookup } from '../../cloudflare/server/work24.mjs'
+import { terms } from '../../lib/training-terms.mjs'
+
+export async function onRequest({request,env,waitUntil}) {
+  if(request.method !== 'GET') return new Response(null,{status:405,headers:{Allow:'GET'}})
+  const url = new URL(request.url)
+  const cert = url.searchParams.get('cert')
+  if(!Object.hasOwn(terms,cert)) return Response.json({error:'invalid-cert'},{status:400})
+  url.search = '?cert='+cert
+  const cache = caches.default
+  const saved = await cache.match(url.href)
+  if(saved) return saved
+  try {
+    const data = await lookup(terms[cert],env.WORK24_API_KEY)
+    const response = Response.json(data,{headers:{'Cache-Control':'public, max-age=300, s-maxage=900','X-Robots-Tag':'noindex'}})
+    waitUntil(cache.put(url.href,response.clone()))
+    return response
+  } catch {
+    return Response.json({error:'unavailable'},{status:503,headers:{'Cache-Control':'no-store'}})
+  }
+}
