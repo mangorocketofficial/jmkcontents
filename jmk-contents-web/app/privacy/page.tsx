@@ -13,6 +13,9 @@ export default function PrivacyPage() {
       <div className="prose prose-lg max-w-none space-y-8">
         <section className="not-prose rounded-lg border bg-card p-6">
           <h2 className="mb-3 text-base font-bold">App Privacy Policies</h2>
+          <Link className="block mb-4 text-primary underline" href="/privacy/android-exams">
+            화훼장식기능사 · 산업위생관리기사 · 건축기사 · 철도신호기사·산업기사 · 정보처리기사 · 위험물 자격증 Android 앱 개인정보처리방침
+          </Link>
           <p className="mb-4 text-muted-foreground">
             The privacy policy for The Sori / Inner Voice app is available at the page below.
           </p>
