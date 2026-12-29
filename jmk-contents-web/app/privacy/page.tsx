@@ -183,6 +183,20 @@ export default function PrivacyPage() {
           >
             스포츠경영관리사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">축산기사 iOS 앱(App Store ID 6742531217)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/livestock"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            축산기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">항공산업기사 iOS 앱(App Store ID 6742444458)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/aviation"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            항공산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
