@@ -215,6 +215,13 @@ export default function PrivacyPage() {
           >
             설비보전산업기사·설비보전기사·설비보전기능사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">대기환경기사·대기환경산업기사 iOS 앱(App Store ID 6741466283)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/air"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            대기환경기사·대기환경산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
