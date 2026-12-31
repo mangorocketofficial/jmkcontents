@@ -208,6 +208,20 @@ export default function PrivacyPage() {
           >
             천장크레인운전기능사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">에너지관리기능장 iOS 앱(App Store ID 6742645296)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/energymaster"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            에너지관리기능장 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">기계설계산업기사 iOS 앱(App Store ID 6745003376)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/mechdesign"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            기계설계산업기사 앱 개인정보처리방침
+          </Link>
           <p className="mt-4 mb-2 text-muted-foreground">설비보전산업기사·설비보전기사·설비보전기능사 iOS 앱(App Store ID 6745171096)의 개인정보처리방침:</p>
           <Link
             href="/privacy/maint"
