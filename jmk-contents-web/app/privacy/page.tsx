@@ -236,6 +236,13 @@ export default function PrivacyPage() {
           >
             대기환경기사·대기환경산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건설재료시험기사·건설재료시험산업기사 iOS 앱(App Store ID 6742475907)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/conmat"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건설재료시험기사·건설재료시험산업기사 앱 개인정보처리방침
+          </Link>
         </section>
 
         <section>
