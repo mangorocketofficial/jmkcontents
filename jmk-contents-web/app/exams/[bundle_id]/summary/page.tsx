@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
@@ -118,7 +118,7 @@ export default async function SummaryPage({ params }: PageProps) {
         </section>
       )}
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

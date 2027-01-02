@@ -1,0 +1,272 @@
+{
+ "slug": "jojugineungsa",
+ "name": "조주기능사",
+ "jm_cd": "7916",
+ "fetched_on": "2026-12-22",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 0,
+   "description": "국가기술자격 기능사 (2026년도 제0회)",
+   "written": {
+    "apply_start": "",
+    "apply_end": "",
+    "exam_start": "",
+    "exam_end": "",
+    "result": ""
+   },
+   "practical": {
+    "apply_start": "2026-05-11",
+    "apply_end": "2026-05-14",
+    "exam_start": "2026-06-13",
+    "exam_end": "2026-06-24",
+    "result": "2026-07-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-14",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-09-10",
+    "apply_end": "2026-09-11",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 4,
+   "description": "국가기술자격 기능사 (2026년도 제4회)",
+   "written": {
+    "apply_start": "2026-08-24",
+    "apply_end": "2026-08-27",
+    "exam_start": "2026-09-16",
+    "exam_end": "2026-09-21",
+    "result": "2026-10-07"
+   },
+   "practical": {
+    "apply_start": "2026-10-12",
+    "apply_end": "2026-11-09",
+    "exam_start": "2026-11-14",
+    "exam_end": "2026-12-05",
+    "result": "2026-12-11"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 6535,
+    "passed": 4044,
+    "rate": 61.9,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 3231,
+    "passed": 1890,
+    "rate": 58.5,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 7124,
+    "passed": 4520,
+    "rate": 63.4,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 3628,
+    "passed": 2271,
+    "rate": 62.6,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 8485,
+    "passed": 6471,
+    "rate": 76.3,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 4661,
+    "passed": 2987,
+    "rate": 64.1,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 7878,
+    "passed": 5932,
+    "rate": 75.3,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 3983,
+    "passed": 2603,
+    "rate": 65.4,
+    "rounds": 4
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 8426,
+    "passed": 6138,
+    "rate": 72.8,
+    "rounds": 4
+   },
+   "practical": {
+    "applicants": 6381,
+    "passed": 4681,
+    "rate": 73.4,
+    "rounds": 4
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 : 음료특성, 칵테일 조주 및 영업장 관리(바텐더 외국어사용포함)등에 관한 사항",
+  "- 실기 :바텐더 실무",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형, 60문항(60분)",
+  "- 실기 : 작업형(7분, 100점)",
+  "합격기준 :.",
+  "- 필기 :100점을 만점으로 하여 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}

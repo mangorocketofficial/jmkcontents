@@ -1,7 +1,8 @@
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
+import { hasPractical } from '@/lib/practical'
 import { getSiteExams } from '@/lib/site-menu'
 
-type CertTab = 'questions' | 'summary' | 'info' | 'concepts'
+type CertTab = 'questions' | 'summary' | 'info' | 'concepts' | 'practical'
 
 interface CertTabsProps {
   slug: string
@@ -21,6 +22,9 @@ export async function CertTabs({ slug, active }: CertTabsProps) {
   if (exam && exam.conceptCount > 0) {
     tabs.push({ id: 'concepts', label: '핵심개념', href: `${base}/concepts` })
   }
+  if (hasPractical(slug)) {
+    tabs.push({ id: 'practical', label: '실기', href: `${base}/practical` })
+  }
 
   return (
     <ul className="mb-4 flex border-b border-foreground text-sm">
@@ -28,7 +32,7 @@ export async function CertTabs({ slug, active }: CertTabsProps) {
         <li key={tab.id}>
           <Link
             href={tab.href}
-            className={`block px-4 py-2 ${
+            className={`block ${tabs.length > 4 ? 'whitespace-nowrap px-2 sm:px-4' : 'px-4'} py-2 ${
               tab.id === active
                 ? 'bg-foreground font-bold text-background'
                 : 'text-muted-foreground hover:text-foreground'

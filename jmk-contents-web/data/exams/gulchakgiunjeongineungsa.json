@@ -2,8 +2,8 @@
   "app": {
     "bundle_id": "gulchakgiunjeongineungsa",
     "app_name": "굴착기운전기능사",
-    "app_name_full": "굴착기운전기능사 필기",
-    "description": "굴착기운전기능사 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
+    "app_name_full": "굴착기운전기능사",
+    "description": "굴착기운전기능사 필기 문제를 풀고 실기 코스운전과 굴착작업을 3D로 연습할 수 있는 앱입니다. 공부방에서는 필기 예상문제와 해설, 단원별 핵심요약을 볼 수 있습니다.",
     "app_category": "기능사",
     "status": "published",
     "is_featured": false,
@@ -14,8 +14,8 @@
     "app_store_url": "https://apps.apple.com/kr/app/id6677008911",
     "marketing_url": "https://jmkcontents.com/exams/gulchakgiunjeongineungsa",
     "created_at": "2026-11-25T00:00:00.000Z",
-    "updated_at": "2026-11-25T00:00:00.000Z",
-    "description_full": "굴착기운전기능사 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "updated_at": "2026-12-17T00:00:00.000Z",
+    "description_full": "앱 홈에서 ‘실기 3D 연습’을 열어 보세요. 코스 익히기 1단계 ‘출발 준비’ 시범을 보고 출발선까지 자유롭게 운전할 수 있습니다. 순서 카드 2장과 확인 문제 1개까지 무료입니다.\n\n합격 패스 하나로 필기 광고를 없애고 모든 회차와 약점 분석, 심화 학습을 이용할 수 있습니다. 실기 코스운전 6단계와 굴착작업 시범·자유 연습, 구간 집중 훈련, 코스운전 2분과 굴착작업 4분 모의시험, 다시 보기도 포함됩니다.\n\n이 앱에서 합격 패스나 기존 광고 제거 상품을 구매했다면 추가 결제 없이 이용할 수 있습니다. 기능이 잠겨 있다면 같은 스토어 계정으로 설정에서 ‘구매 복원’을 눌러 주세요.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
     "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/e0/15/23e0157f-3bbb-87b7-50b5-5a52e3629033/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   "concepts": []

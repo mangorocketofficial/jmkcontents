@@ -1,7 +1,8 @@
 'use client'
 
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { usePathname } from 'next/navigation'
+import { hasPractical } from '@/lib/practical'
 
 export interface SidebarExam {
   slug: string
@@ -40,7 +41,7 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
       <nav className="border">
         <ul className="border-b py-2">
           <li>
-            <Link href="/" className={linkClass(pathname === '/')}>전체 자료 보기</Link>
+            <Link href="/" className={linkClass(pathname === '/')}>추천 학습과 오답 분석</Link>
           </li>
           <li>
             <Link href="/exams" className={linkClass(pathname === '/exams')}>종목 목록</Link>
@@ -62,7 +63,7 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
                     <Link href={base} className={linkClass(active)}>
                       {exam.name}
                     </Link>
-                    {active && (
+                    {active && (exam.hasCert || exam.hasConcepts) && (
                       <ul className="mb-1 ml-3 border-l pl-1 text-xs text-muted-foreground">
                         {exam.hasCert && (
                           <>
@@ -80,6 +81,11 @@ function Menu({ groups, examCount, questionCount, conceptCount }: SiteSidebarPro
                         {exam.hasConcepts && (
                           <li>
                             <Link href={`${base}/concepts`} className="block px-2 py-0.5 hover:underline">핵심개념</Link>
+                          </li>
+                        )}
+                        {hasPractical(exam.slug) && (
+                          <li>
+                            <Link href={`${base}/practical`} className="block px-2 py-0.5 hover:underline">실기</Link>
                           </li>
                         )}
                       </ul>

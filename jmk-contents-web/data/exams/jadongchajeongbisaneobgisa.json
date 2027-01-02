@@ -1,0 +1,27 @@
+{
+  "app": {
+    "bundle_id": "jadongchajeongbisaneobgisa",
+    "app_category": "산업기사",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [
+      "자동차 엔진정비",
+      "자동차 섀시정비",
+      "자동차 전기·전자 장치 정비",
+      "친환경 자동차 정비"
+    ],
+    "marketing_url": "https://jmkcontents.com/exams/jadongchajeongbisaneobgisa",
+    "created_at": "2026-11-25T00:00:00.000Z",
+    "app_name": "자동차정비산업기사",
+    "app_name_full": "자동차정비산업기사 필기",
+    "description": "자동차정비산업기사 필기 시험 대비 예상문제와 해설, 단원별 핵심요약을 정리했습니다.",
+    "description_full": "자동차정비산업기사 필기 시험을 예상문제와 해설, 단원별 핵심요약으로 준비할 수 있습니다. 기출 회차별 풀이와 모의고사, 오답노트는 앱에서 쓸 수 있습니다.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/b2/54/21b2545b-b784-b763-60bf-40943e09f37f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6747326062",
+    "updated_at": "2026-11-25T00:00:00.000Z"
+  },
+  "concepts": []
+}

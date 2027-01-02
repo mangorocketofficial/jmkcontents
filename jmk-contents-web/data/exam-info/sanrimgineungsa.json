@@ -1,0 +1,213 @@
+{
+ "slug": "sanrimgineungsa",
+ "name": "산림기능사",
+ "jm_cd": "7632",
+ "fetched_on": "2026-12-23",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-14",
+    "apply_end": "2026-01-15",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 1,
+   "description": "국가기술자격 기능사 (2026년도 제1회)",
+   "written": {
+    "apply_start": "2026-01-06",
+    "apply_end": "2026-01-09",
+    "exam_start": "2026-01-20",
+    "exam_end": "2026-01-24",
+    "result": "2026-01-30"
+   },
+   "practical": {
+    "apply_start": "2026-02-02",
+    "apply_end": "2026-03-09",
+    "exam_start": "2026-03-14",
+    "exam_end": "2026-04-05",
+    "result": "2026-04-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-21",
+    "apply_end": "2026-06-22",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 3,
+   "description": "국가기술자격 기능사 (2026년도 제3회)",
+   "written": {
+    "apply_start": "2026-06-08",
+    "apply_end": "2026-06-11",
+    "exam_start": "2026-06-27",
+    "exam_end": "2026-07-02",
+    "result": "2026-07-15"
+   },
+   "practical": {
+    "apply_start": "2026-07-27",
+    "apply_end": "2026-08-24",
+    "exam_start": "2026-08-29",
+    "exam_end": "2026-09-16",
+    "result": "2026-10-02"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 5864,
+    "passed": 3170,
+    "rate": 54.1,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 3312,
+    "passed": 2580,
+    "rate": 77.9,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 5090,
+    "passed": 2792,
+    "rate": 54.9,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 2929,
+    "passed": 2217,
+    "rate": 75.7,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 5118,
+    "passed": 2842,
+    "rate": 55.5,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 2995,
+    "passed": 2320,
+    "rate": 77.5,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 4921,
+    "passed": 2770,
+    "rate": 56.3,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 2982,
+    "passed": 2325,
+    "rate": 78,
+    "rounds": 3
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 5290,
+    "passed": 2926,
+    "rate": 55.3,
+    "rounds": 3
+   },
+   "practical": {
+    "applicants": 3129,
+    "passed": 2294,
+    "rate": 73.3,
+    "rounds": 3
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 : 1.조림 및 육림기술 2.산림보호 3.임업기계일반",
+  "- 실기 : 산림작업 (세부내용 공개문제 참고)",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형 60문항 (60분)",
+  "- 실기 : 작업형 (2시간 정도, 100점)",
+  "합격기준 - 100점 만점에 60점 이상 득점자"
+ ]
+}

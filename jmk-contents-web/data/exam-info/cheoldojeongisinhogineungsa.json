@@ -1,0 +1,158 @@
+{
+ "slug": "cheoldojeongisinhogineungsa",
+ "name": "철도전기신호기능사",
+ "jm_cd": "6772",
+ "fetched_on": "2026-12-19",
+ "source": {
+  "name": "한국산업인력공단 공개 API (공공데이터포털)",
+  "url": "https://www.q-net.or.kr"
+ },
+ "schedules": [
+  {
+   "year": 2026,
+   "round": 0,
+   "description": "국가기술자격 기능사 (2026년도 제0회)",
+   "written": {
+    "apply_start": "",
+    "apply_end": "",
+    "exam_start": "",
+    "exam_end": "",
+    "result": ""
+   },
+   "practical": {
+    "apply_start": "2026-05-11",
+    "apply_end": "2026-05-14",
+    "exam_start": "2026-06-13",
+    "exam_end": "2026-06-24",
+    "result": "2026-07-10"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-29",
+    "apply_end": "2026-03-30",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  },
+  {
+   "year": 2026,
+   "round": 2,
+   "description": "국가기술자격 기능사 (2026년도 제2회)",
+   "written": {
+    "apply_start": "2026-03-16",
+    "apply_end": "2026-03-20",
+    "exam_start": "2026-04-04",
+    "exam_end": "2026-04-09",
+    "result": "2026-04-22"
+   },
+   "practical": {
+    "apply_start": "2026-04-27",
+    "apply_end": "2026-05-25",
+    "exam_start": "2026-05-30",
+    "exam_end": "2026-06-14",
+    "result": "2026-06-26"
+   }
+  }
+ ],
+ "pass_rates": [
+  {
+   "year": 2025,
+   "written": {
+    "applicants": 505,
+    "passed": 203,
+    "rate": 40.2,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 198,
+    "passed": 161,
+    "rate": 81.3,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2024,
+   "written": {
+    "applicants": 352,
+    "passed": 87,
+    "rate": 24.7,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 86,
+    "passed": 72,
+    "rate": 83.7,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2023,
+   "written": {
+    "applicants": 152,
+    "passed": 34,
+    "rate": 22.4,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 122,
+    "passed": 115,
+    "rate": 94.3,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2022,
+   "written": {
+    "applicants": 69,
+    "passed": 12,
+    "rate": 17.4,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 15,
+    "passed": 12,
+    "rate": 80,
+    "rounds": 1
+   }
+  },
+  {
+   "year": 2021,
+   "written": {
+    "applicants": 66,
+    "passed": 9,
+    "rate": 13.6,
+    "rounds": 1
+   },
+   "practical": {
+    "applicants": 487,
+    "passed": 474,
+    "rate": 97.3,
+    "rounds": 1
+   }
+  }
+ ],
+ "how_to": [
+  "시 행 처 : 한국산업인력공단",
+  "시험과목",
+  "- 필기 : 전기기초, 전기철도시공유지보수,점검, 철도신호제어시공유지보수",
+  "- 실기 : 전기철도작업 및 철도신호제어 실무(작업형)",
+  "검정방법",
+  "- 필기 : 객관식 4지 택일형(총 60문항, 60분)",
+  "- 실기 : 작업형(3시간 정도)",
+  "합격기준",
+  "- 필기 : 100점을 만점으로 하여 60점 이상",
+  "- 실기 : 100점을 만점으로 하여 60점 이상"
+ ]
+}

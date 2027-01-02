@@ -1,11 +1,15 @@
+import {ScheduleLink, focus} from '@/components/ScheduleLink'
+import {annualFor} from '@/lib/guide-annual'
+import {workshops} from '@/lib/workshops'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
 import { getCertContent, getCertSlugs, certTitle } from '@/lib/cert-content'
 import { formatRange, getExamInfo, groupRounds, type ExamRound } from '@/lib/exam-info'
 import { SITE_URL } from '@/lib/site'
+import { getMockExam } from '@/lib/mock-exam'
 
 interface PageProps {
   params: Promise<{ bundle_id: string }>
@@ -22,9 +26,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const cert = await getCertContent(bundle_id)
   if (!cert) return {}
 
+  const info = await getExamInfo(bundle_id)
+  const topics = ['시험 형식', '합격 기준']
+  if (focus.includes(bundle_id) || info?.schedules.length || bundle_id === 'sahoebogjisa1geup') topics.push('시험 일정')
+  if (info?.pass_rates.length) topics.push('합격률')
   return {
-    title: `${cert.name} 시험 일정·합격률·응시 방법 - JMK Contents`,
-    description: `${certTitle(cert)} 시험 일정, 원서 접수 기간, 합격률, 응시 방법, 출제기준 단원을 정리했습니다.`,
+    title: `${cert.name} ${topics.join("·")} - JMK Contents`,
+    description: `${certTitle(cert)} ${topics.join(', ')} 정보를 확인하고 단원별 예상문제를 풀어 보세요.`,
     alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/info` },
   }
 }
@@ -106,16 +114,21 @@ export default async function ExamInfoPage({ params }: PageProps) {
   if (!cert) notFound()
 
   const info = await getExamInfo(bundle_id)
-  // 받은 날짜 이후에 필기시험이 끝나는 회차만 '남은 회차'로 본다(페이지는 배포할 때 만들어진다).
+  const annual = annualFor(workshops.find(c=>c.slug===bundle_id)?.code??0)
+  // 정적 페이지의 기준일은 배포 빌드 시점의 한국 날짜다.
   const verifiedCode = verifiedPracticalCodes[bundle_id]
   const scheduleUrl = verifiedCode
     ? `https://www.q-net.or.kr/crf005.do?id=crf00503s02&jmCd=${verifiedCode}`
     : cert.authority.url
   const rounds = info ? groupRounds(info.schedules).map((round) => applyVerifiedPractical(round, verifiedCode)) : []
-  const cutoff = info?.fetched_on || ''
+  const cutoff = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' }).format(new Date())
   const upcoming = rounds.filter((round) => (round.written.exam_end || round.written.exam_start) >= cutoff)
   const past = rounds.filter((round) => !upcoming.includes(round))
   const { exam } = cert
+  const mockExam = getMockExam(bundle_id)
+  const writtenQuestions = mockExam && 'questions' in mockExam ? mockExam.questions : exam.question_count
+  const writtenMinutes = mockExam && 'questions' in mockExam ? mockExam.minutes : exam.time_limit_min
+  const showEstimatedWeights = cert.weights_are_question_counts && writtenQuestions === exam.question_count
   const isSocialWorkerExam = bundle_id === 'sahoebogjisa1geup'
   const subjects = cert.subjects.length > 1 ? cert.subjects : ['']
 
@@ -137,9 +150,9 @@ export default async function ExamInfoPage({ params }: PageProps) {
         <h2 className="text-base font-bold mb-3">시험 형식</h2>
         <dl className="grid grid-cols-[8rem_1fr] gap-y-2 border p-5">
           <dt className="text-muted-foreground">문항 수</dt>
-          <dd>{cert.question_count_text || `${exam.question_count}문항 (객관식)`}</dd>
+          <dd>{cert.question_count_text || `${writtenQuestions}문항 (객관식)`}</dd>
           <dt className="text-muted-foreground">시험 시간</dt>
-          <dd>{cert.time_text || `${exam.time_limit_min}분`}</dd>
+          <dd>{cert.time_text || `${writtenMinutes}분`}</dd>
           <dt className="text-muted-foreground">합격 기준</dt>
           <dd>
             {isSocialWorkerExam ? (
@@ -169,6 +182,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
 
       <section className="mb-10">
         <h2 className="text-base font-bold mb-3">시험 일정과 접수</h2>
+        <ScheduleLink slug={bundle_id} />
         {isSocialWorkerExam ? (
           <div className="border p-4 text-sm">
             <h3 className="font-semibold">2027년 제25회 사회복지사 1급 (한국시간)</h3>
@@ -187,12 +201,12 @@ export default async function ExamInfoPage({ params }: PageProps) {
           </div>
         ) : rounds.length > 0 ? (
           <>
-            {upcoming.length > 0 ? (
-              <ScheduleTable rounds={upcoming} />
+            {focus.includes(bundle_id) && rounds.every(r=>r.year < 2027) ? null : upcoming.length > 0 ? (
+              <><p className="mb-2 text-xs text-muted-foreground">{cutoff} 기준 필기 종료일이 지나지 않은 회차입니다. 접수가 마감된 회차도 포함합니다.</p><ScheduleTable rounds={upcoming} /></>
             ) : (
               <p className="border p-4 text-sm text-muted-foreground">
-                {info?.fetched_on} 기준으로 공단에 등록된 일정 중 남은 필기 회차가 없습니다. 다음 해 일정은 공단이
-                공고하면 반영합니다.
+                이 페이지에 수록된 필기 일정은 {cutoff} 기준으로 모두 지났습니다. 다음 접수일은{' '}
+                <a className="underline" href={scheduleUrl}>{cert.authority.name} 공고</a>에서 확인하세요.
               </p>
             )}
             {past.length > 0 && (
@@ -251,7 +265,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                 </tr>
               </thead>
               <tbody>
-                {info.pass_rates.map((row) => (
+                {info.pass_rates.map(raw=>annual?.find(r=>r.year===raw.year)??raw).map((row) => (
                   <tr key={row.year} className="border-b tabular-nums">
                     <td className="px-2 py-2">{row.year}</td>
                     <td className="px-2 py-2 text-right">{row.written?.applicants.toLocaleString() ?? '-'}</td>
@@ -270,8 +284,8 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </table>
           </div>
           <p className="mt-3 text-xs text-muted-foreground">
-            공단이 공개한 회차별 응시자·합격자 수를 연도별로 더한 값입니다. {info.fetched_on} 기준이며, 최근 연도는
-            아직 집계되지 않은 회차가 있을 수 있습니다.
+            공단 공개 자료 기준입니다. 회차별 합산과 연간 검정현황은 집계 범위가 다를 수 있습니다.
+            {(annual || bundle_id === 'miyongsa-ilban') && ' 2026.12.16 정정 · 2021~2025년 수치를 큐넷 연간 검정현황으로 교체했습니다.'}
           </p>
         </section>
       )}
@@ -325,7 +339,7 @@ export default async function ExamInfoPage({ params }: PageProps) {
                       ) : (
                         <span>{unit.name}</span>
                       )}
-                      {cert.weights_are_question_counts && unit.weight > 0 && (
+                      {showEstimatedWeights && unit.weight > 0 && (
                         <span className="shrink-0 text-sm text-muted-foreground">약 {unit.weight}문항</span>
                       )}
                     </li>
@@ -335,14 +349,14 @@ export default async function ExamInfoPage({ params }: PageProps) {
             </div>
           )
         })}
-        {cert.weights_are_question_counts && (
+        {showEstimatedWeights && (
           <p className="text-sm text-muted-foreground">
-            단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.
+            {cert.outline_weights_note || '단원별 문항 수는 출제기준과 기출 분석으로 추정한 값이며 회차마다 달라질 수 있습니다.'}
           </p>
         )}
       </section>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

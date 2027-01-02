@@ -35,12 +35,12 @@ function platformFor(url: URL): StorePlatform | undefined {
 
 export function getExamStoreLinks(
   slug: string,
-  urls: { catalog?: string; ios?: string; android?: string; toss?: string },
+  urls: { primaryIos?: string; catalog?: string; ios?: string; android?: string; toss?: string },
 ): ExamStoreLink[] {
   const playPackage = Object.hasOwn(PLAY_PACKAGES, slug) ? PLAY_PACKAGES[slug] : undefined
   const links = new Map<StorePlatform, ExamStoreLink>()
   const candidates = [
-    urls.catalog, urls.ios, urls.android, urls.toss,
+    urls.primaryIos, urls.catalog, urls.ios, urls.android, urls.toss,
     playPackage && `https://play.google.com/store/apps/details?id=${playPackage}&hl=ko&gl=KR`,
   ]
   for (const candidate of candidates) {

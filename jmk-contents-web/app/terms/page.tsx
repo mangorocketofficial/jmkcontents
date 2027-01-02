@@ -1,3 +1,8 @@
+export const metadata = {
+  title: '이용약관 | JMK Contents',
+  description: 'JMK Contents 학습 자료의 이용 범위와 저작권, 서비스 이용 시 유의사항을 안내합니다.',
+  alternates: { canonical: '/terms' } }
+
 export default function TermsPage() {
   return (
     <div className="max-w-3xl text-[15px]">
@@ -7,8 +12,8 @@ export default function TermsPage() {
         <section>
           <h2 className="text-base font-bold mb-4">1. 약관의 적용</h2>
           <p className="text-muted-foreground">
-            본 이용약관은 JMK Contents(이하 "회사")가 제공하는 모든 서비스
-            (이하 "서비스")의 이용과 관련하여 회사와 이용자 간의 권리, 의무 및
+            본 이용약관은 JMK Contents(이하 &quot;회사&quot;)가 제공하는 모든 서비스
+            (이하 &quot;서비스&quot;)의 이용과 관련하여 회사와 이용자 간의 권리, 의무 및
             책임사항을 규정함을 목적으로 합니다.
           </p>
         </section>

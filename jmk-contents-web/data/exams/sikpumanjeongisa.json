@@ -1,0 +1,22 @@
+{
+  "app": {
+    "bundle_id": "sikpumanjeongisa",
+    "app_category": "기사",
+    "status": "published",
+    "is_featured": false,
+    "rating": 0,
+    "review_count": 0,
+    "download_count": 0,
+    "categories": [],
+    "marketing_url": "https://jmkcontents.com/exams/sikpumanjeongisa",
+    "created_at": "2026-12-22T00:00:00.000Z",
+    "app_name": "식품안전기사",
+    "app_name_full": "식품안전기사 필기 + 실기 필답형",
+    "description": "식품안전기사 필기 문제를 풀고 실기 필답형 예상문제에 직접 답을 써 볼 수 있는 앱입니다. 공부방에서는 필기 예상문제와 해설, 단원별 핵심요약을 볼 수 있습니다.",
+    "description_full": "앱 홈에서 ‘안전기사’를 고르고 ‘실기 필답형’을 열어 보세요. 5개 단원의 첫 5문제는 무료로 풀고 채점할 수 있습니다.\n\n합격 패스 하나로 광고 없이 필기 모든 회차와 실기 예상문제 331문항, 150분 모의시험 8회를 이용할 수 있습니다. 실기 점수는 직접 채점한 결과이며 실제 시험 결과와 다를 수 있습니다. 식품산업기사와 식품가공기능사 필기도 같은 앱에 있습니다.\n\n이전 식품안전기사 앱에서 광고 제거 상품을 구매했다면 추가 결제 없이 합격 패스를 이용할 수 있습니다. 기능이 잠겨 있다면 같은 스토어 계정으로 설정에서 ‘구매 복원’을 눌러 주세요.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy/sikpum",
+    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/47/f3/f447f318-dddf-293b-fb3f-dabc52d8d967/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+    "app_store_url": "https://apps.apple.com/kr/app/id6748732949",
+    "updated_at": "2026-12-22T00:00:00.000Z"
+  },
+  "concepts": []
+}

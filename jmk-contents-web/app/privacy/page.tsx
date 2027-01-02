@@ -1,4 +1,9 @@
-import Link from 'next/link'
+export const metadata = {
+  title: '개인정보처리방침 | JMK Contents',
+  description: '웹사이트와 앱의 정보 수집 항목, 이용 목적, 보관 및 개인정보 관련 문의 방법을 확인하세요.',
+  alternates: { canonical: '/privacy' } }
+
+import Link from '@/components/SiteLink'
 
 export default function PrivacyPage() {
   return (
@@ -8,6 +13,10 @@ export default function PrivacyPage() {
       <div className="prose prose-lg max-w-none space-y-8">
         <section className="not-prose rounded-lg border bg-card p-6">
           <h2 className="mb-3 text-base font-bold">App Privacy Policies</h2>
+          <Link className="block mb-4 text-primary underline" href="/privacy/android-exams">
+            Android 자격증 앱 6종 개인정보처리방침 (9.2.0부터 적용)
+            <span className="block text-sm">화훼장식기능사 · 산업위생관리기사 · 건축기사 · 철도신호기사·산업기사·기능사 · 정보처리기사 · 위험물산업기사·기능사·기능장</span>
+          </Link>
           <p className="mb-4 text-muted-foreground">
             The privacy policy for The Sori / Inner Voice app is available at the page below.
           </p>
@@ -16,6 +25,244 @@ export default function PrivacyPage() {
             className="font-medium text-primary underline underline-offset-4"
           >
             Open The Sori / Inner Voice Privacy Policy
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">소방시설관리사 iOS 앱(App Store ID 6754192966)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sobangsiseolgwanrisa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            소방시설관리사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">경비지도사 1차·2차 iOS 앱(App Store ID 6753884712)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gyeongbijidosa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            경비지도사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">위험물 기능사·산업기사·기능장 iOS 앱(App Store ID 6740760119)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/wiheommul"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            위험물 자격증 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">조주기능사 iOS 앱(App Store ID 6733245418)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/jojugineungsa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            조주기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">직업상담사 2급 iOS 앱(App Store ID 6740855320)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/jigeopsangdamsa2geup"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            직업상담사 2급 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">식품안전기사·식품산업기사 iOS 앱(App Store ID 6748732949)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sikpum"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            식품안전기사·식품산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">산림기사·산림산업기사·산림기능사 iOS 앱(App Store ID 6742226297)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sanrim"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            산림기사·산림산업기사·산림기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건설안전기사·건설안전산업기사 iOS 앱(App Store ID 6740552255)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gunan"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건설안전기사·건설안전산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">소방설비기사(기계)·소방설비산업기사(기계) iOS 앱(App Store ID 6740234058)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/fire-mech"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            소방설비기사(기계)·소방설비산업기사(기계) 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">사무자동화산업기사 iOS 앱(App Store ID 6741784502)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/oa"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            사무자동화산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">사회조사분석사 2급 iOS 앱(App Store ID 6743985406)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/survey"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            사회조사분석사 2급 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">인간공학기사 iOS 앱(App Store ID 6742221810)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/ergo"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            인간공학기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">실내건축기사·실내건축산업기사 iOS 앱(App Store ID 6742404623)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/interior"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            실내건축기사·실내건축산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">미용사(메이크업) 필기·실기 Android 앱(com.jmkcontents.makeupjongmin)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/makeup"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            미용사(메이크업) 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">환경기능사 iOS 앱(App Store ID 6741699724)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/envtech"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            환경기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">식물보호기사·식물보호산업기사 iOS 앱(App Store ID 6742326421)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/plant"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            식물보호기사·식물보호산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">자동차정비산업기사·자동차정비기사 iOS 앱(App Store ID 6747326062)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/carmaint"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            자동차정비산업기사·자동차정비기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">일반기계기사 iOS 앱(App Store ID 6742698082)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/mecheng"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            일반기계기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건축설비기사·건축설비산업기사 iOS 앱(App Store ID 6741751692)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/bldgequip"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건축설비기사·건축설비산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">수질환경기사·수질환경산업기사 iOS 앱(App Store ID 6742211702)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/water"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            수질환경기사·수질환경산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">도시계획기사 iOS 앱(App Store ID 6742477621)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/urban"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            도시계획기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">가스산업기사·가스기능사 iOS 앱(App Store ID 6742168804)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gas"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            가스산업기사·가스기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">스포츠경영관리사 iOS 앱(App Store ID 6743736096)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/sports"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            스포츠경영관리사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">축산기사 iOS 앱(App Store ID 6742531217)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/livestock"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            축산기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">항공산업기사 iOS 앱(App Store ID 6742444458)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/aviation"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            항공산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">천장크레인운전기능사 iOS 앱(App Store ID 6743828347)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/crane"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            천장크레인운전기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">에너지관리기능장 iOS 앱(App Store ID 6742645296)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/energymaster"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            에너지관리기능장 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">기계설계산업기사 iOS 앱(App Store ID 6745003376)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/mechdesign"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            기계설계산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">품질경영기사 iOS 앱(App Store ID 6749672517)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/quality"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            품질경영기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">측량및지형공간정보기사 iOS 앱(App Store ID 6742728014)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/surveygeo"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            측량및지형공간정보기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">가스기능장 iOS 앱(App Store ID 6743187957)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gasmaster"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            가스기능장 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">설비보전산업기사·설비보전기사·설비보전기능사 iOS 앱(App Store ID 6745171096)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/maint"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            설비보전산업기사·설비보전기사·설비보전기능사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">대기환경기사·대기환경산업기사 iOS 앱(App Store ID 6741466283)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/air"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            대기환경기사·대기환경산업기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">건설재료시험기사·건설재료시험산업기사 iOS 앱(App Store ID 6742475907)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/conmat"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            건설재료시험기사·건설재료시험산업기사 앱 개인정보처리방침
           </Link>
         </section>
 
@@ -135,6 +382,11 @@ export default function PrivacyPage() {
               </a>
             </li>
           </ul>
+        </section>
+
+        <section>
+          <h2 className="text-base font-bold mb-4">4-2. 주변 학원 찾기</h2>
+          <p>현재 위치는 이용자가 위치 검색을 선택하고 브라우저에서 허용할 때 거리 계산에 사용합니다. 학원 찾기 기능은 위치 좌표를 JMK Contents 서버에 저장하지 않습니다. 지도 표시를 위해 OpenStreetMap에 해당 영역의 이미지 요청과 IP 주소 등이 전송되며, 지도 범위로 대략적인 위치를 추정할 수 있습니다. <a className="underline" href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap 개인정보처리방침</a>을 참고하세요.</p>
         </section>
 
         <section>

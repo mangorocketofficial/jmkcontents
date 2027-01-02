@@ -1,5 +1,7 @@
+import { ReviewLinks } from '@/components/ReviewLinks'
+import shared from '@/data/shared-units.json'
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import Link from '@/components/SiteLink'
 import { notFound } from 'next/navigation'
 import { CertTabs } from '@/components/CertTabs'
 import { CertAppBanner } from '@/components/CertAppBanner'
@@ -28,10 +30,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const unit = cert?.units.find((entry) => entry.id === unitId)
   if (!cert || !unit) return {}
 
+  const path = '/exams/' + bundle_id + '/questions/' + unit.id
   return {
     title: `${cert.name} ${unit.name} 예상문제 ${unit.questions.length}문항 - JMK Contents`,
     description: `${certTitle(cert)} 「${unit.name}」 단원 예상문제 ${unit.questions.length}문항과 해설입니다.`,
-    alternates: { canonical: `${SITE_URL}/exams/${bundle_id}/questions/${unit.id}` },
+    alternates: { canonical: SITE_URL + ((shared as Record<string,string>)[path] || path) },
   }
 }
 
@@ -73,9 +76,35 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
         </p>
       </div>
 
-      <ol className="text-[15px] leading-relaxed">
+      {bundle_id === 'comactiv1' && unit.id === 'u5' && (
+        <section className="my-5 rounded-xl border p-4 text-sm leading-6">
+          <h2 className="font-bold">인공지능 기초 · 세 개의 원으로 구분하기</h2>
+          <p className="mt-2">큰 원에 인공지능, 그 안에 머신 러닝, 가장 작은 원에 딥 러닝을 적어 보세요. 조건을 사람이 미리 정해 둔 규칙 기반 시스템도 인공지능에 속할 수 있습니다. 그 시스템이 예시를 보고 규칙을 학습했다고 단정할 수 있을까요?</p>
+          <details className="mt-2"><summary className="cursor-pointer font-bold">판단 기준 확인</summary>
+            <p>미리 정한 규칙을 따르는 것만으로는 데이터에서 학습한 근거가 없습니다. 예를 들어 ‘무료’라는 단어가 있으면 메일을 차단하는 방식과, 분류된 메일 수천 건을 학습해 스팸을 예측하는 방식을 비교하세요. 두 번째 사례도 신경망 구조를 모르면 딥 러닝이라고 단정할 수 없습니다.</p>
+          </details>
+        </section>
+      )}
+
+      <nav id="practice-index" aria-label="문제 이동과 복습" className="my-4 scroll-mt-16 rounded-lg border p-4 text-sm">
+        {unit.questions.length > 10 && (
+          <details open={unit.questions.length <= 60}>
+            <summary className="cursor-pointer font-semibold">문제 번호로 이동</summary>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {unit.questions.map((q, i) => i % 10 === 0 && (
+                <a key={q.id} href={'#' + q.id} className="rounded border px-3 py-2 hover:underline">
+                  {i + 1}–{Math.min(i + 10, unit.questions.length)}번
+                </a>
+              ))}
+            </div>
+          </details>
+        )}
+        <p className="mt-2 leading-relaxed">답을 고른 뒤 해설을 펼쳐 보세요. 틀렸거나 확신이 없던 문제에 ‘다시 풀기’를 체크하면 이곳에 모입니다. 표시는 이 페이지를 보는 동안만 사용합니다.</p>
+        <ReviewLinks key={bundle_id + '/' + unit.id} />
+      </nav>
+      <ol id="practice-list" className="text-[15px] leading-relaxed break-words">
         {unit.questions.map((question, questionIndex) => (
-          <li key={question.id} id={question.id} className="border-b py-5">
+          <li key={question.id} id={question.id} className="scroll-mt-16 border-b py-5 target:bg-muted/30">
             {subunitNames.has(question.unit_id) && (
               <p className="mb-1 text-xs text-muted-foreground">[{subunitNames.get(question.unit_id)}]</p>
             )}
@@ -112,11 +141,18 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
                 )}
               </div>
             </details>
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-sm">
+              <label className="flex cursor-pointer items-center gap-2 py-2">
+                <input type="checkbox" className="size-4" data-review={questionIndex + 1}
+                  value={question.id} aria-label={String(questionIndex + 1) + '번 다시 풀기'} />
+                다시 풀기
+              </label>
+              <a href="#practice-index" className="py-2 underline underline-offset-4">복습 목록으로</a>
+            </div>
           </li>
         ))}
       </ol>
 
-      <CertAppBanner name={cert.name} iosUrl={cert.ios_url} />
 
       <table className="w-full border-t border-foreground text-sm">
         <tbody>
@@ -149,6 +185,7 @@ export default async function UnitQuestionsPage({ params }: PageProps) {
           목록
         </Link>
       </p>
+      <CertAppBanner slug={bundle_id} name={cert.name} iosUrl={cert.ios_url} />
     </div>
   )
 }

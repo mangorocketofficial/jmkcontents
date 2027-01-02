@@ -1,0 +1,15 @@
+{
+  "app": {
+    "bundle_id": "saneobwisaenggwanrigisa",
+    "app_name": "산업위생관리기사",
+    "app_category": "기사",
+    "status": "published",
+    "description": "산업위생관리기사 필기 5과목의 예상문제와 정답·해설입니다.",
+    "created_at": "2026-03-15T08:12:42.857Z",
+    "updated_at": "2026-12-11T00:00:00.000Z",
+    "app_store_url": "https://apps.apple.com/kr/app/id6741785246",
+    "app_name_full": "산업위생관리기사 필기",
+    "description_full": "산업위생관리기사 필기 시험 대비를 위한 기출문제 학습 앱입니다.\n\n회차별/과목별 문제풀이, AI 해설, 오답노트, 즐겨찾기, OX 퀴즈, 핵심 개념 정리, 오디오 학습 기능을 제공합니다.\n\n주요 학습 과목:\n- 산업위생학개론\n- 작업위생측정 및 평가\n- 작업환경관리대책\n- 물리적유해인자관리\n- 산업독성학\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://jmkcontents.com/privacy"
+  },
+  "concepts": []
+}

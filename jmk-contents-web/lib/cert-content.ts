@@ -45,6 +45,7 @@ export interface CertContent {
   question_count_text?: string // 시험 정보의 '문항 수' 대신 보여 줄 문장
   time_text?: string // '시험 시간' 대신 보여 줄 문장
   pass_text?: string // '합격 기준' 대신 보여 줄 문장
+  outline_weights_note?: string
 }
 
 // '정보처리기사 필기', 'JLPT N3'처럼 페이지 제목에 쓰는 이름

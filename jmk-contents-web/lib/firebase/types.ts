@@ -3,9 +3,9 @@
  * Supabase에서 마이그레이션
  */
 
-export type AppCategory = '기능사' | '산업기사' | '기사' | '컴퓨터자격증' | '기타전문자격증'
+export type AppCategory = '기능사' | '산업기사' | '기사' | '컴퓨터자격증' | '기타전문자격증' | '공무원 시험'
 
-export const APP_CATEGORIES: AppCategory[] = ['기능사', '산업기사', '기사', '컴퓨터자격증', '기타전문자격증']
+export const APP_CATEGORIES: AppCategory[] = ['기능사', '산업기사', '기사', '컴퓨터자격증', '기타전문자격증', '공무원 시험']
 
 export interface EmbeddedAppLecture {
   title?: string
@@ -33,6 +33,7 @@ export interface App {
   google_play_url?: string
   toss_miniapp_url?: string
   marketing_url?: string
+  official_exam_guide?: { name: string; url: string }
   rating?: number
   review_count?: number
   download_count?: number

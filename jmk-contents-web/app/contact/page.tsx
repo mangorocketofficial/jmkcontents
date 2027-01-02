@@ -98,7 +98,7 @@ export default function ContactPage() {
                 이름
               </label>
               <Input
-                id="name"
+                id="name" maxLength={100}
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 placeholder="홍길동"
@@ -110,7 +110,7 @@ export default function ContactPage() {
                 이메일 *
               </label>
               <Input
-                id="email"
+                id="email" maxLength={254}
                 type="email"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -124,7 +124,7 @@ export default function ContactPage() {
                 제목
               </label>
               <Input
-                id="subject"
+                id="subject" maxLength={250}
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                 placeholder="문의 제목"
@@ -136,7 +136,7 @@ export default function ContactPage() {
                 메시지 *
               </label>
               <Textarea
-                id="message"
+                id="message" minLength={10} maxLength={5000}
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                 placeholder="문의 내용을 입력해 주세요 (최소 10자)"
@@ -160,7 +160,7 @@ export default function ContactPage() {
           <div className="mt-8 pt-8 border-t">
             <h3 className="font-bold mb-4">직접 연락하기</h3>
             <div className="space-y-2 text-sm text-muted-foreground">
-              <p>📧 이메일: bombezzang100@gmail.com</p>
+              <p>이메일 <a className="underline" href="mailto:bombezzang100@gmail.com">bombezzang100@gmail.com</a></p>
               <p>⏰ 운영 시간: 평일 오전 9시 - 오후 6시 (KST)</p>
               <p>💬 답변 시간: 영업일 기준 1-2일 이내</p>
             </div>
