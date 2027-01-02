@@ -222,6 +222,27 @@ export default function PrivacyPage() {
           >
             기계설계산업기사 앱 개인정보처리방침
           </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">품질경영기사 iOS 앱(App Store ID 6749672517)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/quality"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            품질경영기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">측량및지형공간정보기사 iOS 앱(App Store ID 6742728014)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/surveygeo"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            측량및지형공간정보기사 앱 개인정보처리방침
+          </Link>
+          <p className="mt-4 mb-2 text-muted-foreground">가스기능장 iOS 앱(App Store ID 6743187957)의 개인정보처리방침:</p>
+          <Link
+            href="/privacy/gasmaster"
+            className="font-medium text-primary underline underline-offset-4"
+          >
+            가스기능장 앱 개인정보처리방침
+          </Link>
           <p className="mt-4 mb-2 text-muted-foreground">설비보전산업기사·설비보전기사·설비보전기능사 iOS 앱(App Store ID 6745171096)의 개인정보처리방침:</p>
           <Link
             href="/privacy/maint"
