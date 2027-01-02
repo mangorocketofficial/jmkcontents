@@ -41,6 +41,26 @@ export async function CertGuide({c}:{c:typeof courses[number]}) {
   <div className="overflow-x-auto"><table className="w-full text-right text-sm tabular-nums"><caption className="mb-2 text-left text-xs">큐넷 연간 검정현황 · 합격 건수 / 응시 건수</caption><thead><tr><th>연도</th><th>필기</th><th>실기</th></tr></thead><tbody>{rows.map(r=><tr key={r.year} className="border-t"><th>{r.year}</th>{[r.written!,r.practical!].map((v,i)=><td className="py-2" key={i}><b>{v.rate}%</b><br/><span className="text-xs">{v.passed.toLocaleString('ko-KR')} / {v.applicants.toLocaleString('ko-KR')}</span></td>)}</tr>)}</tbody></table></div>
   <p>{c.trend}</p><p className="text-sm text-muted-foreground">응시 건수에는 재응시가 포함될 수 있습니다. 두 시험의 응시자가 달라 두 비율을 곱해 개인의 합격 가능성을 추정할 수 없습니다. <a href={qnet}>원자료 확인</a></p>
   {cert && <StudyStats slug={c.slug}/>}
+  {c.slug === 'miyongsa-pibu' && <section id="osmosis" className="space-y-3 rounded-xl border p-4">
+    <h2 className="text-lg font-bold">해부생리학 연습 · 적혈구 안팎으로 물은 어느 쪽으로 이동할까?</h2>
+    <p>2026년 12월 27일 UTC 기준 <Link className="underline" href="/insights/beauty-review">JMK 앱 해부생리학 집계</Link>에서 오답률은 49.4%였습니다. 공개 기준을 충족한 5문항의 응답 158회를 합친 값입니다. 삼투 문제만의 오답률은 알 수 없습니다.</p>
+    <p>‘농도가 높은 곳에서 낮은 곳으로’라는 말만 기억하면 물과 용질의 방향을 바꾸기 쉽습니다. 먼저 이동하는 물질에 동그라미를 치세요. 단순 확산에서는 해당 입자의 농도를 비교하고, 삼투에서는 막을 통과하는 물을 따라갑니다.</p>
+    <p>다음은 JMK가 만든 연습 문제입니다. 물만 통과시키는 막을 가정합니다. 같은 온도와 압력에서 적혈구 안의 용질 입자 농도를 100으로 놓고, 바깥 농도만 바꿔 보세요. 처음에 물이 어느 방향으로 더 많이 이동할지 화살표로 그려 보세요.</p>
+    <details className="rounded-lg bg-muted p-3">
+      <summary className="cursor-pointer font-semibold">① 바깥이 80이면 적혈구가 작아질까요?</summary>
+      <p className="mt-2"><strong>저장액 · 바깥 → 안쪽</strong>입니다. 바깥의 용질 농도가 더 낮으므로 물은 세포 안으로 더 많이 들어와 적혈구가 팽창합니다. 100에서 80으로 화살표를 그렸다면 숫자가 용질의 농도라는 점을 다시 확인하세요.</p>
+    </details>
+    <details className="rounded-lg bg-muted p-3">
+      <summary className="cursor-pointer font-semibold">② 바깥도 100이면 물 분자가 모두 멈출까요?</summary>
+      <p className="mt-2"><strong>등장액 · 안쪽 ↔ 바깥</strong>입니다. 같은 시간에 들어오고 나가는 물의 양이 평균적으로 같아 부피가 유지됩니다. 순이동이 0이라는 말은 양쪽 이동량의 차이가 0이라는 뜻입니다.</p>
+    </details>
+    <details className="rounded-lg bg-muted p-3">
+      <summary className="cursor-pointer font-semibold">③ 적혈구가 수축했다면 바깥 농도는 80, 100, 120 중 얼마일까요?</summary>
+      <p className="mt-2"><strong>120 · 고장액 · 안쪽 → 바깥</strong>입니다. 수축했다는 결과에서 출발하세요. 물이 더 많이 빠져나갔으므로 바깥의 용질 농도가 처음 세포 안의 100보다 높아야 합니다.</p>
+    </details>
+    <p className="text-sm">2027.01.02 기준 참고 자료 · <a className="underline" href="https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html">미국 국립암연구소의 세포 기능 설명</a> · <a className="underline" href="https://www.ncbi.nlm.nih.gov/books/NBK557609/">NCBI Bookshelf 수록 자료 Physiology, Osmosis</a></p>
+    <Link className="block underline" href="/exams/miyongsa-pibu/questions/u2">해부생리학 단원 문제 풀기 →</Link>
+  </section>}
   <h2 id="part2">{topics[2]}</h2>{cert?<p>하루 30분씩 개념을 읽고 10문항을 푼 뒤 틀린 이유를 한 줄로 적습니다. 모의시험 날은 60분을 따로 확보하세요.</p>:<p>하루 30분씩 공개문제 한 장과 빈 시간표를 놓고 연습합니다.</p>}
   <ol>{[...c.plan,...(cert?['모의고사 60문항을 풀며 마지막까지 남긴 번호 적기','오답과 확신 없이 맞힌 문제를 섞어 재시험']:['두 과제의 시간표를 겹쳐 놓고 충돌 구간 표시하기','세 사례에서 수량과 시간을 바꾸어 다시 풀기'])].map((s,i)=><li className="border-b py-2" key={s}><b>{i+1}일</b>　{s}</li>)}</ol>
   <h2 id="part3">{topics[3]}</h2><p>1~5일에는 위 주제를 하나씩 익힙니다. 6일에는 책을 덮고 다섯 주제를 각각 1분간 설명하세요. 7일에는 가장 설명이 막힌 주제만 다시 풉니다.</p>
